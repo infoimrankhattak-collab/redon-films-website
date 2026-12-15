@@ -72,18 +72,24 @@ export default function Hero({ reelUrl }: { reelUrl: string }) {
         // Aim at the solid middle of the dot (Barlow's period sits low in its box).
         return `${x + d.offsetWidth * 0.5}px ${y + d.offsetHeight * 0.78}px`;
       };
+      // Just enough zoom for the dot to cover the screen; bigger only costs frames.
+      const fill = () => {
+        const d = dot.current!;
+        const r = Math.max(d.offsetWidth * 0.3, 8);
+        return Math.min(60, Math.hypot(innerWidth, innerHeight) / r);
+      };
       gsap.set(mask.current, { transformOrigin: origin() });
       const tl = gsap.timeline({
         defaults: { ease: "none" },
         scrollTrigger: {
-          trigger: section.current, start: "top top", end: "bottom bottom", scrub: 0.8,
+          trigger: section.current, start: "top top", end: "bottom bottom", scrub: 0.5, invalidateOnRefresh: true,
           onRefresh: () => gsap.set(mask.current, { transformOrigin: origin() }),
         },
       });
       tl.to(hud.current, { autoAlpha: 0, duration: 0.25 }, 0)
         .to(dot.current, { color: "#ffffff", duration: 0.3 }, 0.1)
-        .to(mask.current, { scale: 160, ease: "power3.in", duration: 0.7 }, 0.05)
-        .set(mask.current, { autoAlpha: 0 }, 0.75)
+        .fromTo(mask.current, { scale: 1 }, { scale: () => fill(), ease: "power2.in", duration: 0.6, immediateRender: false }, 0.05)
+        .set(mask.current, { autoAlpha: 0 }, 0.65)
         .fromTo(media.current, { scale: 1.18 }, { scale: 1, duration: 0.75 }, 0)
         .fromTo(after.current, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.2, ease: "power2.out" }, 0.78);
     });

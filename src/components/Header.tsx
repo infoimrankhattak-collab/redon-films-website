@@ -42,10 +42,10 @@ export default function Header() {
 
       {open && (
         <div role="dialog" aria-modal="true" aria-label="Site menu" data-lenis-prevent
-          style={{ position: "fixed", inset: 0, zIndex: 70, background: "var(--red)", color: "var(--ink)", overflowY: "auto", display: "flex", flexDirection: "column", padding: "28px var(--pad) 24px", animation: "menu-in .5s cubic-bezier(.2,.7,.1,1)" }}>
-          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16, paddingBottom: 24, borderBottom: "1px solid rgba(10,10,10,.35)" }}>
+          style={{ position: "fixed", inset: 0, zIndex: 70, background: "var(--red)", color: "var(--ink)", overflowY: "auto", display: "flex", flexDirection: "column", padding: "clamp(16px, 2.6vh, 28px) var(--pad) clamp(14px, 2.2vh, 24px)", animation: "menu-in .5s cubic-bezier(.2,.7,.1,1)" }}>
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16, paddingBottom: "clamp(12px, 2.2vh, 24px)", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
             <Image src="/images/redon-logo.png" alt="Redon Films" width={146} height={56} style={{ height: 56, width: "auto" }} />
-            <div className="label" style={{ display: "flex", flexWrap: "wrap", gap: 32, color: "var(--bone)", letterSpacing: "0.14em" }}>
+            <div className="label hide-sm" style={{ display: "flex", flexWrap: "wrap", gap: 32, color: "var(--bone)", letterSpacing: "0.14em" }}>
               <span>Film · Culture · Impact</span><span>Islamabad / Worldwide</span>
             </div>
             <button type="button" onClick={close} aria-label="Close menu"
@@ -53,8 +53,8 @@ export default function Header() {
               <svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M3 3l16 16" /><path d="M19 3L3 19" /></svg>
             </button>
           </div>
-          <div style={{ flex: 1, display: "flex", flexWrap: "wrap", gap: "40px 64px", paddingTop: 28 }}>
-            <div style={{ flex: "1 1 280px", maxWidth: 460, display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 32 }}>
+          <div style={{ flex: 1, display: "flex", flexWrap: "wrap", gap: "40px 64px", paddingTop: "clamp(12px, 2.6vh, 28px)" }}>
+            <div className="hide-sm" style={{ flex: "1 1 280px", maxWidth: 460, display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 32 }}>
               <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 <span className="label" style={{ letterSpacing: "0.14em" }}>Menu / RF</span>
                 <p style={{ margin: 0, fontWeight: 600, fontSize: "clamp(30px, 3vw, 44px)", lineHeight: 1.05, letterSpacing: "-0.035em" }}>
@@ -66,18 +66,18 @@ export default function Header() {
             <nav aria-label="Menu" style={{ flex: "999 1 560px", minWidth: 0, display: "flex", flexDirection: "column", borderTop: "1px solid rgba(10,10,10,.35)" }}>
               {menu.map((m) => (
                 <Link key={m.n} href={m.href} onClick={close} className="menu-row"
-                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "18px 0", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
+                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "clamp(6px, 1.4vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
                   <span style={{ fontSize: 14, letterSpacing: "0.08em" }}>{m.n}</span>
                   <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                    <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(56px, 8vw, 128px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>
+                    <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(36px, min(8vw, 8.6vh), 128px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>
                     <span className="label" style={{ letterSpacing: "0.14em" }}>{m.sub}</span>
                   </span>
-                  <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M8 56L56 8" /><path d="M22 8h34v34" /></svg>
+                  <svg viewBox="0 0 64 64" style={{ width: "clamp(28px, 6vh, 64px)", height: "auto" }} fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M8 56L56 8" /><path d="M22 8h34v34" /></svg>
                 </Link>
               ))}
             </nav>
           </div>
-          <div className="label" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, marginTop: 28, paddingTop: 16, borderTop: "1px solid rgba(10,10,10,.35)", letterSpacing: "0.14em" }}>
+          <div className="label" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, marginTop: "clamp(12px, 2.6vh, 28px)", paddingTop: 16, borderTop: "1px solid rgba(10,10,10,.35)", letterSpacing: "0.14em" }}>
             <span>Stories that go somewhere</span><span>Redon Films © 2026</span>
           </div>
         </div>
