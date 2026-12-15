@@ -151,21 +151,22 @@ export const services = [
   { name: "Training & mentorship", text: "Practical programmes in filmmaking, photography and communication skills." },
 ];
 
-export type Person = { name: string; role: string; photo?: string };
+// bio: short starter lines written from each role. Replace with each person's own words.
+export type Person = { name: string; role: string; photo?: string; bio: string; focus: string[] };
 
 export const team: Person[] = [
-  { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp" },
-  { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp" },
-  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp" },
-  { name: "Mussawir Gill", role: "Creative Director", photo: "/images/team/mussawir-gill.webp" },
-  { name: "Saad Bin Saeed", role: "Creative Director" },
-  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp" },
-  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp" },
-  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp" },
+  { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"] },
+  { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"] },
+  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp", bio: "Shapes and manages programmes with development partners, from first brief to final report.", focus: ["Programmes", "Partnerships"] },
+  { name: "Mussawir Gill", role: "Creative Director", photo: "/images/team/mussawir-gill.webp", bio: "Sets the creative direction, so every frame, page and stage looks and feels like one idea.", focus: ["Creative direction", "Design"] },
+  { name: "Saad Bin Saeed", role: "Creative Director", bio: "Guides concepts and visual style across films, campaigns and events.", focus: ["Creative direction", "Concepts"] },
+  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"] },
+  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"] },
+  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"] },
   // TODO: roles for the three below
-  { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp" },
-  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp" },
-  { name: "Mehmood Rehman", role: "Team member", photo: "/images/team/mehmood-rehman.webp" },
+  { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
+  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
+  { name: "Mehmood Rehman", role: "Team member", photo: "/images/team/mehmood-rehman.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
 export const clients = [
