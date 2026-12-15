@@ -115,7 +115,7 @@ img { max-width: 100%; display: block; }
 
 .work-preview { position: fixed; left: 0; top: 0; width: 440px; aspect-ratio: 16 / 9; pointer-events: none; z-index: 40; border-radius: 6px; overflow: hidden; opacity: 0; scale: .6; transition: opacity .35s, scale .45s cubic-bezier(.2,.7,.1,1); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
 .work-preview.is-on { opacity: 1; scale: 1; }
-.work-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .55s cubic-bezier(.2,.7,.1,1); }
+.work-preview img { filter: url(#rf-liquid); position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .55s cubic-bezier(.2,.7,.1,1); }
 .work-preview img.is-active { clip-path: inset(0 0 0 0); }
 .work-preview-tag { position: absolute; left: 12px; bottom: 12px; font: 600 11px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; background: var(--ink); color: var(--bone); padding: 6px 10px; border-radius: 999px; }
 
@@ -142,3 +142,11 @@ img { max-width: 100%; display: block; }
 .person-card > :nth-child(4) { transition-delay: .16s; } .person-card > :nth-child(5) { transition-delay: .2s; }
 .person:hover .person-photo img { transform: scale(1.06); filter: blur(2px); }
 .person:focus-visible .person-photo { outline: 2px solid var(--red); outline-offset: 3px; }
+
+/* ---------- Film grain + light leaks ---------- */
+.grain { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .12; mix-blend-mode: overlay; }
+.leak { position: absolute; border-radius: 50%; filter: blur(60px); mix-blend-mode: screen; opacity: .55; }
+.leak-a { width: 55vw; height: 55vw; left: -15vw; top: -20vw; background: radial-gradient(circle, rgba(221,71,56,.9), rgba(221,71,56,0) 65%); animation: leak-a 14s ease-in-out infinite alternate; }
+.leak-b { width: 40vw; height: 40vw; right: -10vw; bottom: -10vw; background: radial-gradient(circle, rgba(255,170,90,.7), rgba(255,170,90,0) 65%); animation: leak-b 18s ease-in-out infinite alternate; }
+@keyframes leak-a { 0% { transform: translate(0,0) scale(1); opacity: .35; } 50% { opacity: .7; } 100% { transform: translate(18vw, 10vw) scale(1.25); opacity: .4; } }
+@keyframes leak-b { 0% { transform: translate(0,0) scale(1.1); opacity: .5; } 100% { transform: translate(-22vw, -8vw) scale(.9); opacity: .25; } }

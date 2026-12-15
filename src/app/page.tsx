@@ -3,6 +3,8 @@ import Link from "next/link";
 import { clients, credits, projects, services, site, team } from "@/content/site";
 import HeroVideo from "@/components/HeroVideo";
 import WorkIndex from "@/components/WorkIndex";
+import FilmGrain from "@/components/FilmGrain";
+import NeuralNet from "@/components/NeuralNet";
 
 const Star = () => (
   <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true" style={{ flex: "none" }}>
@@ -36,6 +38,7 @@ export default function Home() {
       {/* HERO */}
       <section id="top" style={{ position: "relative", height: "92vh", minHeight: 620, overflow: "hidden", display: "flex", alignItems: "flex-end" }}>
         <HeroVideo />
+        <FilmGrain />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(10,10,10,.25) 0%, rgba(10,10,10,.1) 45%, rgba(10,10,10,.9) 100%)" }} />
         <div style={{ position: "relative", width: "100%", padding: "0 var(--pad) 56px", display: "flex", flexWrap: "wrap", gap: 32, justifyContent: "space-between", alignItems: "flex-end" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 980 }}>
@@ -74,7 +77,8 @@ export default function Home() {
       </section>
 
       {/* CREDITS */}
-      <section aria-labelledby="credits-h" className="section" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 40 }}>
+      <section aria-labelledby="credits-h" className="section" style={{ position: "relative", isolation: "isolate", background: "var(--ink-2)", borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 40 }}>
+        <div style={{ position: "absolute", inset: 0, zIndex: -1 }}><NeuralNet /></div>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: 24 }}>
           <h2 id="credits-h" className="h2" data-reveal>Recent <em>credits.</em></h2>
           <span className="label" style={{ color: "var(--muted)" }}>{credits.length} productions · Films · Events · Design</span>
