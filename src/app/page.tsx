@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { clients, credits, projects, services, site, team } from "@/content/site";
 import HeroVideo from "@/components/HeroVideo";
+import WorkIndex from "@/components/WorkIndex";
 
 const Star = () => (
   <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true" style={{ flex: "none" }}>
@@ -24,7 +25,6 @@ function SectionHead({ code, title, italic, action }: { code: string; title: str
 }
 
 export default function Home() {
-  const [featured, ...rest] = projects;
   const marqueeUnit = (
     <>
       <Star /><span style={{ color: "var(--bone)" }}>You dream it.</span><span className="outline">We invent it.</span>
@@ -69,31 +69,8 @@ export default function Home() {
 
       {/* WORK */}
       <section id="work" className="section" style={{ display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 01 · Selected work" title="Stories that" italic="go somewhere." />
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 520px), 1fr))", gap: "40px 24px" }}>
-          <Link href={`/work/${featured.slug}`} className="card" data-cursor="view" data-reveal style={{ gridColumn: "1 / -1", display: "flex", flexDirection: "column", gap: 16 }}>
-            <div className="zoom" style={{ aspectRatio: "21 / 9" }}>
-              <Image src={featured.image} alt={featured.imageAlt} width={1352} height={739} sizes="100vw" priority={false} />
-            </div>
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px 16px", alignItems: "baseline" }}>
-              <h3 style={{ margin: 0, fontSize: 30, fontWeight: 600 }}>{featured.title}</h3>
-              <span className="label" style={{ fontSize: 12, color: "var(--muted)" }}>{featured.discipline}</span>
-            </div>
-            <p style={{ margin: 0, color: "var(--muted)", fontSize: 15 }}>{featured.client} · Serena Hotel, Islamabad, 13 to 15 October 2026 · 11 sessions, 200+ participants</p>
-          </Link>
-          {rest.map((p, i) => (
-            <Link key={p.slug} href={`/work/${p.slug}`} className="card" data-cursor="view" data-reveal data-delay={(i % 2) * 0.12} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-              <div className="zoom" style={{ aspectRatio: "16 / 9" }}>
-                <Image src={p.image} alt={p.imageAlt} width={1280} height={720} sizes="(max-width: 1100px) 100vw, 50vw" />
-              </div>
-              <div style={{ display: "flex", justifyContent: "space-between", gap: 16, alignItems: "baseline" }}>
-                <h3 style={{ margin: 0, fontSize: 24, fontWeight: 600 }}>{p.title}</h3>
-                <span className="label" style={{ fontSize: 12, color: "var(--muted)" }}>{p.discipline}</span>
-              </div>
-              <p style={{ margin: 0, color: "var(--muted)", fontSize: 15 }}>{p.client} · {p.name}</p>
-            </Link>
-          ))}
-        </div>
+        <SectionHead code="RF / 01 · Selected work" title="Stories that" italic="go somewhere." action={<span className="label" style={{ color: "var(--muted)" }}>Hover to preview · Click to watch</span>} />
+        <WorkIndex projects={projects} />
       </section>
 
       {/* CREDITS */}

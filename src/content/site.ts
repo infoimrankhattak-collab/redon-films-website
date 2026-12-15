@@ -32,6 +32,7 @@ export type Project = {
   quote?: string;
   tags: string[];
   discipline: string;
+  category: "Documentary" | "Event" | "Design";
   image: string;
   imageAlt: string;
   youtubeId?: string;
@@ -42,6 +43,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "apt-symposium-2026",
+    category: "Event",
     code: "RF / 005",
     client: "Asia-Pacific Telecommunity · Universal Service Fund",
     title: "APT Symposium 2026 on Digital Transformation and the Universal Service Fund",
@@ -68,6 +70,7 @@ export const projects: Project[] = [
   },
   {
     slug: "jhuggiwala",
+    category: "Documentary",
     code: "RF / 001",
     client: "Universal Service Fund",
     title: "A village, reconnected.",
@@ -86,6 +89,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasoona-brave",
+    category: "Documentary",
     code: "RF / 002",
     client: "Lasoona",
     title: "Brave, on their own terms.",
@@ -102,6 +106,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasbela-connectivity",
+    category: "Documentary",
     code: "RF / 003",
     client: "Internet Society",
     title: "The signal reaches Lasbela.",
@@ -120,6 +125,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pta-annual-report",
+    category: "Design",
     code: "RF / 004",
     client: "Pakistan Telecommunication Authority",
     title: "A year, beautifully told.",
