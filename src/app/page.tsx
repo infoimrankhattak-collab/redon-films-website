@@ -1,9 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { clients, credits, projects, services, site, team } from "@/content/site";
-import HeroVideo from "@/components/HeroVideo";
+import Hero from "@/components/Hero";
 import WorkIndex from "@/components/WorkIndex";
-import FilmGrain from "@/components/FilmGrain";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
 
@@ -37,32 +36,7 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section id="top" style={{ position: "relative", height: "92vh", minHeight: 620, overflow: "hidden", display: "flex", alignItems: "flex-end" }}>
-        <HeroVideo />
-        <FilmGrain />
-        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(10,10,10,.25) 0%, rgba(10,10,10,.1) 45%, rgba(10,10,10,.9) 100%)" }} />
-        <div style={{ position: "relative", width: "100%", padding: "0 var(--pad) 56px", display: "flex", flexWrap: "wrap", gap: 32, justifyContent: "space-between", alignItems: "flex-end" }}>
-          <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 980 }}>
-            <div className="label" style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <span aria-hidden="true" className="rec" style={{ width: 10, height: 10, borderRadius: "50%", background: "var(--red)" }} />
-              Rec · Islamabad · Independent spirit, complete production
-            </div>
-            <h1 className="display hero-in" style={{ margin: 0, fontWeight: 800, fontSize: "clamp(64px, 11vw, 168px)", letterSpacing: "0.005em" }}>
-              We make<br />you <span style={{ color: "var(--red)" }}>feel.</span>
-            </h1>
-            <p className="hero-in" style={{ margin: 0, fontSize: 19, lineHeight: 1.5, color: "var(--soft)", maxWidth: 560, animationDelay: "1.85s" }}>
-              An independent production studio telling stories for brands, governments and development partners. Film, culture, impact.
-            </p>
-          </div>
-          <a href="https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" target="_blank" rel="noopener noreferrer" className="pulse"
-            style={{ display: "flex", alignItems: "center", gap: 14, padding: "16px 26px 16px 16px", background: "var(--red)", color: "var(--ink)", borderRadius: 999, fontWeight: 600, fontSize: 15, letterSpacing: "0.04em", textTransform: "uppercase" }}>
-            <span aria-hidden="true" style={{ width: 40, height: 40, borderRadius: "50%", background: "var(--ink)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="var(--bone)" /></svg>
-            </span>
-            Play the reel
-          </a>
-        </div>
-      </section>
+      <Hero reelUrl="https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" />
 
       {/* MARQUEE */}
       <div aria-hidden="true" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "40px 0", overflow: "hidden", whiteSpace: "nowrap" }}>
