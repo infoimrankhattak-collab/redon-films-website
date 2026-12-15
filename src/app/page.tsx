@@ -5,6 +5,7 @@ import HeroVideo from "@/components/HeroVideo";
 import WorkIndex from "@/components/WorkIndex";
 import FilmGrain from "@/components/FilmGrain";
 import NeuralNet from "@/components/NeuralNet";
+import TeamShowcase from "@/components/TeamShowcase";
 
 const Star = () => (
   <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true" style={{ flex: "none" }}>
@@ -173,33 +174,7 @@ export default function Home() {
       {/* TEAM */}
       <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
         <SectionHead code="RF / 05 · The team" title="The people" italic="behind the lens." action={<Link href="/#contact" className="underline-link">Work with us →</Link>} />
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 240px), 1fr))", gap: "40px 24px" }}>
-          {team.map((m, i) => (
-            <div key={m.name} className="person" tabIndex={0} aria-label={`${m.name}, ${m.role}`} data-reveal data-delay={(i % 4) * 0.08}>
-              <div className="person-photo">
-                {m.photo ? (
-                  <Image src={m.photo} alt={m.name} fill sizes="(max-width: 700px) 100vw, 25vw" style={{ objectFit: "cover" }} />
-                ) : (
-                  <div className="display" style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 72, color: "#3a3a3e" }}>
-                    {m.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
-                  </div>
-                )}
-                <div className="person-card">
-                  <span className="display" style={{ fontSize: 24, lineHeight: 0.95 }}>{m.name}</span>
-                  <span style={{ fontSize: 12, fontWeight: 600 }}>{m.role}</span>
-                  <p style={{ margin: 0, fontSize: 13, lineHeight: 1.4 }}>{m.bio}</p>
-                  <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexWrap: "wrap", gap: 6 }}>
-                    {m.focus.slice(0, 2).map((f) => (
-                      <li key={f} style={{ fontSize: 10, letterSpacing: ".1em", textTransform: "uppercase", border: "1px solid rgba(10,10,10,.5)", borderRadius: 999, padding: "4px 8px" }}>{f}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-              <span style={{ fontSize: 17, fontWeight: 600 }}>{m.name}</span>
-              <span style={{ fontSize: 14, color: "var(--muted)" }}>{m.role}</span>
-            </div>
-          ))}
-        </div>
+        <TeamShowcase team={team} />
       </section>
 
       {/* CONTACT */}
