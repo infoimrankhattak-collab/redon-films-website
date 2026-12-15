@@ -1,0 +1,196 @@
+// All site content lives here until a CMS (e.g. Sanity) is connected.
+// Source: www.redonfilms.com and the APT 2026 event report.
+
+export const site = {
+  name: "Redon Films",
+  legalName: "Redon Films (Private) Limited",
+  url: "https://www.redonfilms.com",
+  email: "info@redonfilms.com",
+  phone: "+92 333 2057534",
+  whatsapp: "https://wa.me/923332057534",
+  address: "Second Floor, F-11 Markaz, Islamabad",
+  tagline: "We make you feel.",
+  description:
+    "Redon Films is an independent creative production studio in Islamabad, Pakistan. Documentaries, brand films, events, design and training for brands, governments and development partners.",
+  socials: [
+    { name: "Instagram", href: "https://instagram.com/redonfilms" },
+    { name: "LinkedIn", href: "https://pk.linkedin.com/company/redonfilms" },
+    { name: "YouTube", href: "https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" },
+    { name: "Facebook", href: "https://facebook.com/redonfilms" },
+    { name: "X", href: "https://x.com/redonfilms" },
+  ] as const,
+};
+
+export type Project = {
+  slug: string;
+  code: string;
+  client: string;
+  title: string;
+  name: string;
+  summary: string;
+  body: string[];
+  quote?: string;
+  tags: string[];
+  discipline: string;
+  image: string;
+  imageAlt: string;
+  youtubeId?: string;
+  facts?: { label: string; value: string }[];
+  featured?: boolean;
+};
+
+export const projects: Project[] = [
+  {
+    slug: "apt-symposium-2026",
+    code: "RF / 005",
+    client: "Asia-Pacific Telecommunity · Universal Service Fund",
+    title: "APT Symposium 2026 on Digital Transformation and the Universal Service Fund",
+    name: "APT Symposium 2026",
+    summary:
+      "Three days, eleven sessions and delegates from across the Asia-Pacific, staged, branded, covered and documented at the Serena Hotel, Islamabad.",
+    body: [
+      "The Asia-Pacific Telecommunity (APT) Symposium 2026 brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
+      "The programme ran through an opening ceremony and eleven sessions on the Tokyo Statement 2025, infrastructure for underserved areas, affordable access, USF governance, the gender digital divide, local content and future technology readiness.",
+      "Venue branding carried an Islamabad cityscape artwork and the #APT2026 identity across every surface, from the lobby branding corner to the stage. The event closed with a full report book covering every session, the media coverage and the social reach.",
+    ],
+    quote: "Connecting people. Enabling inclusion.",
+    tags: ["Event production", "Venue branding", "Coverage", "Report book"],
+    discipline: "Event · Production · Report",
+    image: "/images/work/apt-2026.jpg",
+    imageAlt: "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
+    facts: [
+      { label: "Dates", value: "13–15 Oct 2026" },
+      { label: "Sessions", value: "11" },
+      { label: "Participants", value: "200+" },
+      { label: "Venue", value: "Serena Hotel, Islamabad" },
+    ],
+    featured: true,
+  },
+  {
+    slug: "jhuggiwala",
+    code: "RF / 001",
+    client: "Universal Service Fund",
+    title: "A village, reconnected.",
+    name: "The Jhuggiwala Story",
+    summary: "A once-remote village tells, in its own voice, what changed when the connection arrived.",
+    body: [
+      "The Jhuggiwala Story follows a village that was once cut off, and the changes that came with connectivity.",
+      "Residents tell their own stories about access, opportunity and what a connection makes possible in daily life.",
+    ],
+    quote: "Digital inclusion, told by the people who live it.",
+    tags: ["Documentary film", "Digital inclusion", "Field production"],
+    discipline: "Documentary",
+    image: "/images/work/jhuggiwala.jpg",
+    imageAlt: "Technicians installing equipment for The Jhuggiwala Story",
+    youtubeId: "s89JDyuNDbs",
+  },
+  {
+    slug: "lasoona-brave",
+    code: "RF / 002",
+    client: "Lasoona",
+    title: "Brave, on their own terms.",
+    name: "Lasoona Brave Project",
+    summary: "Community stories from Swat and Nowshera, carried by the people and places themselves.",
+    body: [
+      "The production took the team into communities in Swat and Nowshera, letting the people and places carry the story.",
+    ],
+    tags: ["Documentary film", "Community", "Field production"],
+    discipline: "Documentary",
+    image: "/images/work/lasoona.jpg",
+    imageAlt: "A trainee at work in the Lasoona Brave Project",
+    youtubeId: "plvHzvbDIGc",
+  },
+  {
+    slug: "lasbela-connectivity",
+    code: "RF / 003",
+    client: "Internet Society",
+    title: "The signal reaches Lasbela.",
+    name: "Lasbela connectivity",
+    summary: "Girls in rural Lasbela, Balochistan, tackling inequality through the internet.",
+    body: [
+      "The documentary follows girls in Lasbela, Balochistan, who use connectivity to challenge inequality.",
+      "It shows access through learning, ambition and everyday use rather than statistics.",
+    ],
+    quote: "Connection, seen through the eyes of the people it empowers.",
+    tags: ["Documentary film", "Digital inclusion", "Development communications"],
+    discipline: "Documentary",
+    image: "/images/work/lasbela.jpg",
+    imageAlt: "A smiling woman in Lasbela from the Connecting Pakistan documentary",
+    youtubeId: "F0aSyRMBrLE",
+  },
+  {
+    slug: "pta-annual-report",
+    code: "RF / 004",
+    client: "Pakistan Telecommunication Authority",
+    title: "A year, beautifully told.",
+    name: "PTA Annual Report",
+    summary: "The annual report designed and printed, and the film for its official launch.",
+    body: [
+      "Redon Films designed and printed the PTA Annual Report and produced the film for its launch.",
+      "Design, print and film worked as one system, giving the year's data and milestones a clear editorial voice on the page and on screen.",
+    ],
+    tags: ["Design & print", "Launch film"],
+    discipline: "Brand film · Design",
+    image: "/images/work/pta-annual-report.jpg",
+    imageAlt: "Collage of news coverage from the PTA Annual Report launch film",
+    youtubeId: "Nz6HF2eDh6Q",
+  },
+];
+
+export const services = [
+  { name: "Film & production", text: "Documentaries, brand films and campaign content, from the first conversation to the final colour grade." },
+  { name: "Media & coverage", text: "Event photography and video that give a story life beyond the day." },
+  { name: "Design & print", text: "Brand identities, publications and print, from concept to finished product." },
+  { name: "Events & experiences", text: "Launches, conferences and ceremonies, with creative direction, production and coordination." },
+  { name: "Training & mentorship", text: "Practical programmes in filmmaking, photography and communication skills." },
+];
+
+export type Person = { name: string; role: string; photo?: string };
+
+export const team: Person[] = [
+  { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp" },
+  { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp" },
+  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp" },
+  { name: "Mussawir Gill", role: "Creative Director", photo: "/images/team/mussawir-gill.webp" },
+  { name: "Saad Bin Saeed", role: "Creative Director" },
+  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp" },
+  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp" },
+  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp" },
+  // TODO: roles for the three below
+  { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp" },
+  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp" },
+  { name: "Mehmood Rehman", role: "Team member", photo: "/images/team/mehmood-rehman.webp" },
+];
+
+export const clients = [
+  "USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "British High Commission",
+  "Emirates", "Ministry of IT", "Universal Service Fund", "HEC", "Pepsi", "Mobilink Microfinance Bank",
+];
+
+export const credits = [
+  ["Lasoona", "Documentary production in Swat & Nowshera", "Film"],
+  ["Pakistan Telecommunication Authority", "Annual Report design, printing & launch film", "Design"],
+  ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Film"],
+  ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
+  ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
+  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Film"],
+  ["PAGE", "Sports documentary production", "Film"],
+  ["Internet Society & PTA", "CCC workshop", "Event"],
+  ["UNOPS", "Frame design & printing", "Design"],
+  ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
+  ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
+  ["Universal Service Fund", "Policy Dialogue CCC event", "Event"],
+  ["NPO", "Documentary production", "Film"],
+  ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
+  ["International Rescue Committee", "Production partnership", "Film"],
+  ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
+  ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
+] as const;
+
+export const menu = [
+  { n: "01", label: "Work", sub: "Stories that go somewhere", href: "/#work" },
+  { n: "02", label: "Services", sub: "What we make", href: "/#services" },
+  { n: "03", label: "Studio", sub: "How we think", href: "/#studio" },
+  { n: "04", label: "Team", sub: "The people behind the lens", href: "/#team" },
+  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/#contact" },
+];
