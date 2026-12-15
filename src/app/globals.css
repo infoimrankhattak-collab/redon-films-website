@@ -180,12 +180,14 @@ img { max-width: 100%; display: block; }
 .crew { list-style: none; margin: 0; padding: 0; }
 .crew-row { display: grid; grid-template-columns: 72px minmax(0, 1fr) minmax(0, 320px); gap: 24px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); outline: none; transition: opacity .35s, padding .45s cubic-bezier(.2,.7,.1,1); }
 .crew-num { font: 600 13px var(--font-sans); color: var(--muted); letter-spacing: .08em; transition: color .3s; }
-.crew-name { font-size: clamp(34px, 4.2vw, 68px); line-height: .9; transition: color .3s, transform .5s cubic-bezier(.2,.7,.1,1); }
+.crew-mask { display: block; overflow: hidden; padding-top: .06em; transition: transform .5s cubic-bezier(.2,.7,.1,1); }
+.crew-name { display: block; font-size: clamp(34px, 4.2vw, 68px); line-height: .9; transition: color .3s; transform-origin: left bottom; }
 .crew-role { font-size: 15px; color: var(--muted); transition: color .3s; }
 .crew-thumb { display: none; }
 .crew.has-hover .crew-row:not(.is-active) { opacity: .28; }
 .crew-row.is-active { padding: 30px 0; }
-.crew-row.is-active .crew-name { color: var(--red); transform: translateX(16px); }
+.crew-row.is-active .crew-name { color: var(--red); }
+.crew-row.is-active .crew-mask { transform: translateX(16px); }
 .crew-row.is-active .crew-num, .crew-row.is-active .crew-role { color: var(--bone); }
 .crew-preview { position: fixed; left: 0; top: 0; width: 260px; aspect-ratio: 4 / 5; pointer-events: none; z-index: 40; border-radius: 6px; overflow: hidden; background: var(--tile); opacity: 0; scale: .6; transition: opacity .35s, scale .45s cubic-bezier(.2,.7,.1,1); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
 .crew-preview.is-on { opacity: 1; scale: 1; }
@@ -203,3 +205,14 @@ img { max-width: 100%; display: block; }
 }
 @media (pointer: coarse) { .crew-preview { display: none; } }
 @media (prefers-reduced-motion: reduce) { .lead-anim > * { animation: none; } }
+
+.lead-progress { height: 2px; background: var(--line); overflow: hidden; }
+.lead-progress span { display: block; height: 100%; background: var(--red); transform: scaleX(0); transform-origin: left; }
+.lead-hint { display: none; }
+@media (min-width: 901px) {
+  .lead-pin { height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  .lead { height: min(760px, calc(100vh - 140px)); }
+  .lead-photo { aspect-ratio: auto; height: 100%; }
+  .lead-hint { display: block; color: var(--muted); }
+}
+@media (prefers-reduced-motion: reduce) { .lead-progress, .lead-hint { display: none !important; } }

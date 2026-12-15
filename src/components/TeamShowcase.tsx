@@ -1,6 +1,10 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 import type { Person } from "@/content/site";
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -14,7 +18,50 @@ export default function TeamShowcase({ team, leads = 3 }: { team: Person[]; lead
   const preview = useRef<HTMLDivElement>(null);
   const pos = useRef({ x: 0, y: 0, tx: 0, ty: 0, r: 0 });
 
-  const go = (d: number) => setSlide((s) => (s + d + leaders.length) % leaders.length);
+  const pin = useRef<HTMLDivElement>(null);
+  const crewRef = useRef<HTMLOListElement>(null);
+  const bar = useRef<HTMLSpanElement>(null);
+  const st = useRef<ScrollTrigger | null>(null);
+
+  const show = (i: number) => {
+    const t = st.current;
+    if (t) {
+      // While pinned, the slider is driven by scroll: jump to that person's stretch.
+      window.scrollTo({ top: t.start + ((i + 0.5) / leaders.length) * (t.end - t.start) });
+    } else setSlide(i);
+  };
+  const go = (d: number) => show((slide + d + leaders.length) % leaders.length);
+
+  // Scroll effects: pin the leadership slider and step through people as you scroll,
+  // and let crew names rise out of a mask.
+  useEffect(() => {
+    const n = leaders.length;
+    const mm = gsap.matchMedia();
+    mm.add("(min-width: 901px) and (prefers-reduced-motion: no-preference)", () => {
+      st.current = ScrollTrigger.create({
+        trigger: pin.current,
+        start: "top top",
+        end: () => `+=${window.innerHeight * 0.9 * n}`,
+        pin: true,
+        pinSpacing: true, // parent is flex, where GSAP defaults this to false
+        onUpdate: (self) => {
+          setSlide(Math.min(n - 1, Math.floor(self.progress * n)));
+          if (bar.current) bar.current.style.transform = `scaleX(${self.progress})`;
+        },
+      });
+      return () => { st.current = null; };
+    });
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.utils.toArray<HTMLElement>(".crew-name", crewRef.current).forEach((el) => {
+        gsap.fromTo(el, { yPercent: 105, skewY: 6 }, {
+          yPercent: 0, skewY: 0, ease: "none",
+          scrollTrigger: { trigger: el.closest(".crew-row"), start: "top 98%", end: "top 72%", scrub: 0.6 },
+        });
+      });
+    });
+    ScrollTrigger.refresh();
+    return () => mm.revert();
+  }, [leaders.length]);
 
   // Floating portrait follows the cursor over the crew list.
   useEffect(() => {
@@ -38,6 +85,7 @@ export default function TeamShowcase({ team, leads = 3 }: { team: Person[]; lead
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 80 }}>
       {/* Leadership slider */}
+      <div ref={pin} className="lead-pin">
       <div className="lead" role="group" aria-roledescription="carousel" aria-label="Leadership">
         <div className="lead-photo">
           {leaders.map((m, i) => (
@@ -68,14 +116,17 @@ export default function TeamShowcase({ team, leads = 3 }: { team: Person[]; lead
             <ol className="lead-dots">
               {leaders.map((m, i) => (
                 <li key={m.name}>
-                  <button type="button" onClick={() => setSlide(i)} aria-label={m.name} aria-current={i === slide} className={i === slide ? "is-active" : ""}>
+                  <button type="button" onClick={() => show(i)} aria-label={m.name} aria-current={i === slide} className={i === slide ? "is-active" : ""}>
                     <span className="lead-dot-num">{pad(i + 1)}</span> {m.name.split(" ")[0]}
                   </button>
                 </li>
               ))}
             </ol>
           </div>
+          <div className="lead-progress" aria-hidden="true"><span ref={bar} /></div>
         </div>
+      </div>
+      <p className="label lead-hint" aria-hidden="true">Scroll to meet the team ↓</p>
       </div>
 
       {/* Crew list */}
@@ -83,14 +134,14 @@ export default function TeamShowcase({ team, leads = 3 }: { team: Person[]; lead
         <div className="crew-head label">
           <span>No.</span><span>Name</span><span className="hide-sm">Role</span>
         </div>
-        <ol className={`crew${hover !== null ? " has-hover" : ""}`} onMouseLeave={() => setHover(null)}>
+        <ol ref={crewRef} className={`crew${hover !== null ? " has-hover" : ""}`} onMouseLeave={() => setHover(null)}>
           {crew.map((m, i) => (
             <li key={m.name} className={`crew-row${hover === i ? " is-active" : ""}`} onMouseEnter={() => setHover(i)} tabIndex={0} onFocus={() => setHover(i)} onBlur={() => setHover(null)}>
               <span className="crew-num">{pad(i + leads + 1)}</span>
               <span className="crew-thumb">
                 {m.photo ? <Image src={m.photo} alt="" width={96} height={120} /> : <span className="display">{initials(m.name)}</span>}
               </span>
-              <span className="display crew-name">{m.name}</span>
+              <span className="crew-mask"><span className="display crew-name">{m.name}</span></span>
               <span className="crew-role">{m.role}</span>
             </li>
           ))}
