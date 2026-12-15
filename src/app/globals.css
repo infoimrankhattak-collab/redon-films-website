@@ -115,7 +115,7 @@ img { max-width: 100%; display: block; }
 
 .work-preview { position: fixed; left: 0; top: 0; width: 440px; aspect-ratio: 16 / 9; pointer-events: none; z-index: 40; border-radius: 6px; overflow: hidden; opacity: 0; scale: .6; transition: opacity .35s, scale .45s cubic-bezier(.2,.7,.1,1); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
 .work-preview.is-on { opacity: 1; scale: 1; }
-.work-preview img { filter: url(#rf-liquid); position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .55s cubic-bezier(.2,.7,.1,1); }
+.work-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .55s cubic-bezier(.2,.7,.1,1); }
 .work-preview img.is-active { clip-path: inset(0 0 0 0); }
 .work-preview-tag { position: absolute; left: 12px; bottom: 12px; font: 600 11px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; background: var(--ink); color: var(--bone); padding: 6px 10px; border-radius: 999px; }
 
