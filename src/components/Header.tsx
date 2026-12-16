@@ -31,7 +31,7 @@ export default function Header() {
             <Link href="/#team">Team</Link>
           </span>
           <span className="hide-sm"><SocialIcons /></span>
-          <Link href="/#contact" style={{ padding: "12px 20px", border: "1px solid var(--bone)", borderRadius: 999 }}>Let&apos;s talk</Link>
+          <Link href="/contact" style={{ padding: "12px 20px", border: "1px solid var(--bone)", borderRadius: 999 }}>Let&apos;s talk</Link>
           <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open}
             style={{ width: 48, height: 48, borderRadius: "50%", border: "none", background: "var(--red)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6 }}>
             <span aria-hidden="true" style={{ width: 20, height: 2, background: "var(--ink)" }} />
@@ -61,7 +61,7 @@ export default function Header() {
                   We make you feel.<br /><em className="serif">Independent spirit, complete production.</em>
                 </p>
               </div>
-              <Link href="/#contact" onClick={close} className="label" style={{ alignSelf: "flex-start", fontWeight: 600, fontSize: 14, letterSpacing: "0.14em", borderBottom: "2px solid var(--ink)", paddingBottom: 6 }}>Start a project ↗</Link>
+              <Link href="/contact" onClick={close} className="label" style={{ alignSelf: "flex-start", fontWeight: 600, fontSize: 14, letterSpacing: "0.14em", borderBottom: "2px solid var(--ink)", paddingBottom: 6 }}>Start a project ↗</Link>
             </div>
             <nav aria-label="Menu" style={{ flex: "999 1 560px", minWidth: 0, display: "flex", flexDirection: "column", borderTop: "1px solid rgba(10,10,10,.35)" }}>
               {menu.map((m) => (

@@ -78,7 +78,7 @@ export default function Home() {
         </div>
         <div style={{ borderTop: "1px solid var(--ink)" }}>
           {services.map((s, i) => (
-            <Link key={s.name} href="/#contact" className="svc-row">
+            <Link key={s.name} href="/contact" className="svc-row">
               <span className="label">{String(i + 1).padStart(2, "0")}</span>
               <span className="display" style={{ fontSize: "clamp(32px, 4vw, 52px)" }}>{s.name}</span>
               <span style={{ fontSize: 16, lineHeight: 1.5, color: "#4a4740", maxWidth: 440 }}>{s.text}</span>
@@ -147,7 +147,7 @@ export default function Home() {
 
       {/* TEAM */}
       <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 05 · The team" title="The people" italic="behind the lens." action={<Link href="/#contact" className="underline-link">Work with us →</Link>} />
+        <SectionHead code="RF / 05 · The team" title="The people" italic="behind the lens." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
         <TeamShowcase team={team} />
       </section>
 
@@ -156,7 +156,7 @@ export default function Home() {
         <span className="label">RF / 06 · Have a story?</span>
         <h2 className="h2" data-reveal style={{ fontSize: "clamp(60px, 10vw, 152px)", lineHeight: 0.95 }}>Let&apos;s make<br /><em>it happen.</em></h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
-          <a href={`mailto:${site.email}?subject=Project%20brief`} style={{ padding: "18px 30px", background: "var(--ink)", color: "var(--bone)", borderRadius: 999, fontWeight: 600, fontSize: 16 }}>Prepare my brief</a>
+          <Link href="/contact" style={{ padding: "18px 30px", background: "var(--ink)", color: "var(--bone)", borderRadius: 999, fontWeight: 600, fontSize: 16 }}>Prepare my brief</Link>
           <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" style={{ padding: "18px 30px", border: "1.5px solid var(--ink)", borderRadius: 999, fontWeight: 600, fontSize: 16 }}>WhatsApp us</a>
           <a href={`mailto:${site.email}`} style={{ padding: "18px 30px", border: "1.5px solid var(--ink)", borderRadius: 999, fontWeight: 600, fontSize: 16 }}>{site.email}</a>
         </div>

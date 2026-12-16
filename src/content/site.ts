@@ -199,5 +199,5 @@ export const menu = [
   { n: "02", label: "Services", sub: "What we make", href: "/#services" },
   { n: "03", label: "Studio", sub: "How we think", href: "/#studio" },
   { n: "04", label: "Team", sub: "The people behind the lens", href: "/#team" },
-  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/#contact" },
+  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
 ];
