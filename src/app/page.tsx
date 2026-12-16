@@ -5,6 +5,7 @@ import StripHero from "@/components/heroes/StripHero";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
+import CeoMessage from "@/components/CeoMessage";
 
 // The red dot from the Redon logo, used as the marquee separator.
 const Star = () => (
@@ -109,30 +110,7 @@ export default function Home() {
       </section>
 
       {/* CEO */}
-      <section id="ceo" aria-labelledby="ceo-h" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "flex-start" }}>
-        <div style={{ flex: "1 1 320px", maxWidth: 420, display: "flex", flexDirection: "column", gap: 20 }}>
-          <span className="label" style={{ color: "var(--red)" }}>RF / 04 · A word from the CEO</span>
-          <div className="zoom" data-reveal style={{ aspectRatio: "4 / 5", position: "relative" }}>
-            <Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak, Chief Executive Officer" fill sizes="420px" style={{ objectFit: "cover" }} />
-          </div>
-        </div>
-        <div style={{ flex: "999 1 520px", minWidth: 0, display: "flex", flexDirection: "column", gap: 32 }}>
-          <span aria-hidden="true" className="display" style={{ fontSize: 160, lineHeight: 0.6, color: "var(--red)" }}>&ldquo;</span>
-          <h2 id="ceo-h" className="h2" data-reveal style={{ fontSize: "clamp(36px, 4.2vw, 64px)", lineHeight: 1.05 }}>Attention is a moment.<br /><em>Feeling stays.</em></h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: 20, fontSize: 18, lineHeight: 1.7, color: "var(--soft)", maxWidth: 760 }}>
-            <p style={{ margin: 0 }}>When we started Redon Films, we wanted to make work that people remember long after the screen goes dark. Over twenty years later, that is still the only measure we care about.</p>
-            <p style={{ margin: 0 }}>We have filmed in villages waiting for their first connection, on stages in front of ministers, and in classrooms with young people picking up a camera for the first time. Every project teaches us the same thing: when you tell a true story with care, it moves people to act.</p>
-            <p style={{ margin: 0 }}>Whether you are a development partner, a government body or a brand, we would love to hear the story you want to tell.</p>
-          </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 20, paddingTop: 24, borderTop: "1px solid var(--line)" }}>
-            <span className="serif" style={{ fontSize: 40 }}>Imran K. Khattak</span>
-            <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-              <span style={{ fontSize: 16, fontWeight: 600 }}>Imran K. Khattak</span>
-              <span style={{ fontSize: 14, color: "var(--muted)" }}>Chief Executive Officer, Redon Films</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CeoMessage />
 
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">

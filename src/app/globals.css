@@ -409,3 +409,43 @@ img { max-width: 100%; display: block; }
 .logo:hover img { opacity: 1; transform: scale(1.08); }
 .logos-more { margin: 0; max-width: 900px; text-align: center; font-size: 15px; line-height: 1.8; color: var(--muted); }
 @media (max-width: 700px) { .logos-row { justify-content: center; gap: 32px 40px; } .logo { height: 48px; } .logo img { max-width: 120px; } }
+
+/* CEO message: interview layout */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.ceo { padding: 120px var(--pad); border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 40px; }
+.ceo-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.ceo-take { color: var(--muted); font-variant-numeric: tabular-nums; }
+.ceo-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; align-items: start; }
+.ceo-photo-col { position: sticky; top: 90px; }
+.ceo-photo { position: relative; margin: 0; aspect-ratio: 4 / 5; max-height: calc(100vh - 140px); width: 100%; border-radius: 6px; overflow: hidden; background: var(--tile); }
+.ceo-photo > img { filter: grayscale(1) contrast(1.12); }
+.ceo-tint { position: absolute; inset: 0; background: var(--red); mix-blend-mode: multiply; }
+.ceo-corner { position: absolute; width: 26px; height: 26px; border: 0 solid rgba(240,239,234,.85); z-index: 2; }
+.ceo-corner.tl { left: 16px; top: 16px; border-left-width: 2px; border-top-width: 2px; }
+.ceo-corner.tr { right: 16px; top: 16px; border-right-width: 2px; border-top-width: 2px; }
+.ceo-corner.bl { left: 16px; bottom: 16px; border-left-width: 2px; border-bottom-width: 2px; }
+.ceo-corner.br { right: 16px; bottom: 16px; border-right-width: 2px; border-bottom-width: 2px; }
+.ceo-rec { position: absolute; top: 24px; right: 52px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; color: var(--bone); }
+.ceo-rec .rec { width: 9px; height: 9px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 2px rgba(10,10,10,.4); }
+.ceo-third { position: absolute; left: 0; bottom: 52px; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; }
+.ceo-third-name { background: var(--red); color: var(--ink); font-size: clamp(26px, 2.6vw, 40px); padding: 10px 20px 8px 24px; }
+.ceo-third-role { background: var(--ink); color: var(--bone); font: 600 12px var(--font-sans); letter-spacing: .14em; text-transform: uppercase; padding: 9px 20px 9px 24px; }
+.ceo-photo[data-in] .ceo-third > * { animation: ceo-slide .8s cubic-bezier(.2,.7,.1,1) both; }
+.ceo-progress { position: absolute; left: 16px; right: 16px; bottom: 30px; height: 2px; background: rgba(240,239,234,.25); z-index: 2; }
+.ceo-progress span { display: block; height: 100%; background: var(--bone); transform: scaleX(0); transform-origin: left; }
+.ceo-text-col { display: flex; flex-direction: column; gap: 8px; padding-top: 8px; }
+.ceo-quote { font-family: var(--font-serif); font-size: 200px; line-height: .8; color: var(--red); height: 90px; }
+.ceo-text p { margin: 0 0 .7em; font-family: var(--font-sans); font-weight: 500; font-size: clamp(26px, 2.6vw, 42px); line-height: 1.22; letter-spacing: -.02em; color: var(--bone); }
+.ceo-text p.ceo-accent { margin: 0; font-family: var(--font-serif); font-weight: 400; font-style: italic; font-size: clamp(44px, 5.2vw, 88px); line-height: 1; letter-spacing: -.01em; color: var(--red); }
+.ceo-text p.ceo-accent + p:not(.ceo-accent) { margin-top: .7em; }
+.ceo-text p.ceo-accent:last-child { color: var(--bone); margin-bottom: 0; }
+.ceo-sign { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 20px; }
+.ceo-sign > div { display: flex; flex-direction: column; gap: 4px; }
+.ceo-sign-name { font: italic 36px var(--font-serif); position: relative; }
+.ceo-sign-role { font-size: 14px; color: var(--muted); }
+@media (max-width: 900px) {
+  .ceo-grid { grid-template-columns: 1fr; gap: 40px; }
+  .ceo-photo-col { position: relative; top: 0; }
+  .ceo-photo { max-height: none; }
+}
+@keyframes ceo-slide { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
