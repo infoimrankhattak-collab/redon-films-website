@@ -24,12 +24,6 @@ export default function Header() {
           <Image src="/images/redon-logo.png" alt="Redon Films" width={104} height={40} priority style={{ height: 40, width: "auto" }} />
         </Link>
         <nav aria-label="Main" style={{ display: "flex", flexWrap: "wrap", gap: 28, alignItems: "center", fontSize: 14, fontWeight: 500, letterSpacing: "0.06em", textTransform: "uppercase" }}>
-          <span className="hide-sm" style={{ display: "flex", gap: 28 }}>
-            <Link href="/#work">Work</Link>
-            <Link href="/#services">Services</Link>
-            <Link href="/#studio">Studio</Link>
-            <Link href="/#team">Team</Link>
-          </span>
           <span className="hide-sm"><SocialIcons /></span>
           <Link href="/contact" style={{ padding: "12px 20px", border: "1px solid var(--bone)", borderRadius: 999 }}>Let&apos;s talk</Link>
           <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open}
