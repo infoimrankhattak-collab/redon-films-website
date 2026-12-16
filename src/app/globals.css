@@ -39,7 +39,7 @@ img { max-width: 100%; display: block; }
 
 /* marquee */
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.marquee-track { display: inline-flex; align-items: center; gap: 0 32px; padding-right: 32px; animation: marquee 28s linear infinite; }
+.marquee-track { display: inline-flex; align-items: center; gap: 0 32px; padding-right: 32px; animation: marquee 64s linear infinite; }
 .outline { color: transparent; -webkit-text-stroke: 1.5px var(--soft); font-weight: 400; }
 
 /* services rows */

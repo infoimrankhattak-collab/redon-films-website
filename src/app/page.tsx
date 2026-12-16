@@ -29,7 +29,9 @@ function SectionHead({ code, title, italic, action }: { code: string; title: str
 export default function Home() {
   const marqueeUnit = (
     <>
-      <Star /><span style={{ color: "var(--bone)" }}>You dream it.</span><span className="outline">We invent it.</span>
+      <Star /><span style={{ color: "var(--bone)" }}>Film</span><span className="outline">that stays with you.</span>
+      <Star /><span style={{ color: "var(--bone)" }}>Design</span><span className="outline">that speaks first.</span>
+      <Star /><span style={{ color: "var(--bone)" }}>Events</span><span className="outline">people remember.</span>
     </>
   );
 
@@ -41,7 +43,7 @@ export default function Home() {
       {/* MARQUEE */}
       <div aria-hidden="true" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "40px 0", overflow: "hidden", whiteSpace: "nowrap" }}>
         <div className="marquee-track" style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 76, lineHeight: 1, textTransform: "uppercase" }}>
-          {marqueeUnit}{marqueeUnit}{marqueeUnit}{marqueeUnit}{marqueeUnit}{marqueeUnit}
+          {marqueeUnit}{marqueeUnit}{marqueeUnit}{marqueeUnit}
         </div>
       </div>
 
