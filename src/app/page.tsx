@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clients, credits, projects, services, site, team } from "@/content/site";
+import { clientLogos, clients, credits, projects, services, site, team } from "@/content/site";
 import Hero from "@/components/Hero";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
@@ -136,11 +136,18 @@ export default function Home() {
       </section>
 
       {/* CLIENTS */}
-      <section aria-labelledby="clients-h" style={{ padding: "80px var(--pad)", borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 36 }}>
-        <h2 id="clients-h" className="label" style={{ margin: 0, fontWeight: 400, color: "var(--muted)" }}>Trusted by</h2>
-        <p className="display" data-reveal style={{ margin: 0, fontSize: "clamp(28px, 3.4vw, 48px)", lineHeight: 1.25 }}>
-          {clients.map((c, i) => (
-            <span key={c}>{c}{i < clients.length - 1 && <span style={{ color: "var(--red)" }}> / </span>}</span>
+      <section aria-labelledby="clients-h" className="logos">
+        <h2 id="clients-h" className="label logos-h">Good company. Great collaborations.</h2>
+        <ul className="logos-row">
+          {clientLogos.map((l, i) => (
+            <li key={l.name} className={`logo${l.tonal ? " is-tonal" : ""}`} data-reveal data-delay={i * 0.06}>
+              <Image src={l.src} alt={l.name} width={l.w} height={l.h} sizes="180px" />
+            </li>
+          ))}
+        </ul>
+        <p className="logos-more">
+          {clients.filter((c) => !["USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "Emirates"].includes(c)).map((c, i, arr) => (
+            <span key={c}>{c}{i < arr.length - 1 && <span style={{ color: "var(--red)" }}> / </span>}</span>
           ))}
         </p>
       </section>

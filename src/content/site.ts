@@ -169,6 +169,15 @@ export const team: Person[] = [
   { name: "Mehmood Rehman", role: "Team member", photo: "/images/team/mehmood-rehman.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
+export const clientLogos = [
+  { name: "Emirates", src: "/images/clients/emirates.png", w: 561, h: 399 },
+  { name: "USAID", src: "/images/clients/usaid.png", w: 727, h: 230 },
+  { name: "Internet Society", src: "/images/clients/isoc.png", w: 768, h: 263 },
+  { name: "Pakistan Telecommunication Authority", src: "/images/clients/pta.png", w: 605, h: 415 },
+  { name: "UNOPS", src: "/images/clients/unops.png", w: 728, h: 120 },
+  { name: "U.S. Department of State", src: "/images/clients/embassy.png", w: 536, h: 528, tonal: true },
+];
+
 export const clients = [
   "USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "British High Commission",
   "Emirates", "Ministry of IT", "Universal Service Fund", "HEC", "Pepsi", "Mobilink Microfinance Bank",
