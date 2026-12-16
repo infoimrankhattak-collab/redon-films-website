@@ -163,6 +163,7 @@ export const team: Person[] = [
   { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"] },
   { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"] },
   { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"] },
+  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", bio: "Works alongside our directors to plan, shoot and produce films from brief to delivery.", focus: ["Directing", "Producing"] },
   // TODO: roles for the three below
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
