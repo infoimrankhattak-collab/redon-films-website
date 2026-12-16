@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { clientLogos, clients, credits, projects, services, site, team } from "@/content/site";
-import Hero from "@/components/Hero";
+import StripHero from "@/components/heroes/StripHero";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
@@ -36,7 +36,7 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <Hero reelUrl="https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" />
+      <StripHero home reelUrl="https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" />
 
       {/* MARQUEE */}
       <div aria-hidden="true" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "40px 0", overflow: "hidden", whiteSpace: "nowrap" }}>

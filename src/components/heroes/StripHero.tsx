@@ -8,7 +8,7 @@ import { reel } from "./reel";
 gsap.registerPlugin(ScrollTrigger);
 
 // Option B: a strip of film runs past a playhead as you scroll.
-export default function StripHero() {
+export default function StripHero({ home = false, reelUrl }: { home?: boolean; reelUrl?: string }) {
   const sec = useRef<HTMLElement>(null);
   const strip = useRef<HTMLDivElement>(null);
   const tcode = useRef<HTMLSpanElement>(null);
@@ -33,9 +33,24 @@ export default function StripHero() {
   }, []);
 
   return (
-    <section ref={sec} className="optB">
+    <section ref={sec} id={home ? "top" : undefined} className={`optB${home ? " is-home" : ""}`}>
       <div className="opt-stick optB-stick">
-        <h2 className="display optB-title">We make<br />you <em>feel.</em></h2>
+        <div className="optB-head-row">
+          {home
+            ? <h1 className="display optB-title hero-in">We make<br />you <em>feel.</em></h1>
+            : <h2 className="display optB-title">We make<br />you <em>feel.</em></h2>}
+          {home && (
+            <div className="optB-intro hero-in" style={{ animationDelay: "1.8s" }}>
+              <p>An independent production studio telling stories for brands, governments and development partners. <em>Film, culture, impact.</em></p>
+              {reelUrl && (
+                <a href={reelUrl} target="_blank" rel="noopener noreferrer" className="pulse hero2-play">
+                  <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="var(--bone)" /></svg></span>
+                  Play the reel
+                </a>
+              )}
+            </div>
+          )}
+        </div>
         <div className="optB-track">
           <div ref={strip} className="optB-strip">
             {[...reel, ...reel].map((r, i) => (
