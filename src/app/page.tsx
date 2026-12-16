@@ -6,12 +6,9 @@ import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
 
+// The red dot from the Redon logo, used as the marquee separator.
 const Star = () => (
-  <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true" style={{ flex: "none" }}>
-    <g stroke="var(--red)" strokeWidth="3" strokeLinecap="round">
-      <path d="M29 3v52" /><path d="M3 29h52" /><path d="M10.6 10.6l36.8 36.8" /><path d="M47.4 10.6L10.6 47.4" />
-    </g>
-  </svg>
+  <span aria-hidden="true" style={{ flex: "none", width: 30, height: 30, borderRadius: "50%", background: "var(--red)", margin: "0 6px" }} />
 );
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
