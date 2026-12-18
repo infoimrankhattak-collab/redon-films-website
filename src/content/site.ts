@@ -211,3 +211,25 @@ export const menu = [
   { n: "04", label: "Team", sub: "The people behind the lens", href: "/#team" },
   { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
 ];
+
+// Numbers section under the hero. Set value to null until Redon confirms the real figure;
+// null values show as a placeholder and the section stays off the homepage until all are filled.
+export type Stat = { value: string | null; label: string; note?: string };
+export const stats: { lead: Stat; cards: Stat[]; row: Stat[] } = {
+  lead: { value: null, label: "People reached", note: "through films, campaigns and live events" },
+  cards: [
+    { value: null, label: "Films & documentaries", note: "Film" },
+    { value: null, label: "Events produced", note: "Events" },
+    { value: null, label: "Design & print projects", note: "Design" },
+    { value: "20+", label: "Years of storytelling", note: "Since the start" },
+  ],
+  row: [
+    { value: null, label: "Clients & partners" },
+    { value: null, label: "Districts filmed in" },
+    { value: null, label: "Countries worked in" },
+    { value: null, label: "Hours of footage" },
+    { value: null, label: "People trained" },
+    { value: null, label: "Awards & festival screenings" },
+  ],
+};
+export const statsReady = [stats.lead, ...stats.cards, ...stats.row].every((s) => s.value);

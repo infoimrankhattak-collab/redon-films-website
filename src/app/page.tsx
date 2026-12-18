@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, credits, projects, services, site, team } from "@/content/site";
+import { clientLogos, clients, credits, stats, statsReady, projects, services, site, team } from "@/content/site";
 import StripHero from "@/components/heroes/StripHero";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
 import CeoMessage from "@/components/CeoMessage";
+import Stats from "@/components/Stats";
 
 // The red dot from the Redon logo, used as the marquee separator.
 const Star = () => (
@@ -37,6 +38,9 @@ export default function Home() {
     <>
       {/* HERO */}
       <StripHero home reelUrl="https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" />
+
+      {/* NUMBERS: appears once every figure in site.ts is filled in */}
+      {statsReady && <Stats {...stats} />}
 
       {/* MARQUEE */}
       <div aria-hidden="true" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "40px 0", overflow: "hidden", whiteSpace: "nowrap" }}>
