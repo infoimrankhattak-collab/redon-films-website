@@ -23,7 +23,7 @@ function Num({ value, className }: { value: string | null; className: string }) 
         if (p < 1) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);
-    }, { threshold: 0.4 });
+    }, { threshold: 0.15 });
     io.observe(el);
     return () => io.disconnect();
   }, [value]);
@@ -34,12 +34,12 @@ export default function Stats({ lead, cards, row }: { lead: Stat; cards: Stat[];
   return (
     <section className="stats" aria-labelledby="stats-h">
       <div className="stats-head">
-        <h2 id="stats-h" className="display stats-title">Twenty years<br />in <span>numbers.</span></h2>
+        <h2 id="stats-h" className="display stats-title">A decade<br />in <span>numbers.</span></h2>
         <p>Every number here is a story someone felt: a village on screen, a stage lit up, a page that made the point.</p>
       </div>
       <div className="stats-grid">
         <div className="stats-lead">
-          <span className="label">Since the start</span>
+          <span className="label">Since 2016</span>
           <div>
             <Num value={lead.value} className="display stats-big" />
             <span className="stats-lead-label">{lead.label}</span>
