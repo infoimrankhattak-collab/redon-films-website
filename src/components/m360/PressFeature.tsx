@@ -15,8 +15,16 @@ const plates = [
 const kit = [
   ["Heidelberg 4-colour offset", "Long runs of reports, books and collateral, colour-matched sheet after sheet."],
   ["Digital printing", "Short runs, proofs and personalised pieces, fast."],
-  ["Finishing line", "UV lamination, spot UV, cutting, folding and binding."],
+  ["Finishing line", "UV lamination, spot UV, gum binding, cutting and folding."],
   ["Merchandise & packaging", "Giveaways, custom merchandise and packaging, made to the brand."],
+];
+
+const flow = [
+  ["Pre-press", "Files checked, colour-managed and imposed."],
+  ["Plates", "One plate per colour: cyan, magenta, yellow, black."],
+  ["On press", "Heidelberg 4-colour offset, colour-checked through the run."],
+  ["Finishing", "UV lamination, spot UV, gum binding, cutting and folding."],
+  ["Delivered", "Packed and delivered, ready for the launch."],
 ];
 
 const why = [
@@ -69,6 +77,18 @@ export default function PressFeature() {
         </div>
         </div>
       </div>
+
+      <div className="pf-giant" aria-hidden="true"><span>Heidelberg · 4-colour offset · Spot UV · Gum binding · UV lamination · </span><span>Heidelberg · 4-colour offset · Spot UV · Gum binding · UV lamination · </span></div>
+
+      <ol className="pf-flow">
+        {flow.map(([t, d], i) => (
+          <li key={t} data-reveal data-delay={i * 0.07}>
+            <span className="pf-flow-n display">{i + 1}</span>
+            <strong>{t}</strong>
+            <span>{d}</span>
+          </li>
+        ))}
+      </ol>
 
       <ul className="pf-why">
         {why.map(([t, d], i) => (

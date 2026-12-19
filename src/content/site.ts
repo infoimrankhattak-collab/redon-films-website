@@ -39,11 +39,14 @@ export type Project = {
   youtubeId?: string;
   facts?: { label: string; value: string }[];
   featured?: boolean;
+  /** Media 360 verticals (A–G) this project used. */
+  disciplines: string[];
 };
 
 export const projects: Project[] = [
   {
     slug: "apt-symposium-2026",
+    disciplines: ["F", "C", "A", "B"],
     category: "Event",
     code: "RF / 005",
     client: "Asia-Pacific Telecommunity · Universal Service Fund",
@@ -71,6 +74,7 @@ export const projects: Project[] = [
   },
   {
     slug: "jhuggiwala",
+    disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 001",
     client: "Universal Service Fund",
@@ -90,6 +94,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasoona-brave",
+    disciplines: ["A"],
     category: "Documentary",
     code: "RF / 002",
     client: "Lasoona",
@@ -107,6 +112,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasbela-connectivity",
+    disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 003",
     client: "Internet Society",
@@ -126,6 +132,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pta-annual-report",
+    disciplines: ["C", "D", "A"],
     category: "Design",
     code: "RF / 004",
     client: "Pakistan Telecommunication Authority",
@@ -208,7 +215,7 @@ export const credits = [
 export const menu = [
   { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
   { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#print" },
-  { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/#work" },
+  { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/work" },
   { n: "04", label: "Process", sub: "From idea to impact", href: "/#process" },
   { n: "05", label: "Team", sub: "The people behind it", href: "/#team" },
   { n: "06", label: "Contact", sub: "Bring us a real brief", href: "/contact" },

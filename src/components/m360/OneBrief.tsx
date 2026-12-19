@@ -41,7 +41,7 @@ export default function OneBrief() {
       </div>
       <div className="ob-grid">
         <div className="ob-stick">
-          <figure className="ob-fig">
+          <figure className="ob-fig" data-img-reveal>
             <Image src="/images/work/apt-2026.jpg" alt="#APT2026 branding corner at the Serena Hotel, Islamabad" fill sizes="(max-width: 900px) 100vw, 50vw" style={{ objectFit: "cover" }} />
             <span className="ob-shade" aria-hidden="true" />
             <figcaption>

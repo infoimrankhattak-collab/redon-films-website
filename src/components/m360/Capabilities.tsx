@@ -4,6 +4,24 @@ import { useState } from "react";
 import { verticals } from "@/content/site";
 import VerticalArt from "./VerticalArt";
 
+// Each discipline gets its own visual language over the picture.
+function Fx({ slug }: { slug: string }) {
+  switch (slug) {
+    case "film":
+      return <div className="cap-fx fx-film" aria-hidden="true"><i className="fx-bar t" /><i className="fx-bar b" /><span className="fx-rec label"><b />Rec · 00:00:12:04</span><span className="fx-ratio label">2.39 : 1</span></div>;
+    case "communications":
+      return <div className="cap-fx fx-comms" aria-hidden="true"><span className="fx-head display">Message received.</span><span className="fx-strip label">Campaign · PR · Public awareness · Advocacy · Behaviour change · Campaign · PR</span></div>;
+    case "design":
+      return <div className="cap-fx fx-design" aria-hidden="true">{Array.from({ length: 6 }, (_, i) => <i key={i} />)}<span className="fx-spec label">Grid 12 · Margin 24 · Barlow Condensed 800</span></div>;
+    case "events":
+      return <div className="cap-fx fx-events" aria-hidden="true"><span className="fx-live label"><b />Live · Stage A</span></div>;
+    case "training":
+      return <div className="cap-fx fx-training" aria-hidden="true"><span className="fx-note">Workshop · Day 01</span></div>;
+    default:
+      return null;
+  }
+}
+
 function Detail({ i }: { i: number }) {
   const v = verticals[i];
   return (
@@ -41,9 +59,9 @@ export default function Capabilities() {
           ))}
         </ol>
         <aside className="cap-panel" aria-live="polite">
-          <div className="cap-visual">
+          <div className="cap-visual" data-img-reveal>
             {verticals.map((v, i) => (
-              <div key={v.key} className={`cap-slide${i === active ? " is-on" : ""}`}><VerticalArt v={v} sizes="40vw" /></div>
+              <div key={v.key} className={`cap-slide${i === active ? " is-on" : ""}`}><VerticalArt v={v} sizes="40vw" /><Fx slug={v.slug} /></div>
             ))}
             <span className="cap-badge display">{verticals[active].key}</span>
           </div>

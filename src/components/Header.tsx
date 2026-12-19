@@ -58,9 +58,9 @@ export default function Header() {
               <Link href="/contact" onClick={close} className="label" style={{ alignSelf: "flex-start", fontWeight: 600, fontSize: 14, letterSpacing: "0.14em", borderBottom: "2px solid var(--ink)", paddingBottom: 6 }}>Start a project ↗</Link>
             </div>
             <nav aria-label="Menu" style={{ flex: "999 1 560px", minWidth: 0, display: "flex", flexDirection: "column", borderTop: "1px solid rgba(10,10,10,.35)" }}>
-              {menu.map((m) => (
-                <Link key={m.n} href={m.href} onClick={close} className="menu-row"
-                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "clamp(6px, 1.4vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
+              {menu.map((m, i) => (
+                <Link key={m.n} href={m.href} onClick={close} className="menu-row menu-stagger"
+                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "clamp(6px, 1.4vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)", animationDelay: `${0.12 + i * 0.06}s` }}>
                   <span style={{ fontSize: 14, letterSpacing: "0.08em" }}>{m.n}</span>
                   <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
                     <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(34px, min(7.4vw, 7.4vh), 116px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>

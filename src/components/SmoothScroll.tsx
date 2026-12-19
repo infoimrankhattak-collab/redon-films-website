@@ -37,6 +37,10 @@ export default function SmoothScroll() {
           scrollTrigger: { trigger: el, start: "top 88%", once: true },
         });
       });
+      gsap.utils.toArray<HTMLElement>("[data-img-reveal]").forEach((el) => {
+        if (reduce) return;
+        gsap.fromTo(el, { clipPath: "inset(18% 12% 18% 12% round 6px)" }, { clipPath: "inset(0% 0% 0% 0% round 6px)", ease: "none", scrollTrigger: { trigger: el, start: "top 95%", end: "top 35%", scrub: 0.6 } });
+      });
       gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
         if (reduce) return;
         gsap.fromTo(el, { yPercent: -8 }, { yPercent: 8, ease: "none", scrollTrigger: { trigger: el.parentElement, scrub: true } });
