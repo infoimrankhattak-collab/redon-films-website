@@ -21,13 +21,11 @@ function Card({ p, i, big }: { p: Person; i: number; big?: boolean }) {
   );
 }
 
-// Leadership as large cards, the rest of the team in a tighter grid.
-// Portraits are black and white; hovering one turns it Redon red.
-export default function TeamGrid({ team, leads = 4 }: { team: Person[]; leads?: number }) {
+// Everyone gets the same card. Portraits are black and white; hovering one turns it Redon red.
+export default function TeamGrid({ team }: { team: Person[] }) {
   return (
     <div className="tg">
-      <ul className="tg-lead">{team.slice(0, leads).map((p, i) => <Card key={p.name} p={p} i={i} big />)}</ul>
-      <ul className="tg-crew">{team.slice(leads).map((p, i) => <Card key={p.name} p={p} i={i + leads} />)}</ul>
+      <ul className="tg-lead">{team.map((p, i) => <Card key={p.name} p={p} i={i} big />)}</ul>
     </div>
   );
 }
