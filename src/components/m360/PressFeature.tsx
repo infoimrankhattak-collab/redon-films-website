@@ -71,7 +71,7 @@ export default function PressFeature() {
             <svg className="pf-reg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="11" fill="none" stroke="#1a1a1a" strokeWidth="1.5" /><path d="M20 2v36M2 20h36" stroke="#1a1a1a" strokeWidth="1.5" /></svg>
           </div>
           <div className="pf-bar">
-            {["#00a3e0", "#e6007e", "#ffe100", "#1a1a1a", "#7fd1ef", "#f27fbe", "#fff07f", "#8c8c8c", "#dd4738"].map((c, i) => <b key={i} style={{ background: c }} />)}
+            {["#00a3e0", "#e6007e", "#ffe100", "#1a1a1a", "#7fd1ef", "#f27fbe", "#fff07f", "#8c8c8c", "#e50914"].map((c, i) => <b key={i} style={{ background: c }} />)}
           </div>
           <span className="pf-slug label">Redon Films · Heidelberg 4/C offset · Four plates, one sheet</span>
         </div>

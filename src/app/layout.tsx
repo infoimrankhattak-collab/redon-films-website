@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", site: "@redonfilms" },
 };
 
-export const viewport: Viewport = { themeColor: "#0a0a0a" };
+export const viewport: Viewport = { themeColor: "#141414" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

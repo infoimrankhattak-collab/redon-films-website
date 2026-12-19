@@ -12,7 +12,7 @@ export default function VerticalArt({ v, sizes = "40vw", priority = false }: { v
       <div className="vart vart-print" role="img" aria-label="Four colour plates, cyan, magenta, yellow and black, in register">
         <span style={{ background: "#00a3e0" }} /><span style={{ background: "#e6007e" }} />
         <span style={{ background: "#ffe100" }} /><span style={{ background: "#1a1a1a" }} />
-        <i className="vart-bar" aria-hidden="true">{["#00a3e0", "#e6007e", "#ffe100", "#1a1a1a", "#dd4738", "#f0efea"].map((c) => <b key={c} style={{ background: c }} />)}</i>
+        <i className="vart-bar" aria-hidden="true">{["#00a3e0", "#e6007e", "#ffe100", "#1a1a1a", "#e50914", "#f0efea"].map((c) => <b key={c} style={{ background: c }} />)}</i>
       </div>
     );
   }
