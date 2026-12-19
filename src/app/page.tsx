@@ -10,8 +10,8 @@ import KineticMarquee from "@/components/m360/KineticMarquee";
 import OneBrief from "@/components/m360/OneBrief";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
-import TeamShowcase from "@/components/TeamShowcase";
-import CeoMessage from "@/components/CeoMessage";
+import TeamGrid from "@/components/m360/TeamGrid";
+import CeoNote from "@/components/m360/CeoNote";
 import Stats from "@/components/Stats";
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
@@ -79,7 +79,7 @@ export default function Home() {
       </section>
 
       {/* CEO */}
-      <CeoMessage />
+      <CeoNote />
 
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">
@@ -101,7 +101,7 @@ export default function Home() {
       {/* TEAM */}
       <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
         <SectionHead code="RF / 08 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
-        <TeamShowcase team={team} />
+        <TeamGrid team={team} />
       </section>
 
       {/* CONTACT */}
