@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Cursor from "@/components/Cursor";
 import SmoothScroll from "@/components/SmoothScroll";
 import TvIntro from "@/components/TvIntro";
+import PageTransition from "@/components/PageTransition";
 
 const barlow = Barlow_Condensed({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-barlow" });
 const dm = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-dm" });
@@ -14,10 +15,10 @@ const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: 
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Redon Films · We make you feel.", template: "%s · Redon Films" },
+  title: { default: "Redon Films · Media 360. Ideas to Impact.", template: "%s · Redon Films" },
   description: site.description,
   openGraph: {
-    title: "Redon Films · We make you feel.",
+    title: "Redon Films · Media 360. Ideas to Impact.",
     description: site.description,
     url: site.url,
     siteName: site.name,
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", site: "@redonfilms" },
 };
 
-export const viewport: Viewport = { themeColor: "#0a0a0a" };
+export const viewport: Viewport = { themeColor: "#141414" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <TvIntro />
         <SmoothScroll />
+        <PageTransition />
         <Cursor />
         <Header />
         <main>{children}</main>

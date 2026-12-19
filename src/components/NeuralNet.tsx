@@ -48,18 +48,18 @@ export default function NeuralNet() {
           const b = nodes[j];
           const d = Math.hypot(a.x - b.x, a.y - b.y);
           if (d < LINK) {
-            ctx.strokeStyle = `rgba(240,239,234,${(1 - d / LINK) * 0.16})`;
+            ctx.strokeStyle = `rgba(245,245,241,${(1 - d / LINK) * 0.16})`;
             ctx.lineWidth = 1;
             ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
           }
         }
         const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
         if (dm < REACH) {
-          ctx.strokeStyle = `rgba(221,71,56,${(1 - dm / REACH) * 0.55})`;
+          ctx.strokeStyle = `rgba(229,9,20,${(1 - dm / REACH) * 0.55})`;
           ctx.lineWidth = 1.2;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
         }
-        ctx.fillStyle = dm < REACH ? "#dd4738" : "rgba(240,239,234,.45)";
+        ctx.fillStyle = dm < REACH ? "#e50914" : "rgba(245,245,241,.45)";
         ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
       }
       if (visible && !reduce) raf = requestAnimationFrame(draw);
