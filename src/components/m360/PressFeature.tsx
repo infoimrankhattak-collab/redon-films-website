@@ -37,6 +37,7 @@ export default function PressFeature() {
       const tl = gsap.timeline({ scrollTrigger: { trigger: art.current, start: "top 85%", end: "center 45%", scrub: 0.6 } });
       plates.forEach((p, i) => tl.from(`.pf-plate-${i}`, { xPercent: p.x * 45, yPercent: p.y * 45, opacity: 0, ease: "none" }, 0));
       tl.from(".pf-reg", { opacity: 0, scale: 0.6, ease: "none" }, 0.6);
+      [3, 6, 9].forEach((r, i) => gsap.fromTo(`.pf-sheet.s${i + 1}`, { rotation: 0 }, { rotation: r, ease: "none", scrollTrigger: { trigger: art.current, start: "top 90%", end: "center 40%", scrub: 0.6 } }));
     });
     return () => mm.revert();
   }, []);
@@ -53,6 +54,8 @@ export default function PressFeature() {
           </ul>
         </div>
 
+        <div className="pf-art-wrap">
+        <span className="pf-sheet s1" aria-hidden="true" /><span className="pf-sheet s2" aria-hidden="true" /><span className="pf-sheet s3" aria-hidden="true" />
         <div ref={art} className="pf-art" aria-hidden="true">
           <span className="pf-crop tl" /><span className="pf-crop tr" /><span className="pf-crop bl" /><span className="pf-crop br" />
           <div className="pf-plates">
@@ -63,6 +66,7 @@ export default function PressFeature() {
             {["#00a3e0", "#e6007e", "#ffe100", "#1a1a1a", "#7fd1ef", "#f27fbe", "#fff07f", "#8c8c8c", "#dd4738"].map((c, i) => <b key={i} style={{ background: c }} />)}
           </div>
           <span className="pf-slug label">Redon Films · Heidelberg 4/C offset · Four plates, one sheet</span>
+        </div>
         </div>
       </div>
 

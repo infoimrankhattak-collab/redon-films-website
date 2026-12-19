@@ -6,16 +6,13 @@ import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
 import PressFeature from "@/components/m360/PressFeature";
 import Process360 from "@/components/m360/Process360";
+import KineticMarquee from "@/components/m360/KineticMarquee";
+import OneBrief from "@/components/m360/OneBrief";
 import WorkIndex from "@/components/WorkIndex";
 import NeuralNet from "@/components/NeuralNet";
 import TeamShowcase from "@/components/TeamShowcase";
 import CeoMessage from "@/components/CeoMessage";
 import Stats from "@/components/Stats";
-
-// The red dot from the Redon logo, used as the marquee separator.
-const Star = () => (
-  <span aria-hidden="true" style={{ flex: "none", width: 30, height: 30, borderRadius: "50%", background: "var(--red)", margin: "0 6px" }} />
-);
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
   return (
@@ -30,27 +27,13 @@ function SectionHead({ code, title, italic, action }: { code: string; title: str
 }
 
 export default function Home() {
-  const marqueeUnit = (
-    <>
-      {verticals.map((v, i) => (
-        <span key={v.key} style={{ display: "contents" }}>
-          <Star /><span className={i % 2 ? "outline" : undefined} style={i % 2 ? undefined : { color: "var(--bone)" }}>{v.short}</span>
-        </span>
-      ))}
-    </>
-  );
-
   return (
     <>
       {/* HERO */}
       <Hero360 />
 
-      {/* <div aria-hidden="true" style={{ background: "var(--ink-2)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "40px 0", overflow: "hidden", whiteSpace: "nowrap" }}>
-        <div className="marquee-track" style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 76, lineHeight: 1, textTransform: "uppercase" }}>
-          {marqueeUnit}{marqueeUnit}{marqueeUnit}{marqueeUnit}
-        </div>
-      </div>: the seven verticals */}
-      MARQUEE
+      {/* MARQUEE: reacts to scroll speed */}
+      <KineticMarquee />
 
       {/* BRAND STATEMENT + 360 WHEEL */}
       <Manifesto />
@@ -63,6 +46,9 @@ export default function Home() {
 
       {/* IN-HOUSE PRINT */}
       <PressFeature />
+
+      {/* ONE BRIEF, SEVEN OUTPUTS */}
+      <OneBrief />
 
       {/* IDEAS TO IMPACT */}
       <Process360 />
