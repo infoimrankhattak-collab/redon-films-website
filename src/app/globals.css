@@ -1039,9 +1039,9 @@ img { max-width: 100%; display: block; }
 .fm { position: relative; height: 240svh; background: var(--ink); }
 .fm-stick { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; justify-content: center; }
 .fm-media { position: absolute; inset: 0; clip-path: inset(16% 22% 16% 22% round 18px); }
-.fm-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(5,5,5,.25), rgba(5,5,5,.75)); }
+.fm-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(5,5,5,.5), rgba(5,5,5,.8)); }
 .fm-a, .fm-b { position: relative; z-index: 1; text-align: center; }
-.fm-a { position: absolute; font-size: clamp(56px, 9vw, 160px); font-weight: 800; line-height: .84; mix-blend-mode: difference; color: var(--bone); }
+.fm-a { position: absolute; font-size: clamp(56px, 9vw, 160px); font-weight: 800; line-height: .84; color: var(--bone); text-shadow: 0 6px 40px rgba(0,0,0,.45); }
 .fm-a span, .fm-big span { color: var(--red); }
 .fm-a span { mix-blend-mode: normal; }
 .fm-b { display: flex; flex-direction: column; align-items: center; gap: 32px; opacity: 0; }
