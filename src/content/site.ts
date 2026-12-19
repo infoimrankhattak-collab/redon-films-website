@@ -9,9 +9,10 @@ export const site = {
   phone: "+92 333 2057534",
   whatsapp: "https://wa.me/923332057534",
   address: "Second Floor, F-11 Markaz, Islamabad",
-  tagline: "We make you feel.",
+  tagline: "Media 360. Ideas to Impact.",
+  positioning: "An integrated Media 360, creative, communications & production company.",
   description:
-    "Redon Films is an independent creative production studio in Islamabad, Pakistan. Documentaries, brand films, events, design and training for brands, governments and development partners.",
+    "Redon Films is an integrated Media 360 company in Islamabad, Pakistan: film and video, strategic communications, design and branding, in-house printing, digital, events and training, from the first idea to the final impact.",
   socials: [
     { name: "Instagram", href: "https://instagram.com/redonfilms" },
     { name: "LinkedIn", href: "https://pk.linkedin.com/company/redonfilms" },
@@ -205,12 +206,83 @@ export const credits = [
 ] as const;
 
 export const menu = [
-  { n: "01", label: "Work", sub: "Stories that go somewhere", href: "/#work" },
-  { n: "02", label: "Services", sub: "What we make", href: "/#services" },
-  { n: "03", label: "Studio", sub: "How we think", href: "/#studio" },
-  { n: "04", label: "Team", sub: "The people behind the lens", href: "/#team" },
-  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
+  { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
+  { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#print" },
+  { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/#work" },
+  { n: "04", label: "Process", sub: "From idea to impact", href: "/#process" },
+  { n: "05", label: "Team", sub: "The people behind it", href: "/#team" },
+  { n: "06", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
 ];
+
+// THE SEVEN VERTICALS (Media 360). Service lists from Imran's brief, 19 Dec 2026.
+export type Vertical = {
+  key: string; slug: string; name: string; short: string; line: string; text: string;
+  services: string[]; image?: string; imageAlt?: string; art?: "print" | "digital";
+};
+export const verticals: Vertical[] = [
+  {
+    key: "A", slug: "film", name: "Film & Video Production", short: "Film",
+    line: "Stories people feel.",
+    text: "Documentaries, corporate films and commercials, shot by our own crews from remote villages to national stages.",
+    services: ["Documentary filmmaking", "Corporate films", "Television commercials", "Promotional videos", "Animation & motion graphics", "Photography & videography", "Interviews & digital storytelling"],
+    image: "/images/work/lasbela.jpg", imageAlt: "A woman in Lasbela, from our Internet Society documentary",
+  },
+  {
+    key: "B", slug: "communications", name: "Strategic Communications & Media", short: "Communications",
+    line: "Messages that move people.",
+    text: "Strategy, PR and campaigns that change what people know, think and do, built for governments, UN agencies and development partners.",
+    services: ["Strategic communication", "Public relations", "Media campaigns", "Public awareness campaigns", "Advocacy campaigns", "Behaviour change communication", "Content development", "Communication strategies"],
+    image: "/images/work/jhuggiwala.jpg", imageAlt: "Field work from The Jhuggiwala Story",
+  },
+  {
+    key: "C", slug: "design", name: "Creative Design & Branding", short: "Design",
+    line: "Identities that speak first.",
+    text: "Brands, annual reports and campaign visuals with a clear editorial voice, on screen and on paper.",
+    services: ["Corporate branding & identity", "Graphic design", "Illustration", "Annual reports", "Publications & editorial design", "Brochures & catalogues", "Infographics", "Campaign key visuals", "Corporate stationery"],
+    image: "/images/work/pta-annual-report.jpg", imageAlt: "The PTA Annual Report, designed and printed by Redon",
+  },
+  {
+    key: "D", slug: "print", name: "Printing & Production", short: "Print",
+    line: "Printed under our own roof.",
+    text: "Our in-house Heidelberg 4-colour offset press and finishing line take a design from screen to finished piece without leaving the building.",
+    services: ["Offset printing", "Digital printing", "UV lamination", "Spot UV", "Corporate printing", "Promotional materials", "Giveaways & custom merchandise", "Packaging solutions"],
+    art: "print",
+  },
+  {
+    key: "E", slug: "digital", name: "Digital & Technology", short: "Digital",
+    line: "Built to be found and used.",
+    text: "Websites, software and campaigns that run online, with the content to keep them alive.",
+    services: ["Website development", "Software development", "Digital advertising", "Digital marketing", "Social media management", "Digital content solutions", "Online campaigns"],
+    art: "digital",
+  },
+  {
+    key: "F", slug: "events", name: "Events & Experiential", short: "Events",
+    line: "Rooms people remember.",
+    text: "Conferences, symposiums and launches, branded, staged, filmed and documented by one team.",
+    services: ["Event management", "Conferences & symposiums", "Exhibition branding", "Stage & screen production", "Event photography & videography", "Event collateral", "Corporate events"],
+    image: "/images/work/apt-2026.jpg", imageAlt: "The #APT2026 branding corner at the Serena Hotel, Islamabad",
+  },
+  {
+    key: "G", slug: "training", name: "Training & Capacity Building", short: "Training",
+    line: "Skills that stay behind.",
+    text: "Hands-on programmes that leave teams and young creatives able to tell their own stories.",
+    services: ["Media training", "Communication workshops", "Digital literacy", "Organizational capacity building", "Creative & technical training"],
+    image: "/images/studio.jpg", imageAlt: "A Redon Films workshop session",
+  },
+];
+
+// Ideas to Impact: how one brief moves through the studio.
+export const steps = [
+  { n: "01", name: "Idea", text: "We start with what has to change, and who has to feel it.", uses: ["B"] },
+  { n: "02", name: "Strategy", text: "Audiences, messages and channels, set before anything is made.", uses: ["B", "E"] },
+  { n: "03", name: "Create", text: "Concepts, scripts, identities and key visuals from one creative team.", uses: ["A", "C"] },
+  { n: "04", name: "Produce", text: "Our own crews shoot, edit, animate and grade.", uses: ["A"] },
+  { n: "05", name: "Print", text: "Reports, collateral and merchandise come off our own Heidelberg press.", uses: ["D"] },
+  { n: "06", name: "Distribute", text: "Websites, social, digital ads and media placements put it in front of people.", uses: ["E", "B"] },
+  { n: "07", name: "Activate", text: "Events, exhibitions and training take it into the room.", uses: ["F", "G"] },
+];
+
+export const sectors = ["Government", "UN agencies", "Development partners", "NGOs", "Corporates", "Private sector"];
 
 // Numbers section under the hero.
 // PLACEHOLDER FIGURES (requested by Imran, 18 Dec 2026). Replace with real numbers before launch.

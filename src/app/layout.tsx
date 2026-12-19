@@ -14,10 +14,10 @@ const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: 
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Redon Films · We make you feel.", template: "%s · Redon Films" },
+  title: { default: "Redon Films · Media 360. Ideas to Impact.", template: "%s · Redon Films" },
   description: site.description,
   openGraph: {
-    title: "Redon Films · We make you feel.",
+    title: "Redon Films · Media 360. Ideas to Impact.",
     description: site.description,
     url: site.url,
     siteName: site.name,

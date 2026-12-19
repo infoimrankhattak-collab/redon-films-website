@@ -40,7 +40,7 @@ export default function Header() {
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16, paddingBottom: "clamp(12px, 2.2vh, 24px)", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
             <Image src="/images/redon-logo.png" alt="Redon Films" width={146} height={56} style={{ height: 56, width: "auto" }} />
             <div className="label hide-sm" style={{ display: "flex", flexWrap: "wrap", gap: 32, color: "var(--bone)", letterSpacing: "0.14em" }}>
-              <span>Film · Culture · Impact</span><span>Islamabad / Worldwide</span>
+              <span>Media 360 · Ideas to impact</span><span>Islamabad / Worldwide</span>
             </div>
             <button type="button" onClick={close} aria-label="Close menu"
               style={{ width: 56, height: 56, borderRadius: "50%", border: "1.5px solid var(--ink)", background: "transparent", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -52,7 +52,7 @@ export default function Header() {
               <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 <span className="label" style={{ letterSpacing: "0.14em" }}>Menu / RF</span>
                 <p style={{ margin: 0, fontWeight: 600, fontSize: "clamp(30px, 3vw, 44px)", lineHeight: 1.05, letterSpacing: "-0.035em" }}>
-                  We make you feel.<br /><em className="serif">Independent spirit, complete production.</em>
+                  Media 360.<br /><em className="serif">One partner for every media solution.</em>
                 </p>
               </div>
               <Link href="/contact" onClick={close} className="label" style={{ alignSelf: "flex-start", fontWeight: 600, fontSize: 14, letterSpacing: "0.14em", borderBottom: "2px solid var(--ink)", paddingBottom: 6 }}>Start a project ↗</Link>
@@ -63,7 +63,7 @@ export default function Header() {
                   style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "clamp(6px, 1.4vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
                   <span style={{ fontSize: 14, letterSpacing: "0.08em" }}>{m.n}</span>
                   <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                    <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(36px, min(8vw, 8.6vh), 128px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>
+                    <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(34px, min(7.4vw, 7.4vh), 116px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>
                     <span className="label" style={{ letterSpacing: "0.14em" }}>{m.sub}</span>
                   </span>
                   <svg viewBox="0 0 64 64" style={{ width: "clamp(28px, 6vh, 64px)", height: "auto" }} fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M8 56L56 8" /><path d="M22 8h34v34" /></svg>
@@ -72,7 +72,7 @@ export default function Header() {
             </nav>
           </div>
           <div className="label" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, marginTop: "clamp(12px, 2.6vh, 28px)", paddingTop: 16, borderTop: "1px solid rgba(10,10,10,.35)", letterSpacing: "0.14em" }}>
-            <span>Stories that go somewhere</span><span>Redon Films © 2026</span>
+            <span>Film · Communications · Design · Print · Digital · Events · Training</span><span>Redon Films © 2026</span>
           </div>
         </div>
       )}
