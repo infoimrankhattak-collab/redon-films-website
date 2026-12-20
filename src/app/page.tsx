@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, stats, statsReady, projects, site, team, verticals } from "@/content/site";
+import { clientLogos, clients, stats, statsReady, projects, showreel, site, team, verticals } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
@@ -39,8 +39,8 @@ export default function Home() {
       {/* BRAND STATEMENT + 360 WHEEL */}
       <Manifesto />
 
-      {/* FILM MOMENT: a real film, opening out to full screen */}
-      <FilmMoment image="/images/work/jhuggiwala.jpg" alt="Technicians at work in The Jhuggiwala Story" youtubeId="s89JDyuNDbs" title="The Jhuggiwala Story" />
+      {/* SHOWREEL: opens out to full screen as you scroll */}
+      <FilmMoment image={showreel.poster} alt={showreel.posterAlt} youtubeId={showreel.youtubeId} />
 
       {/* NUMBERS: appears once every figure in site.ts is filled in */}
       {statsReady && <Stats {...stats} />}

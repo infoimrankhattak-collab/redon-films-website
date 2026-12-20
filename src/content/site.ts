@@ -212,6 +212,15 @@ export const credits = [
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
 
+// SHOWREEL: put the YouTube ID of Redon's showreel here.
+// TEMPORARY: until Imran sends it, this plays The Jhuggiwala Story.
+export const showreel = {
+  youtubeId: "s89JDyuNDbs",
+  poster: "/images/work/jhuggiwala.jpg",
+  posterAlt: "Technicians at work in The Jhuggiwala Story",
+  isPlaceholder: true,
+};
+
 export const menu = [
   { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
   { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#print" },
