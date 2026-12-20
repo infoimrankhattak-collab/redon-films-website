@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "apt-symposium-2026",
+    "disciplines": [
+      "F",
+      "C",
+      "A",
+      "B"
+    ],
+    "category": "Event",
+    "code": "RF / 005",
+    "client": "Asia-Pacific Telecommunity · Universal Service Fund",
+    "title": "APT Symposium 2026 on Digital Transformation and the Universal Service Fund",
+    "name": "APT Symposium 2026",
+    "summary": "Three days, eleven sessions and delegates from across the Asia-Pacific, staged, branded, covered and documented at the Serena Hotel, Islamabad.",
+    "body": [
+      "The Asia-Pacific Telecommunity (APT) Symposium 2026 brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
+      "The programme ran through an opening ceremony and eleven sessions on the Tokyo Statement 2025, infrastructure for underserved areas, affordable access, USF governance, the gender digital divide, local content and future technology readiness.",
+      "Venue branding carried an Islamabad cityscape artwork and the #APT2026 identity across every surface, from the lobby branding corner to the stage. The event closed with a full report book covering every session, the media coverage and the social reach."
+    ],
+    "quote": "Connecting people. Enabling inclusion.",
+    "tags": [
+      "Event production",
+      "Venue branding",
+      "Coverage",
+      "Report book"
+    ],
+    "discipline": "Event · Production · Report",
+    "image": "/images/work/apt-2026.jpg",
+    "imageAlt": "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
+    "facts": [
+      {
+        "label": "Dates",
+        "value": "13–15 Oct 2026"
+      },
+      {
+        "label": "Sessions",
+        "value": "11"
+      },
+      {
+        "label": "Participants",
+        "value": "200+"
+      },
+      {
+        "label": "Venue",
+        "value": "Serena Hotel, Islamabad"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "jhuggiwala",
+    "disciplines": [
+      "A",
+      "B"
+    ],
+    "category": "Documentary",
+    "code": "RF / 001",
+    "client": "Universal Service Fund",
+    "title": "A village, reconnected.",
+    "name": "The Jhuggiwala Story",
+    "summary": "A once-remote village tells, in its own voice, what changed when the connection arrived.",
+    "body": [
+      "The Jhuggiwala Story follows a village that was once cut off, and the changes that came with connectivity.",
+      "Residents tell their own stories about access, opportunity and what a connection makes possible in daily life."
+    ],
+    "quote": "Digital inclusion, told by the people who live it.",
+    "tags": [
+      "Documentary film",
+      "Digital inclusion",
+      "Field production"
+    ],
+    "discipline": "Documentary",
+    "image": "/images/work/jhuggiwala.jpg",
+    "imageAlt": "Technicians installing equipment for The Jhuggiwala Story",
+    "youtubeId": "s89JDyuNDbs"
+  },
+  {
+    "slug": "lasoona-brave",
+    "disciplines": [
+      "A"
+    ],
+    "category": "Documentary",
+    "code": "RF / 002",
+    "client": "Lasoona",
+    "title": "Brave, on their own terms.",
+    "name": "Lasoona Brave Project",
+    "summary": "Community stories from Swat and Nowshera, carried by the people and places themselves.",
+    "body": [
+      "The production took the team into communities in Swat and Nowshera, letting the people and places carry the story."
+    ],
+    "tags": [
+      "Documentary film",
+      "Community",
+      "Field production"
+    ],
+    "discipline": "Documentary",
+    "image": "/images/work/lasoona.jpg",
+    "imageAlt": "A trainee at work in the Lasoona Brave Project",
+    "youtubeId": "plvHzvbDIGc"
+  },
+  {
+    "slug": "lasbela-connectivity",
+    "disciplines": [
+      "A",
+      "B"
+    ],
+    "category": "Documentary",
+    "code": "RF / 003",
+    "client": "Internet Society",
+    "title": "The signal reaches Lasbela.",
+    "name": "Lasbela connectivity",
+    "summary": "Girls in rural Lasbela, Balochistan, tackling inequality through the internet.",
+    "body": [
+      "The documentary follows girls in Lasbela, Balochistan, who use connectivity to challenge inequality.",
+      "It shows access through learning, ambition and everyday use rather than statistics."
+    ],
+    "quote": "Connection, seen through the eyes of the people it empowers.",
+    "tags": [
+      "Documentary film",
+      "Digital inclusion",
+      "Development communications"
+    ],
+    "discipline": "Documentary",
+    "image": "/images/work/lasbela.jpg",
+    "imageAlt": "A smiling woman in Lasbela from the Connecting Pakistan documentary",
+    "youtubeId": "F0aSyRMBrLE"
+  },
+  {
+    "slug": "pta-annual-report",
+    "disciplines": [
+      "C",
+      "D",
+      "A"
+    ],
+    "category": "Design",
+    "code": "RF / 004",
+    "client": "Pakistan Telecommunication Authority",
+    "title": "A year, beautifully told.",
+    "name": "PTA Annual Report",
+    "summary": "The annual report designed and printed, and the film for its official launch.",
+    "body": [
+      "Redon Films designed and printed the PTA Annual Report and produced the film for its launch.",
+      "Design, print and film worked as one system, giving the year's data and milestones a clear editorial voice on the page and on screen."
+    ],
+    "tags": [
+      "Design & print",
+      "Launch film"
+    ],
+    "discipline": "Brand film · Design",
+    "image": "/images/work/pta-annual-report.jpg",
+    "imageAlt": "Collage of news coverage from the PTA Annual Report launch film",
+    "youtubeId": "Nz6HF2eDh6Q"
+  }
+]
