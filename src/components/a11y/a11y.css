@@ -1,0 +1,94 @@
+/* ===== Accessibility widget (self-contained; all classes prefixed a11y) ===== */
+
+/* Skip link: hidden until focused by keyboard */
+.a11y-skip { position: fixed; left: 16px; top: -80px; z-index: 100; padding: 12px 18px; border-radius: 8px; background: #fff; color: #000; font: 600 15px var(--font-sans); transition: top .2s; }
+.a11y-skip:focus { top: 16px; outline: 3px solid #ffd400; outline-offset: 2px; }
+
+/* Clear keyboard focus everywhere (mouse clicks are unaffected) */
+:focus-visible { outline: 3px solid #ffd400 !important; outline-offset: 3px !important; }
+
+/* Floating button */
+.a11y-fab { position: fixed; left: 20px; bottom: 20px; z-index: 96; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--bone, #f5f5f1); background: #1f4fd1; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.45); cursor: pointer; transition: transform .2s; }
+.a11y-fab:hover { transform: scale(1.06); }
+.a11y-fab svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.a11y-dot { position: absolute; top: 2px; right: 2px; width: 12px; height: 12px; border-radius: 50%; background: #ffd400; border: 2px solid #1f4fd1; }
+
+/* Panel */
+.a11y-panel { position: fixed; left: 20px; bottom: 84px; z-index: 96; width: min(360px, calc(100vw - 40px)); max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; padding: 18px; border-radius: 14px; background: #fff; color: #111; box-shadow: 0 24px 70px rgba(0,0,0,.55); font: 400 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: normal; text-transform: none; }
+.a11y-panel[hidden] { display: none; }
+.a11y-panel * { font-family: inherit !important; letter-spacing: normal !important; word-spacing: normal !important; }
+.a11y-panel button { font: inherit; color: inherit; cursor: pointer; }
+.a11y-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.a11y-head h2 { margin: 0; font-size: 19px; font-weight: 700; }
+.a11y-close { width: 36px; height: 36px; border-radius: 50%; border: 0; background: #eee; display: flex; align-items: center; justify-content: center; }
+.a11y-close svg, .a11y-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.a11y-size { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; margin-bottom: 10px; border-radius: 10px; background: #f2f2f2; }
+.a11y-size-label { font-weight: 600; }
+.a11y-size-ctrl { display: flex; align-items: center; gap: 8px; }
+.a11y-size-ctrl button { width: 44px; height: 36px; border-radius: 8px; border: 1px solid #bbb; background: #fff; font-weight: 700 !important; }
+.a11y-size-ctrl button:disabled { opacity: .4; cursor: default; }
+.a11y-size-ctrl output { min-width: 48px; text-align: center; font-weight: 600; }
+
+.a11y-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.a11y-tile { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 84px; padding: 12px; border-radius: 10px; border: 2px solid #ddd; background: #fff; text-align: left; }
+.a11y-tile:hover { border-color: #1f4fd1; }
+.a11y-tile[aria-pressed="true"] { border-color: #1f4fd1; background: #1f4fd1; color: #fff; }
+.a11y-icon { display: flex; }
+.a11y-tile-label { font-weight: 600; font-size: 14px; line-height: 1.2; }
+.a11y-check { position: absolute; top: 10px; right: 10px; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #bbb; }
+.a11y-tile[aria-pressed="true"] .a11y-check { border-color: #fff; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f4fd1' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 12px no-repeat; }
+
+.a11y-reset { width: 100%; margin-top: 12px; padding: 12px; border-radius: 10px; border: 0; background: #111; color: #fff !important; font-weight: 600 !important; }
+.a11y-reset:disabled { opacity: .35; cursor: default; }
+.a11y-note { margin: 10px 0 0; font-size: 12px; color: #555; text-align: center; }
+
+@media (max-width: 520px) {
+  .a11y-fab { left: 14px; bottom: 14px; width: 48px; height: 48px; }
+  .a11y-panel { left: 10px; right: 10px; bottom: 72px; width: auto; }
+}
+
+/* ===== Page modifications (scoped to the site, never the panel) ===== */
+
+/* Text size: enlarges reading text (body copy, labels, links, buttons, forms).
+   Giant display headlines are already huge and are left alone so they do not break the layout. */
+html.a11y-t1 :is(main, footer, header) :is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label):not(:is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label) *) { zoom: 1.15; }
+html.a11y-t2 :is(main, footer, header) :is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label):not(:is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label) *) { zoom: 1.3; }
+html.a11y-t3 :is(main, footer, header) :is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label):not(:is(p, li, dd, dt, label, input, textarea, select, button, figcaption, blockquote, small, .label) *) { zoom: 1.5; }
+
+/* High contrast: brighter greys, pure black, stronger red */
+html.a11y-contrast { --ink: #000; --ink-2: #000; --bone: #fff; --muted: #e6e6e6; --soft: #fff; --line: #9a9a9a; --tile: #111; --red: #ff3b3b; }
+html.a11y-contrast, html.a11y-contrast body { background: #000; }
+html.a11y-contrast :is(main, header, footer) img { filter: contrast(1.1); }
+
+/* Solid text where the site uses outlined letters */
+html:is(.a11y-contrast, .a11y-readable) .outline { color: var(--bone); -webkit-text-stroke: 0; }
+
+/* Grayscale */
+html.a11y-gray { filter: grayscale(1); }
+
+/* Readable font */
+html.a11y-readable :is(main, header, footer, [role="dialog"]:not(.a11y-panel)) :is(*, *::before, *::after) { font-family: Verdana, Tahoma, "Segoe UI", Arial, sans-serif !important; font-style: normal !important; }
+
+/* Text spacing (WCAG 1.4.12 values) */
+html.a11y-spacing :is(main, footer) :is(p, li, dd, blockquote, figcaption) { line-height: 1.7 !important; letter-spacing: .12em !important; word-spacing: .16em !important; }
+html.a11y-spacing :is(main, footer) p { margin-bottom: 1.2em; }
+
+/* Highlight links */
+html.a11y-links :is(main, header, footer, [role="dialog"]:not(.a11y-panel)) a { text-decoration: underline !important; text-underline-offset: 4px; text-decoration-thickness: 2px; outline: 2px dashed #ffd400; outline-offset: 3px; }
+
+/* Stop animations */
+html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+html.a11y-motion [data-reveal], html.a11y-motion.js [data-reveal] { opacity: 1 !important; transform: none !important; }
+html.a11y-motion [data-img-reveal] { clip-path: none !important; }
+html.a11y-motion [data-parallax] { transform: none !important; }
+html.a11y-motion :is(.grain, .leak, .tv) { display: none !important; }
+
+/* Big cursor (replaces the site's custom cursor) */
+html.a11y-cursor :is(.cur, .ring) { display: none !important; }
+html.a11y-cursor, html.a11y-cursor * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M6 4l32 18-14 4-7 15z' fill='%23000' stroke='%23fff' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") 6 4, auto !important; }
+html.a11y-cursor :is(a, button, [role="button"], label, summary, select), html.a11y-cursor :is(a, button) * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M6 4l32 18-14 4-7 15z' fill='%23ffd400' stroke='%23000' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E") 6 4, pointer !important; }
+
+/* Reading guide */
+.a11y-guide-line { position: fixed; left: 0; right: 0; top: -6px; height: 12px; z-index: 95; pointer-events: none; background: rgba(255, 212, 0, .35); border-top: 2px solid #ffd400; border-bottom: 2px solid #ffd400; will-change: transform; }
+@media (pointer: coarse) { .a11y-guide-line { display: none; } }
