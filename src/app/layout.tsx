@@ -8,6 +8,7 @@ import Cursor from "@/components/Cursor";
 import SmoothScroll from "@/components/SmoothScroll";
 import TvIntro from "@/components/TvIntro";
 import PageTransition from "@/components/PageTransition";
+import SiteChrome from "@/components/SiteChrome";
 
 const barlow = Barlow_Condensed({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-barlow" });
 const dm = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-dm" });
@@ -35,13 +36,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${barlow.variable} ${dm.variable} ${instrument.variable}`}>
       <body>
-        <TvIntro />
-        <SmoothScroll />
-        <PageTransition />
-        <Cursor />
-        <Header />
-        <main>{children}</main>
-        <Footer />
+        <SiteChrome
+          top={
+            <>
+              <TvIntro />
+              <SmoothScroll />
+              <PageTransition />
+              <Cursor />
+              <Header />
+            </>
+          }
+          bottom={<Footer />}
+        >
+          {children}
+        </SiteChrome>
       </body>
     </html>
   );
