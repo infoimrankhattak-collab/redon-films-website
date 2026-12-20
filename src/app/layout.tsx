@@ -8,6 +8,7 @@ import Cursor from "@/components/Cursor";
 import SmoothScroll from "@/components/SmoothScroll";
 import TvIntro from "@/components/TvIntro";
 import PageTransition from "@/components/PageTransition";
+import ChatBot from "@/components/chat/ChatBot";
 
 const barlow = Barlow_Condensed({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-barlow" });
 const dm = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-dm" });
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main>{children}</main>
         <Footer />
+        <ChatBot />
       </body>
     </html>
   );
