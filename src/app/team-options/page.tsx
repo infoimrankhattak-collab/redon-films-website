@@ -9,6 +9,10 @@ import TeamFilmStrip from "@/components/m360/team/TeamFilmStrip";
 import TeamAccordion from "@/components/m360/team/TeamAccordion";
 import TeamOrbit from "@/components/m360/team/TeamOrbit";
 import TeamSlates from "@/components/m360/team/TeamSlates";
+import TeamStack from "@/components/m360/team/TeamStack";
+import TeamTable from "@/components/m360/team/TeamTable";
+import TeamLetterbox from "@/components/m360/team/TeamLetterbox";
+import TeamPasses from "@/components/m360/team/TeamPasses";
 
 export const metadata: Metadata = { title: "Team options", robots: { index: false, follow: false } };
 
@@ -27,8 +31,20 @@ export default function TeamOptions() {
         <span className="label" style={{ color: "var(--red)" }}>Team section options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how we meet the crew.</h1>
         <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>
-          Round two: four new ways to show the team. Every person gets the same size in each. The current version is on the <Link href="/#team" className="underline-link">homepage</Link>.
+          Round three: four more ways to show the team, newest first. Every person gets the same size in each. The current version is on the <Link href="/#team" className="underline-link">homepage</Link>.
         </p>
+      </div>
+      <Divider code="Option I" name="The deck" text="One big card per person. As you scroll, each new card slides up and stacks on top of the last, like a deck being dealt, alternating black and Redon red." />
+      <section style={{ paddingBottom: 120 }}><TeamStack team={team} /></section>
+      <Divider code="Option J" name="The polaroid table" text="The crew as polaroids scattered on a table. Pick any photo up and drag it around, and it comes to the top. On a phone they sit in a loose pile." />
+      <section style={{ paddingBottom: 120 }}><TeamTable team={team} /></section>
+      <Divider code="Option K" name="The widescreen index" text="Big names in a tall list. Point at a name and the row opens into a widescreen film frame of that person, black bars and all, with their bio." />
+      <section style={{ paddingBottom: 120 }}><TeamLetterbox team={team} /></section>
+      <Divider code="Option L" name="The crew passes" text="Everyone wears their all-access crew pass on a red Redon lanyard. The passes sway gently and swing when you touch one." />
+      <section style={{ paddingBottom: 120 }}><TeamPasses team={team} /></section>
+      <div className="opt-divider" style={{ paddingTop: 40 }}>
+        <span className="label" style={{ color: "var(--muted)" }}>Round two</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>The second round (contact sheet, slices, orbit, slates) and the first round are below.</p>
       </div>
       <Divider code="Option E" name="The contact sheet" text="The crew as frames on two rolls of film drifting past. Hover and the roll stops, the frame zooms in and gets circled in red grease pencil, the way editors mark the good take." />
       <section style={{ paddingBottom: 120 }}><TeamFilmStrip team={team} /></section>
