@@ -75,7 +75,6 @@ export default function FilmMoment({ image, alt, youtubeId }: { image: string; a
           </span>
           <span className="fm-cta-dot" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="currentColor" /></svg></span>
         </button>
-        <p className="fm-sub label" aria-hidden="true">Film · Communications · Design · Print · Digital · Events · Training</p>
       </div>
 
       {open && (

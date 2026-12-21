@@ -19,13 +19,11 @@ export default function Hero360() {
   const mag = useRef<HTMLSpanElement>(null);
   const dial = useRef<SVGSVGElement>(null);
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    if (paused) return;
     const id = setInterval(() => setActive((a) => (a + 1) % verticals.length), 2800);
     return () => clearInterval(id);
-  }, [paused]);
+  }, []);
 
   useEffect(() => {
     const mm = gsap.matchMedia();
@@ -102,22 +100,12 @@ export default function Hero360() {
       <div className="h360-foot">
         <div className="h360-lead hero-in" style={{ animationDelay: "1.9s" }}>
           <p className="h360-statement">Ideas to <em>impact.</em></p>
-          <p className="h360-sub">An integrated media, creative, communications and production company. Strategy, film, design, our own print press, digital, events and training, under one roof and one team.</p>
+          <p className="h360-sub">An integrated media, creative, communications and production company. We make the films, campaigns, designs, prints, platforms, events and trainings that change what people know, feel and do.</p>
           <div className="h360-ctas">
             <Link href="/#capabilities" className="btn btn-red">See what we do</Link>
             <Link href="/contact" className="btn btn-line">Start a project</Link>
           </div>
         </div>
-        <ol className="h360-index hero-in" style={{ animationDelay: "2.1s" }} onMouseLeave={() => setPaused(false)}>
-          {verticals.map((x, i) => (
-            <li key={x.key}>
-              <Link href={`/#v-${x.slug}`} className={i === active ? "is-on" : undefined} onMouseEnter={() => { setPaused(true); setActive(i); }} onFocus={() => { setPaused(true); setActive(i); }}>
-                <span className="h360-k">{x.key}</span><span>{x.name}</span>
-                {i === active && !paused && <span className="h360-bar" aria-hidden="true" key={active} />}
-              </Link>
-            </li>
-          ))}
-        </ol>
       </div>
     </section>
   );

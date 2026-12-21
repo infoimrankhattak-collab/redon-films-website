@@ -9,7 +9,7 @@ export default function TeamAccordion({ team }: { team: Person[] }) {
   return (
     <ul className="ac">
       {team.map((p, i) => (
-        <li key={p.name} className={`ac-item ${on === i ? "is-on" : ""}`} onMouseEnter={() => setOn(i)} onFocus={() => setOn(i)} onClick={() => setOn(i)} tabIndex={0} aria-expanded={on === i}>
+        <li key={p.name} className={`ac-item ${on === i ? "is-on" : ""}`} onMouseEnter={() => setOn(i)} onFocus={() => setOn(i)} onClick={() => setOn(i)} tabIndex={0}>
           <div className="ac-pic"><Portrait p={p} sizes="(max-width: 900px) 100vw, 40vw" /></div>
           <span className="ac-spine display">{p.name.split(" ")[0]}</span>
           <div className="ac-body">

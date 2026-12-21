@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const paras = [
   "When we started Redon Films, we wanted to make work people remember long after the screen goes dark.",
   "That work no longer fits in one medium. A message today needs a strategy, a film, a page, a screen and a room, and most of our clients were stitching those together from five different suppliers.",
-  "So we built them under one roof: filmmakers, strategists, designers, our own press, developers, event producers and trainers, working on one brief as one team.",
+  "So we brought them together: filmmakers, strategists, designers, our own press, developers, event producers and trainers, working on one brief as one team.",
   "The tools have changed. The measure hasn't. If people don't feel it, it didn't work.",
 ];
 
@@ -33,7 +33,7 @@ export default function CeoNote() {
   return (
     <section ref={sec} id="ceo" className="cn" aria-labelledby="cn-h">
       <div className="cn-bar label">
-        <span>RF / 06 · From the CEO</span>
+        <span>RF / 05 · From the CEO</span>
         <span className="hide-sm">A note on why we do all of it</span>
         <span>Islamabad</span>
       </div>

@@ -2,7 +2,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { sectors, verticals } from "@/content/site";
+import { verticals } from "@/content/site";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -36,10 +36,6 @@ export default function Manifesto() {
         <span className="label">RF / 01 · Who we are</span>
         <h2 id="mf-h" className="mf-h display" data-reveal>Everything media.<br /><span>One creative partner.</span></h2>
         <p ref={text} className="mf-p">{copy.split(" ").map((w, i) => <span key={i} className="mf-w">{w} </span>)}</p>
-        <div className="mf-sectors">
-          <span className="label">Trusted by</span>
-          <ul>{sectors.map((s) => <li key={s}>{s}</li>)}</ul>
-        </div>
       </div>
 
       <figure ref={fig} className="mf-wheel" aria-label="The Media 360 wheel: seven disciplines around one partner">

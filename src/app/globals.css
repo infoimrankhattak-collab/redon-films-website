@@ -1490,3 +1490,5 @@ html.cur-out .cur, html.cur-out .ring { opacity: 0; }
   .mw-name { font-size: 14px; } .mw-role { font-size: 9px; }
 }
 @media (prefers-reduced-motion: reduce) { .mw-noise { animation: none; } }
+.tb-touch { display: none; }
+@media (max-width: 900px), (pointer: coarse) { .tb-fine { display: none; } .tb-touch { display: inline; } }

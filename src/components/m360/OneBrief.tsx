@@ -37,7 +37,7 @@ export default function OneBrief() {
     <section id="one-brief" className="ob" aria-labelledby="ob-h">
       <div className="ob-head">
         <span className="label" style={{ color: "var(--red)" }}>Case · APT Symposium 2026</span>
-        <h2 id="ob-h" className="h2" data-reveal>One brief.<br /><em>{used.size} disciplines. Zero hand-offs.</em></h2>
+        <h2 id="ob-h" className="h2" data-reveal>One brief.<br /><em>{used.size} disciplines, one symposium.</em></h2>
       </div>
       <div className="ob-grid">
         <div className="ob-stick">

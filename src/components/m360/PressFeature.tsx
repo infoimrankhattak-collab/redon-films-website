@@ -12,26 +12,11 @@ const plates = [
   { c: "#1a1a1a", n: "Key", x: 1, y: 1 },
 ];
 
-const kit = [
-  ["Heidelberg 4-colour offset", "Long runs of reports, books and collateral, colour-matched sheet after sheet."],
-  ["Digital printing", "Short runs, proofs and personalised pieces, fast."],
-  ["Finishing line", "UV lamination, spot UV, gum binding, cutting and folding."],
-  ["Merchandise & packaging", "Giveaways, custom merchandise and packaging, made to the brand."],
-];
-
-const flow = [
-  ["Pre-press", "Files checked, colour-managed and imposed."],
-  ["Plates", "One plate per colour: cyan, magenta, yellow, black."],
-  ["On press", "Heidelberg 4-colour offset, colour-checked through the run."],
-  ["Finishing", "UV lamination, spot UV, gum binding, cutting and folding."],
-  ["Delivered", "Packed and delivered, ready for the launch."],
-];
-
 const why = [
   ["Colour you approved", "We proof and print on the same floor, so what you signed off is what you get."],
   ["Faster turnaround", "No queue at someone else's press. Design changes reach the plate the same day."],
   ["Documents stay in-house", "Reports and confidential material never leave our hands before launch."],
-  ["One accountable partner", "The team that designed it prints it, so nothing gets lost in a hand-off."],
+  ["Finishing on site", "UV lamination, spot UV, gum binding, cutting and folding, done before it leaves us."],
 ];
 
 // The in-house press: four colour plates slide into register as you scroll.
@@ -56,10 +41,7 @@ export default function PressFeature() {
         <div className="pf-copy">
           <span className="label">RF / 03 · Printed in-house</span>
           <h2 id="pf-h" className="pf-h display" data-reveal>We own<br />the <span>press.</span></h2>
-          <p className="pf-p">Most agencies design and then send the job out. Our Heidelberg 4-colour offset press and finishing facilities sit in our own building, so annual reports, publications, campaign material and merchandise go from screen to finished piece under one roof.</p>
-          <ul className="pf-kit">
-            {kit.map(([t, d]) => <li key={t}><strong>{t}</strong><span>{d}</span></li>)}
-          </ul>
+          <p className="pf-p">Most agencies design and then send the job out. Our Heidelberg 4-colour offset press and finishing facilities sit in our own building, so annual reports, publications, campaign material and merchandise go from screen to finished piece in the same building: 4-colour offset, digital print, UV lamination, spot UV and gum binding.</p>
         </div>
 
         <div className="pf-art-wrap">
@@ -77,18 +59,6 @@ export default function PressFeature() {
         </div>
         </div>
       </div>
-
-      <div className="pf-giant" aria-hidden="true"><span>Heidelberg · 4-colour offset · Spot UV · Gum binding · UV lamination · </span><span>Heidelberg · 4-colour offset · Spot UV · Gum binding · UV lamination · </span></div>
-
-      <ol className="pf-flow">
-        {flow.map(([t, d], i) => (
-          <li key={t} data-reveal data-delay={i * 0.07}>
-            <span className="pf-flow-n display">{i + 1}</span>
-            <strong>{t}</strong>
-            <span>{d}</span>
-          </li>
-        ))}
-      </ol>
 
       <ul className="pf-why">
         {why.map(([t, d], i) => (

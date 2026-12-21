@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, stats, statsReady, projects, showreel, site, team, verticals } from "@/content/site";
+import { clientLogos, clients, projects, showreel, team } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
 import PressFeature from "@/components/m360/PressFeature";
-import Process360 from "@/components/m360/Process360";
 import KineticMarquee from "@/components/m360/KineticMarquee";
 import OneBrief from "@/components/m360/OneBrief";
 import WorkShowcase from "@/components/m360/WorkShowcase";
@@ -13,7 +12,6 @@ import FilmMoment from "@/components/m360/FilmMoment";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamGrid from "@/components/m360/TeamGrid";
 import CeoNote from "@/components/m360/CeoNote";
-import Stats from "@/components/Stats";
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
   return (
@@ -42,8 +40,7 @@ export default function Home() {
       {/* SHOWREEL: opens out to full screen as you scroll */}
       <FilmMoment image={showreel.poster} alt={showreel.posterAlt} youtubeId={showreel.youtubeId} />
 
-      {/* NUMBERS: appears once every figure in site.ts is filled in */}
-      {statsReady && <Stats {...stats} />}
+      {/* NUMBERS: hidden until the real figures are in site.ts. */}
 
       {/* SEVEN VERTICALS */}
       <Capabilities />
@@ -54,13 +51,11 @@ export default function Home() {
       {/* ONE BRIEF, SEVEN OUTPUTS */}
       <OneBrief />
 
-      {/* IDEAS TO IMPACT */}
-      <Process360 />
 
       {/* WORK */}
       <section id="work" className="section" style={{ display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 05 · Selected work" title="Ideas that" italic="made an impact." action={<Link href="/work" className="underline-link">All work →</Link>} />
-        <WorkShowcase projects={projects} />
+        <SectionHead code="RF / 04 · Selected work" title="Ideas that" italic="made an impact." action={<Link href="/work" className="underline-link">All work →</Link>} />
+        <WorkShowcase projects={projects.filter((p) => p.slug !== "apt-symposium-2026")} />
       </section>
 
 
@@ -69,7 +64,7 @@ export default function Home() {
 
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">
-        <h2 id="clients-h" className="label logos-h">RF / 07 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
+        <h2 id="clients-h" className="label logos-h">RF / 06 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
         <ul className="logos-row">
           {clientLogos.map((l, i) => (
             <li key={l.name} className={`logo${l.tonal ? " is-tonal" : ""}`} data-reveal data-delay={i * 0.06}>
@@ -86,7 +81,7 @@ export default function Home() {
 
       {/* TEAM */}
       <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 08 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
+        <SectionHead code="RF / 07 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
         <TeamGrid team={team} />
       </section>
 

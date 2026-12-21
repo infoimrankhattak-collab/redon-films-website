@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import type { Person } from "@/content/site";
 import { Portrait } from "./shared";
 
@@ -10,11 +10,9 @@ export default function TeamTable({ team }: { team: Person[] }) {
   const [pos, setPos] = useState(() => team.map((_, i) => ({ x: 0, y: 0, z: i + 1 })));
   const top = useRef(team.length + 1);
   const drag = useRef<{ i: number; sx: number; sy: number; ox: number; oy: number } | null>(null);
-  const [fine, setFine] = useState(false);
-  useEffect(() => { setFine(window.matchMedia("(pointer: fine) and (min-width: 901px)").matches); }, []);
 
   const down = (i: number) => (e: React.PointerEvent<HTMLLIElement>) => {
-    if (!fine) return;
+    if (!window.matchMedia("(pointer: fine) and (min-width: 901px)").matches) return;
     e.currentTarget.setPointerCapture(e.pointerId);
     const z = ++top.current;
     setPos((ps) => ps.map((q, j) => (j === i ? { ...q, z } : q)));
@@ -30,7 +28,7 @@ export default function TeamTable({ team }: { team: Person[] }) {
 
   return (
     <div className="tb">
-      <span className="tb-hint label">{fine ? "Drag the photos around" : "The crew, on the table"}</span>
+      <span className="tb-hint label"><span className="tb-fine">Drag the photos around</span><span className="tb-touch">The crew, on the table</span></span>
       <ul className="tb-table">
         {team.map((p, i) => {
           const [l, t, r] = spots[i % spots.length];

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRef } from "react";
-import { site, verticals } from "@/content/site";
+import { site } from "@/content/site";
 
 // The closing invitation: a big red stage, one clear next step, and every way to reach us.
 export default function ClosingCta() {
@@ -23,7 +23,7 @@ export default function ClosingCta() {
       <div className="cc-marquee" aria-hidden="true"><div>{unit}{unit}{unit}{unit}</div></div>
       <div className="cc-main">
         <div className="cc-copy">
-          <span className="label">RF / 09 · One brief</span>
+          <span className="label">RF / 08 · Start a project</span>
           <h2 id="cc-h" className="cc-h display">One partner.<br /><span>Every media solution.</span></h2>
           <p>Tell us what has to change and who needs to feel it. We&apos;ll come back with a plan across film, communications, design, print, digital, events and training: whatever the brief needs, and nothing it doesn&apos;t.</p>
         </div>
@@ -38,7 +38,6 @@ export default function ClosingCta() {
         <a href={`mailto:${site.email}`}><span className="label">Email</span><strong>{site.email}</strong></a>
         <a href="https://maps.google.com/?q=F-11+Markaz+Islamabad" target="_blank" rel="noopener noreferrer"><span className="label">Visit</span><strong>{site.address}</strong></a>
       </div>
-      <p className="cc-keys label">{verticals.map((v) => `${v.key} · ${v.short}`).join("   ")}</p>
     </section>
   );
 }

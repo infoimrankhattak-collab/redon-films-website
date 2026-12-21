@@ -42,8 +42,8 @@ export default function Capabilities() {
     <section id="capabilities" className="section cap" aria-labelledby="cap-h">
       <div className="cap-head">
         <span className="label" style={{ color: "var(--red)" }}>RF / 02 · What we do</span>
-        <h2 id="cap-h" className="h2" data-reveal>Seven disciplines.<br /><em>One roof.</em></h2>
-        <p className="cap-intro">Each one is a full service on its own. Together they cover every media need, from the first strategy note to the last printed page.</p>
+        <h2 id="cap-h" className="h2" data-reveal>Seven disciplines.<br /><em>Each a full service.</em></h2>
+        <p className="cap-intro">Pick one, or combine them. Open any discipline to see exactly what it covers.</p>
       </div>
       <div className="cap-grid">
         <ol className="cap-rows">
