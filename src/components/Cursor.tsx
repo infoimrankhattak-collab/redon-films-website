@@ -42,6 +42,7 @@ export default function Cursor() {
       const link = t.closest("a, button, [role='button'], label, select");
       ring.current.classList.toggle("is-view", !!view);
       ring.current.classList.toggle("is-link", !view && !!link);
+      document.documentElement.classList.toggle("cur-hide", !!t.closest("[data-cursor='none']"));
     };
     const leave = () => html.classList.add("cur-out");
     const reset = () => ring.current?.classList.remove("is-view", "is-link");
