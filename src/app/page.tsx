@@ -11,7 +11,6 @@ import WorkShowcase from "@/components/m360/WorkShowcase";
 import FilmMoment from "@/components/m360/FilmMoment";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamGrid from "@/components/m360/TeamGrid";
-import CeoNote from "@/components/m360/CeoNote";
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
   return (
@@ -59,12 +58,10 @@ export default function Home() {
       </section>
 
 
-      {/* CEO */}
-      <CeoNote />
 
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">
-        <h2 id="clients-h" className="label logos-h">RF / 06 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
+        <h2 id="clients-h" className="label logos-h">RF / 05 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
         <ul className="logos-row">
           {clientLogos.map((l, i) => (
             <li key={l.name} className={`logo${l.tonal ? " is-tonal" : ""}`} data-reveal data-delay={i * 0.06}>
@@ -81,7 +78,7 @@ export default function Home() {
 
       {/* TEAM */}
       <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 07 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
+        <SectionHead code="RF / 06 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
         <TeamGrid team={team} />
       </section>
 
