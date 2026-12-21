@@ -10,7 +10,7 @@ import OneBrief from "@/components/m360/OneBrief";
 import WorkShowcase from "@/components/m360/WorkShowcase";
 import FilmMoment from "@/components/m360/FilmMoment";
 import ClosingCta from "@/components/m360/ClosingCta";
-import TeamGrid from "@/components/m360/TeamGrid";
+import TeamMosaic from "@/components/m360/team/TeamMosaic";
 
 function SectionHead({ code, title, italic, action }: { code: string; title: string; italic: string; action?: React.ReactNode }) {
   return (
@@ -77,9 +77,11 @@ export default function Home() {
       </section>
 
       {/* TEAM */}
-      <section id="team" className="section" style={{ borderTop: "1px solid var(--line)", display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 06 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
-        <TeamGrid team={team} />
+      <section id="team" style={{ borderTop: "1px solid var(--line)" }}>
+        <div className="section" style={{ paddingBottom: 48 }}>
+          <SectionHead code="RF / 06 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
+        </div>
+        <TeamMosaic team={team} />
       </section>
 
       {/* CONTACT */}
