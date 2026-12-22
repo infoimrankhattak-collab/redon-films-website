@@ -1804,3 +1804,9 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .cap-why strong { font-weight: 600; color: var(--bone); font-size: 14px; }
 .cap-why span:last-child { color: var(--soft); }
 @media (max-width: 600px) { .cap-why { grid-template-columns: 1fr; } }
+
+/* What we do: light mode. Text tokens flip inside the section, the picture panel keeps the dark ones. */
+.cap { background: #f5f5f1; color: #141414; --bone: #141414; --soft: #4d4d4d; --muted: #8c8c8c; --line: #d9d9d3; }
+.cap .h2 { color: #141414; }
+.cap-visual { --bone: #f5f5f1; --soft: #b3b3b3; --muted: #808080; --line: #2f2f2f; box-shadow: 0 30px 70px rgba(20,20,20,.14); }
+.cap-rows li.is-on .cap-k { color: #fff; }
