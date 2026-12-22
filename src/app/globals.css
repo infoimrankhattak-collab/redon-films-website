@@ -1775,7 +1775,7 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .fr { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: #000; display: flex; align-items: center; justify-content: center; }
 .fr-rows { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; transform: rotate(-4deg) scale(1.1); }
 .fr-row { display: flex; gap: 14px; width: max-content; transform: translateX(calc(var(--x, 0px) * -1)); }
-.fr-row.is-rev { transform: translateX(calc(var(--x, 0px) - 2000px)); }
+.fr-row.is-rev { transform: translateX(calc(var(--x, 0px) - var(--p, 2000px))); }
 .fr-frame { position: relative; flex: none; width: clamp(220px, 24vw, 380px); aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; }
 .fr-frame img { filter: grayscale(1) brightness(.75); }
 .fr-frame span { position: absolute; left: 10px; bottom: 8px; color: #fff; text-shadow: 0 1px 4px #000; }

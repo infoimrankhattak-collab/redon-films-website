@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, projects, showreel, team } from "@/content/site";
+import { clientLogos, clients, projects, team } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
@@ -8,7 +8,7 @@ import PressFeature from "@/components/m360/PressFeature";
 import KineticMarquee from "@/components/m360/KineticMarquee";
 import OneBrief from "@/components/m360/OneBrief";
 import WorkShowcase from "@/components/m360/WorkShowcase";
-import FilmMoment from "@/components/m360/FilmMoment";
+import FrameRows from "@/components/m360/reel/FrameRows";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamMosaic from "@/components/m360/team/TeamMosaic";
 
@@ -37,7 +37,7 @@ export default function Home() {
       <Manifesto />
 
       {/* SHOWREEL: opens out to full screen as you scroll */}
-      <FilmMoment image={showreel.poster} alt={showreel.posterAlt} youtubeId={showreel.youtubeId} />
+      <FrameRows id="showreel" />
 
       {/* NUMBERS: hidden until the real figures are in site.ts. */}
 

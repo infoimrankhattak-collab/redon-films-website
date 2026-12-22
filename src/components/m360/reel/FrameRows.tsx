@@ -6,7 +6,7 @@ import { ReelModal, PlayIcon } from "./shared";
 
 // Option 15: two rows of frames from our projects streaming past in opposite directions, like the moving marquee,
 // faster when you scroll faster. A big red Play sits in the middle of the stream.
-export default function FrameRows() {
+export default function FrameRows({ id }: { id?: string }) {
   const [open, setOpen] = useState(false);
   const rows = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -14,7 +14,11 @@ export default function FrameRows() {
     const tick = () => {
       const y = window.scrollY; v = v * 0.9 + (y - last) * 0.1; last = y;
       x += 0.6 + Math.abs(v) * 0.5;
-      rows.current?.style.setProperty("--x", `${x % 2000}px`);
+      const el = rows.current, row = el?.firstElementChild as HTMLElement | null;
+      // One loop is a quarter of a row (the clips repeat four times), so the wrap is seamless at any screen width.
+      const p = row ? (row.scrollWidth + 14) / 4 : 2000;
+      el?.style.setProperty("--p", `${p}px`);
+      el?.style.setProperty("--x", `${x % p}px`);
       raf = requestAnimationFrame(tick);
     };
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) raf = requestAnimationFrame(tick);
@@ -22,7 +26,7 @@ export default function FrameRows() {
   }, []);
   const set = [...clips, ...clips, ...clips, ...clips];
   return (
-    <section className="fr" aria-label="Showreel">
+    <section id={id} className="fr" aria-label="Showreel">
       <div ref={rows} className="fr-rows" aria-hidden="true">
         {[0, 1, 2, 3].map((r) => (
           <div key={r} className={`fr-row ${r % 2 ? "is-rev" : ""}`}>
