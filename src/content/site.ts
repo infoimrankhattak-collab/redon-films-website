@@ -193,21 +193,21 @@ export const clients = [
 ];
 
 export const credits = [
-  ["Lasoona", "Documentary production in Swat & Nowshera", "Film"],
+  ["Lasoona", "Documentary production in Swat & Nowshera", "Films"],
   ["Pakistan Telecommunication Authority", "Annual Report design, printing & launch film", "Design"],
-  ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Film"],
+  ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
   ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
-  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Film"],
-  ["PAGE", "Sports documentary production", "Film"],
+  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Films"],
+  ["PAGE", "Sports documentary production", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
   ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["Universal Service Fund", "Policy Dialogue CCC event", "Event"],
-  ["NPO", "Documentary production", "Film"],
+  ["NPO", "Documentary production", "Films"],
   ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
-  ["International Rescue Committee", "Production partnership", "Film"],
+  ["International Rescue Committee", "Production partnership", "Films"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
@@ -237,7 +237,7 @@ export type Vertical = {
 };
 export const verticals: Vertical[] = [
   {
-    key: "A", slug: "film", name: "Film & Video Production", short: "Film",
+    key: "A", slug: "film", name: "Film & Video Production", short: "Films",
     line: "Stories people feel.",
     text: "Documentaries, corporate films and commercials, shot by our own crews from remote villages to national stages.",
     services: ["Documentary filmmaking", "Corporate films", "Television commercials", "Promotional videos", "Animation & motion graphics", "Photography & videography", "Interviews & digital storytelling"],
@@ -279,7 +279,7 @@ export const verticals: Vertical[] = [
     image: "/images/work/apt-2026.jpg", imageAlt: "The #APT2026 branding corner at the Serena Hotel, Islamabad",
   },
   {
-    key: "G", slug: "training", name: "Training & Capacity Building", short: "Training",
+    key: "G", slug: "training", name: "Training & Capacity Building", short: "Trainings",
     line: "Skills that stay behind.",
     text: "Hands-on programmes that leave teams and young creatives able to tell their own stories.",
     services: ["Media training", "Communication workshops", "Digital literacy", "Organizational capacity building", "Creative & technical training"],
@@ -307,7 +307,7 @@ export type Stat = { value: string | null; label: string; note?: string };
 export const stats: { lead: Stat; cards: Stat[]; row: Stat[] } = {
   lead: { value: "1M+", label: "People reached", note: "through films, campaigns and live events" },
   cards: [
-    { value: "250+", label: "Films & documentaries", note: "Film" },
+    { value: "250+", label: "Films & documentaries", note: "Films" },
     { value: "120+", label: "Events produced", note: "Events" },
     { value: "300+", label: "Design & print projects", note: "Design" },
     { value: "10", label: "Years since we registered", note: "Since 2016" },

@@ -8,7 +8,7 @@ import VerticalArt from "./VerticalArt";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const ring = "Film · Communications · Design · Print · Digital · Events · Training · ";
+const ring = "Films · Communications · Design · Print · Digital · Events · Trainings · ";
 
 // "MEDIA 36●": the red dot from the Redon logo is the zero. It is a window that
 // cycles through the seven verticals, with their names turning around it.

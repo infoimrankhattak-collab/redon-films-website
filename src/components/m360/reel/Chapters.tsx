@@ -6,7 +6,7 @@ import { ReelBg, ReelModal, PlayIcon } from "./shared";
 // Chapter times are placeholders until the real reel is in.
 const chapters = [
   { t: 0, n: "Opening", d: "Ten years in ten seconds" },
-  { t: 12, n: "Film", d: "Documentaries from Lasbela to Swat" },
+  { t: 12, n: "Films", d: "Documentaries from Lasbela to Swat" },
   { t: 40, n: "Communications", d: "Campaigns that changed minds" },
   { t: 62, n: "Events", d: "APT Symposium and national stages" },
   { t: 85, n: "Design & print", d: "Reports, identities, off our own press" },

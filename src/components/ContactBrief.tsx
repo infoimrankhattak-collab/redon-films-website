@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { site } from "@/content/site";
 import { nav } from "@/lib/nav";
 
-const kinds = ["Film & production", "Documentary", "Brand film or campaign", "Event", "Design & print", "Training", "Something else"];
+const kinds = ["Film & production", "Documentary", "Brand film or campaign", "Event", "Design & print", "Trainings", "Something else"];
 
 type Brief = { name: string; email: string; org: string; kind: string; when: string; idea: string };
 
