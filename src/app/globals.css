@@ -1837,3 +1837,10 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
   .cap-panel .cap-why li { align-items: center; }
   .cap-panel .cap-why-n { grid-row: auto; }
 }
+
+/* Closing contact strip: light, full width, under the red block */
+.cc-ways { margin: 0 calc(var(--pad) * -1) -56px; padding: 8px var(--pad) 36px; background: #f5f5f1; color: #141414; border-top: 0; }
+.cc-ways .label { color: var(--red); }
+.cc-ways a + a { border-left-color: #d9d9d3; }
+.cc-ways a:hover { background: #141414; color: #f5f5f1; }
+@media (max-width: 900px) { .cc-ways a + a { border-top-color: #d9d9d3; } }
