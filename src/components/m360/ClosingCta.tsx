@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { site } from "@/content/site";
 
 // The closing invitation: a big red stage, one clear next step, and every way to reach us.
@@ -20,7 +20,7 @@ export default function ClosingCta() {
 
   return (
     <section id="contact" className="cc" onPointerMove={move} onPointerLeave={() => { if (btn.current) btn.current.style.transform = ""; }} aria-labelledby="cc-h">
-      <div className="cc-marquee" aria-hidden="true"><div>{unit}{unit}{unit}{unit}</div></div>
+      <div className="cc-marquee" aria-hidden="true"><div>{Array.from({ length: 12 }, (_, i) => <Fragment key={i}>{unit}</Fragment>)}</div></div>
       <div className="cc-main">
         <div className="cc-copy">
           <span className="label">RF / 06 · Start a project</span>

@@ -1845,3 +1845,8 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .cc-ways a:hover { background: #141414; color: #f5f5f1; }
 @media (max-width: 900px) { .cc-ways a + a { border-top-color: #d9d9d3; } }
 .mf-node-n.is-long { font-size: 7px; letter-spacing: .04em; }
+
+/* Closing marquee strip: black */
+.cc-marquee { background: #141414; color: #f5f5f1; border-bottom: 0; }
+.cc-marquee > div { animation-duration: 90s; }
+.cc-marquee i { background: var(--red); }
