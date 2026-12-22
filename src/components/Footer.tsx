@@ -2,12 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { site, verticals } from "@/content/site";
 import SocialIcons from "./SocialIcons";
-import FooterArt from "./FooterArt";
 
 export default function Footer() {
   return (
     <footer className="ft">
-      <FooterArt />
       <div className="ft-cols">
         <div className="ft-col">
           <Image src="/images/redon-logo.png" alt="Redon Films" width={146} height={56} style={{ height: 52, width: "auto", marginBottom: 10 }} />
