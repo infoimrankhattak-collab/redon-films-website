@@ -5,7 +5,6 @@ import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
 import KineticMarquee from "@/components/m360/KineticMarquee";
-import OneBrief from "@/components/m360/OneBrief";
 import WorkShowcase from "@/components/m360/WorkShowcase";
 import FrameRows from "@/components/m360/reel/FrameRows";
 import ClosingCta from "@/components/m360/ClosingCta";
@@ -45,8 +44,6 @@ export default function Home() {
 
       {/* IN-HOUSE PRINT */}
 
-      {/* ONE BRIEF, SEVEN OUTPUTS */}
-      <OneBrief />
 
 
       {/* WORK */}
@@ -60,13 +57,15 @@ export default function Home() {
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">
         <h2 id="clients-h" className="label logos-h">RF / 04 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
-        <ul className="logos-row">
-          {clientLogos.map((l, i) => (
-            <li key={l.name} className={`logo${l.tonal ? " is-tonal" : ""}`} data-reveal data-delay={i * 0.06}>
-              <Image src={l.src} alt={l.name} width={l.w} height={l.h} sizes="180px" />
-            </li>
-          ))}
-        </ul>
+        <div className="logos-marquee">
+          <ul className="logos-track">
+            {[0, 1, 2, 3, 4, 5].flatMap((set) => clientLogos.map((l) => (
+              <li key={`${set}-${l.name}`} className={`logo${l.tonal ? " is-tonal" : ""}`} aria-hidden={set > 0 || undefined}>
+                <Image src={l.src} alt={set > 0 ? "" : l.name} width={l.w} height={l.h} sizes="180px" />
+              </li>
+            )))}
+          </ul>
+        </div>
         <p className="logos-more">
           {clients.filter((c) => !["USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "Emirates"].includes(c)).map((c, i, arr) => (
             <span key={c}>{c}{i < arr.length - 1 && <span style={{ color: "var(--red)" }}> / </span>}</span>

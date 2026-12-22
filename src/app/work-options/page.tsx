@@ -8,6 +8,10 @@ import WorkNames from "@/components/m360/work/WorkNames";
 import WorkFlow from "@/components/m360/work/WorkFlow";
 import WorkCovers from "@/components/m360/work/WorkCovers";
 import WorkZoom from "@/components/m360/work/WorkZoom";
+import MosaicBento from "@/components/m360/work/MosaicBento";
+import MosaicGrow from "@/components/m360/work/MosaicGrow";
+import MosaicPixels from "@/components/m360/work/MosaicPixels";
+import MosaicColumns from "@/components/m360/work/MosaicColumns";
 
 export const metadata: Metadata = { title: "Project display options", robots: { index: false, follow: false } };
 
@@ -26,8 +30,20 @@ export default function WorkOptions() {
         <span className="label" style={{ color: "var(--red)" }}>Project display options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how the work is shown.</h1>
         <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>
-          Round two is first, then round one. All of them show the same four projects in &ldquo;Selected work&rdquo;. Every one links to the full project page. The current version is on the <Link href="/#work" className="underline-link">homepage</Link>.
+          Round three, all mosaics, is first, then rounds two and one. All of them show the same four projects in &ldquo;Selected work&rdquo;. Every one links to the full project page. The current version is on the <Link href="/#work" className="underline-link">homepage</Link>.
         </p>
+      </div>
+      <Divider code="Option I" name="Bento mosaic" text="Edge to edge like the team mosaic, but with tiles of different sizes. A few tiles carry words instead of pictures: the section title in red, the number of projects and a link to all work. Pictures turn from black and white to colour when you point at them." />
+      <MosaicBento />
+      <Divider code="Option J" name="Growing mosaic" text="Four projects in a seamless 2 × 2 grid. Point at one (or tap it) and it grows to take most of the space while the other three shrink into slim strips." />
+      <MosaicGrow />
+      <Divider code="Option K" name="Pixel mosaic" text="Each picture is cut into small squares that flip in one by one as you scroll down. Point at a project and its squares pull apart into a loose mosaic with the name in red behind them." />
+      <MosaicPixels />
+      <Divider code="Option L" name="Moving mosaic" text="Three columns of project tiles drift slowly up and down in opposite directions, edge to edge. Point at the wall and it stops so you can pick one." />
+      <MosaicColumns />
+      <div className="opt-divider" style={{ paddingTop: 40 }}>
+        <span className="label" style={{ color: "var(--muted)" }}>Round two</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>Options E to H, then A to D, are below.</p>
       </div>
       <Divider code="Option E" name="Names in lights" text="The project names set huge, one per line. Point at a name and its picture floats up and follows the cursor while the other names fade back. On phones each name carries its own picture." />
       <WorkNames />

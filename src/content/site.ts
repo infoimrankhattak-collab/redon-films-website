@@ -225,9 +225,8 @@ export const menu = [
   { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
   { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print" },
   { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/work" },
-  { n: "04", label: "Case study", sub: "One brief, APT 2026", href: "/#one-brief" },
-  { n: "05", label: "Team", sub: "The people behind it", href: "/#team" },
-  { n: "06", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
+  { n: "04", label: "Team", sub: "The people behind it", href: "/#team" },
+  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
 ];
 
 // THE SEVEN VERTICALS (Media 360). Service lists from Imran's brief, 19 Dec 2026.
