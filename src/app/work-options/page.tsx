@@ -4,6 +4,10 @@ import WorkStack from "@/components/m360/work/WorkStack";
 import WorkTop from "@/components/m360/work/WorkTop";
 import WorkSplit from "@/components/m360/work/WorkSplit";
 import WorkSlices from "@/components/m360/work/WorkSlices";
+import WorkNames from "@/components/m360/work/WorkNames";
+import WorkFlow from "@/components/m360/work/WorkFlow";
+import WorkCovers from "@/components/m360/work/WorkCovers";
+import WorkZoom from "@/components/m360/work/WorkZoom";
 
 export const metadata: Metadata = { title: "Project display options", robots: { index: false, follow: false } };
 
@@ -22,8 +26,20 @@ export default function WorkOptions() {
         <span className="label" style={{ color: "var(--red)" }}>Project display options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how the work is shown.</h1>
         <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>
-          Four ways to show the same four projects in &ldquo;Selected work&rdquo;. Every one links to the full project page. The current version is on the <Link href="/#work" className="underline-link">homepage</Link>.
+          Round two is first, then round one. All of them show the same four projects in &ldquo;Selected work&rdquo;. Every one links to the full project page. The current version is on the <Link href="/#work" className="underline-link">homepage</Link>.
         </p>
+      </div>
+      <Divider code="Option E" name="Names in lights" text="The project names set huge, one per line. Point at a name and its picture floats up and follows the cursor while the other names fade back. On phones each name carries its own picture." />
+      <WorkNames />
+      <Divider code="Option F" name="Cover flow" text="A 3D carousel. The project in front faces you and the others turn away to the sides. Drag, swipe, use the arrows or click a side card to bring it forward." />
+      <WorkFlow />
+      <Divider code="Option G" name="On the cover" text="A nod to our print floor. Each project becomes a magazine cover with a REDON masthead, an issue number and cover lines. Point at one and it lifts off the table." />
+      <WorkCovers />
+      <Divider code="Option H" name="Zoom through" text="Cinematic. As you scroll, each project opens out of a small window in the middle of the one before until it fills the screen, then the next one opens inside it." />
+      <WorkZoom />
+      <div className="opt-divider" style={{ paddingTop: 40 }}>
+        <span className="label" style={{ color: "var(--muted)" }}>Round one</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>Options A to D are below.</p>
       </div>
       <Divider code="Option A" name="The stack" text="Each project fills the screen as a big card. As you scroll, the next card slides up over it and the one underneath sinks back, like a pile of prints." />
       <WorkStack />
