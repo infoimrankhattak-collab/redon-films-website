@@ -38,6 +38,7 @@ export default function FooterViewfinder() {
             <span>{site.address}</span>
             <a href={`mailto:${site.email}`}>{site.email}</a>
             <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
+            <Link href="/contact">Contact us</Link>
             <SocialIcons size={18} button={42} gap={8} />
           </div>
         </div>

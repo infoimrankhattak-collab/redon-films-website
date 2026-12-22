@@ -2157,7 +2157,7 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 @media (max-width: 600px) { .fc-list > div { gap: 14px; } .fc-list dd { font-size: 14px; } }
 
 /* 3 viewfinder */
-.fv { padding: 40px var(--pad) 40px; color: var(--muted); font-size: 15px; }
+.fv { padding: 40px var(--pad) 100px; color: var(--muted); font-size: 15px; }
 .fv-frame { position: relative; padding: 56px clamp(24px, 4vw, 64px); }
 .fv-c { position: absolute; width: 44px; height: 44px; border: 0 solid var(--bone); }
 .fv-c.tl { top: 0; left: 0; border-width: 2px 0 0 2px; } .fv-c.tr { top: 0; right: 0; border-width: 2px 2px 0 0; }

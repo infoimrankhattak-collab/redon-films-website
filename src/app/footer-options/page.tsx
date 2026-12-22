@@ -20,7 +20,7 @@ export default function FooterOptions() {
       <div className="opt-divider" style={{ paddingTop: 160 }}>
         <span className="label" style={{ color: "var(--red)" }}>Footer options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how the site ends.</h1>
-        <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>Four footers, same black and the same content. The media feel comes from the layout itself, with nothing drawn behind the text. The current footer is at the very bottom of this page.</p>
+        <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>Four footers, same black and the same content. The media feel comes from the layout itself, with nothing drawn behind the text. Option 3, Viewfinder, is now the site footer.</p>
       </div>
       <Divider code="Option 1" name="Title card" text="The name as the picture. A giant REDON wordmark runs edge to edge along the bottom, cut off by the page like a title card, with the links sitting calmly above it." />
       <FooterWordmark />
@@ -31,8 +31,8 @@ export default function FooterOptions() {
       <Divider code="Option 4" name="Film strip" text="The footer as a strip of film. Sprocket holes run along both edges and the content sits in three frames." />
       <FooterStrip />
       <div className="opt-divider" style={{ paddingTop: 40 }}>
-        <span className="label" style={{ color: "var(--muted)" }}>Current footer</span>
-        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>The footer the site has now is just below.</p>
+        <span className="label" style={{ color: "var(--muted)" }}>Site footer</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>The live site footer (Viewfinder) is just below.</p>
       </div>
     </>
   );
