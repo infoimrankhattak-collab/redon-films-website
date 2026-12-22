@@ -22,9 +22,19 @@ export default function Manifesto() {
       const words = text.current!.querySelectorAll(".mf-w");
       gsap.set(words, { opacity: 0.18 });
       gsap.to(words, { opacity: 1, stagger: 1, ease: "none", scrollTrigger: { trigger: text.current, start: "top 80%", end: "bottom 50%", scrub: 0.4 } });
-      gsap.fromTo(wheel.current, { rotation: -50 }, { rotation: 30, ease: "none", transformOrigin: "50% 50%", scrollTrigger: { trigger: sec.current, start: "top bottom", end: "bottom top", scrub: true } });
+      // Keep each node's letter and label upright while the wheel turns.
+      const upright = () => {
+        const r = Number(gsap.getProperty(wheel.current, "rotation")) || 0;
+        wheel.current?.querySelectorAll(".mf-upright").forEach((g) => g.setAttribute("transform", `rotate(${-r})`));
+      };
+      gsap.fromTo(wheel.current, { rotation: -50 }, { rotation: 30, ease: "none", transformOrigin: "50% 50%",
+        onUpdate: upright,
+        scrollTrigger: { trigger: sec.current, start: "top bottom", end: "bottom top", scrub: true } });
       fig.current!.classList.add("is-armed");
       ScrollTrigger.create({ trigger: fig.current, start: "top 75%", once: true, onEnter: () => fig.current!.classList.add("is-in") });
+      upright();
+      const w = wheel.current;
+      return () => w?.querySelectorAll(".mf-upright").forEach((g) => g.removeAttribute("transform"));
     });
     return () => mm.revert();
   }, []);
@@ -54,8 +64,10 @@ export default function Manifesto() {
                   <g transform={`translate(${x} ${y})`}>
                     <g className="mf-node" style={{ transitionDelay: `${i * 0.08}s` }}>
                       <circle r="34" fill="var(--ink)" />
-                      <text textAnchor="middle" dy="-2" className="mf-node-k">{v.key}</text>
-                      <text textAnchor="middle" dy="14" className="mf-node-n">{v.short === "Communications" ? "Comms & PR" : v.short}</text>
+                      <g className="mf-upright">
+                        <text textAnchor="middle" dy="-2" className="mf-node-k">{v.key}</text>
+                        <text textAnchor="middle" dy="14" className={`mf-node-n${v.short === "Communications" ? " is-long" : ""}`}>{v.short === "Communications" ? "Comms & PR" : v.short}</text>
+                      </g>
                     </g>
                   </g>
                 </g>
