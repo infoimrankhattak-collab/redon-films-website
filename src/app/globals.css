@@ -2007,3 +2007,24 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .wk-zm-text { position: absolute; z-index: 21; left: var(--pad); right: var(--pad); bottom: 48px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; color: #fff; animation: wk-up .6s cubic-bezier(.2,.7,.1,1) both; }
 .wk-zm-name { font-size: clamp(56px, 9vw, 160px); line-height: .85; }
 .wk-zm-btn { padding: 16px 24px; border-radius: 999px; background: var(--red); font-weight: 600; }
+
+/* Team mosaic: short profile on hover / tap */
+.tm-hit { position: absolute; inset: 0; z-index: 3; width: 100%; border: 0; padding: 0; background: none; cursor: pointer; }
+.tm-tile.is-open::after, .tm-tile:focus-within::after { opacity: 1; }
+.tm-tile.is-open .tm-cap, .tm-tile:focus-within .tm-cap { transform: none; }
+.tm-cap { gap: 4px; padding: 16px; background: linear-gradient(to top, rgba(0,0,0,.92) 0, rgba(0,0,0,.75) 60%, transparent); padding-top: 60px; }
+.tm-cap .tm-role { font-size: 12px; color: #fff; opacity: .8; }
+.tm-bio { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: rgba(255,255,255,.9); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 700px) { .tm-bio { font-size: 11.5px; -webkit-line-clamp: 6; } .tm-cap { padding: 10px; padding-top: 40px; } .tm-cap strong { font-size: 16px; } }
+@media (max-width: 700px), (pointer: coarse) {
+  .tm-bio { display: none; }
+  .tm-tile.is-open .tm-bio { display: -webkit-box; }
+  .tm-tile:not(.is-open) .tm-cap { padding-top: 40px; background: linear-gradient(to top, rgba(0,0,0,.85), transparent); }
+  .tm-tile:hover::after { opacity: 0; } .tm-tile.is-open::after { opacity: 1; }
+}
+
+/* Footer: faint media artwork behind, text kept clear of the Ask Redon button */
+.ft { position: relative; overflow: hidden; isolation: isolate; border-top: 0; padding-top: 56px; }
+.ft-art { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; color: #f5f5f1; opacity: .06; pointer-events: none; }
+.ft-base { padding-right: 200px; padding-bottom: 24px; }
+@media (max-width: 700px) { .ft-base { padding-right: 0; padding-bottom: 80px; } .ft-art { opacity: .07; } }

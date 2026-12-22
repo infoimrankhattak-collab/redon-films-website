@@ -1,17 +1,23 @@
+"use client";
+import { useState } from "react";
 import type { Person } from "@/content/site";
 import { Portrait } from "./shared";
 
-// Option C: a tight mosaic. No gaps, all black and white; hover turns a tile red and slides in the name.
+// A tight mosaic. No gaps, all black and white; hover (or tap on a phone) turns a tile red
+// and slides in the name, role and a short profile.
 export default function TeamMosaic({ team }: { team: Person[] }) {
+  const [open, setOpen] = useState<number | null>(null);
   return (
     <ul className="tm">
       {team.map((p, i) => (
-        <li key={p.name} className="tm-tile">
+        <li key={p.name} className={`tm-tile${open === i ? " is-open" : ""}`}>
+          <button type="button" className="tm-hit" aria-expanded={open === i} aria-label={`${p.name}, ${p.role}. Show profile`} onClick={() => setOpen(open === i ? null : i)} />
           <Portrait p={p} sizes="(max-width: 900px) 50vw, 25vw" />
           <span className="tm-no label">{String(i + 1).padStart(2, "0")}</span>
           <div className="tm-cap">
             <strong className="display">{p.name}</strong>
-            <span>{p.role}</span>
+            <span className="tm-role">{p.role}</span>
+            <p className="tm-bio">{p.profile ?? p.bio}</p>
           </div>
         </li>
       ))}
