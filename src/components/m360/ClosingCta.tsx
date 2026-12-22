@@ -24,7 +24,7 @@ export default function ClosingCta() {
       <div className="cc-main">
         <div className="cc-copy">
           <span className="label">RF / 06 · Start a project</span>
-          <h2 id="cc-h" className="cc-h display">One partner.<br /><span>Every media solution.</span></h2>
+          <h2 id="cc-h" className="cc-h display">Have a story<br /><span>to tell?</span></h2>
           <p>Tell us what has to change and who needs to feel it. We&apos;ll come back with a plan across film, communications, design, print, digital, events and training: whatever the brief needs, and nothing it doesn&apos;t.</p>
         </div>
         <Link ref={btn} href="/contact" className="cc-btn" data-cursor="view">
