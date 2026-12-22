@@ -1810,3 +1810,30 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .cap .h2 { color: #141414; }
 .cap-visual { --bone: #f5f5f1; --soft: #b3b3b3; --muted: #808080; --line: #2f2f2f; box-shadow: 0 30px 70px rgba(20,20,20,.14); }
 .cap-rows li.is-on .cap-k { color: #fff; }
+
+/* What we do: the panel ends level with the last discipline row */
+@media (min-width: 901px) {
+  .cap-grid { align-items: stretch; }
+  .cap-panel { position: relative; top: 0; gap: 14px; }
+  .cap-visual { aspect-ratio: 16 / 9; }
+  .cap-badge { font-size: 90px; }
+  .cap-panel .cap-line { font-size: 28px; margin: 2px 0 0; }
+  .cap-panel .cap-text { font-size: 15px; line-height: 1.55; }
+  .cap-panel .cap-list { display: flex; flex-wrap: wrap; gap: 6px; border-top: 0; margin: 0; }
+  .cap-panel .cap-list li { padding: 5px 11px 5px 22px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; }
+  .cap-panel .cap-list li::before { left: 10px; width: 5px; height: 5px; margin-top: -2.5px; }
+  .cap-panel .cap-why { gap: 10px 18px; }
+  .cap-panel .cap-why-n { font-size: 22px; }
+}
+@media (min-width: 901px) {
+  /* The panel is exactly as tall as the list; the picture takes whatever room the text leaves. */
+  .cap-rows { align-self: start; }
+  .cap-panel { height: var(--cap-h, auto); }
+  .cap-visual { aspect-ratio: auto; flex: 1 1 0; min-height: 180px; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .cap-visual { min-height: 130px; }
+  .cap-panel .cap-why span:last-child { display: none; }
+  .cap-panel .cap-why li { align-items: center; }
+  .cap-panel .cap-why-n { grid-row: auto; }
+}

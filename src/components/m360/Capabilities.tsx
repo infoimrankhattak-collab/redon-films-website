@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { verticals } from "@/content/site";
 import VerticalArt from "./VerticalArt";
 
@@ -28,6 +28,8 @@ function Fx({ slug }: { slug: string }) {
   }
 }
 
+const brief: Record<string, string> = { Films: "film", Communications: "communications", Design: "design", Print: "print", Digital: "digital", Events: "event", Trainings: "training" };
+
 const pressWhy = [
   ["Colour you approved", "Proofed and printed on the same floor."],
   ["Faster turnaround", "Changes reach the plate the same day."],
@@ -47,7 +49,7 @@ function Detail({ i }: { i: number }) {
           {pressWhy.map(([t, d], n) => <li key={t}><span className="cap-why-n display">0{n + 1}</span><strong>{t}</strong><span>{d}</span></li>)}
         </ul>
       )}
-      <Link href="/contact" className="underline-link">Start a {v.short.toLowerCase()} brief →</Link>
+      <Link href="/contact" className="underline-link">Start a {brief[v.short] ?? v.short.toLowerCase()} brief →</Link>
     </>
   );
 }
@@ -56,6 +58,16 @@ function Detail({ i }: { i: number }) {
 // Mobile: rows open in place.
 export default function Capabilities() {
   const [active, setActive] = useState(0);
+  const rows = useRef<HTMLOListElement>(null);
+  const grid = useRef<HTMLDivElement>(null);
+  // The panel matches the list's height, so the section ends with the last discipline.
+  useEffect(() => {
+    const ol = rows.current, g = grid.current;
+    if (!ol || !g) return;
+    const ro = new ResizeObserver(() => g.style.setProperty("--cap-h", `${ol.offsetHeight}px`));
+    ro.observe(ol);
+    return () => ro.disconnect();
+  }, []);
   return (
     <section id="capabilities" className="section cap" aria-labelledby="cap-h">
       <div className="cap-head">
@@ -63,8 +75,8 @@ export default function Capabilities() {
         <h2 id="cap-h" className="h2" data-reveal>Seven disciplines.<br /><em>Each a full service.</em></h2>
         <p className="cap-intro">Pick one, or combine them. Open any discipline to see exactly what it covers.</p>
       </div>
-      <div className="cap-grid">
-        <ol className="cap-rows">
+      <div ref={grid} className="cap-grid">
+        <ol ref={rows} className="cap-rows">
           {verticals.map((v, i) => (
             <li key={v.key} id={`v-${v.slug}`} className={i === active ? "is-on" : undefined}>
               <button type="button" className="cap-row" aria-expanded={i === active} onClick={() => setActive(i)} onMouseEnter={() => setActive(i)}>
