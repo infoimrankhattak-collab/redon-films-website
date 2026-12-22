@@ -12,6 +12,10 @@ import EditSuite from "@/components/m360/reel/EditSuite";
 import MosaicReel from "@/components/m360/reel/MosaicReel";
 import WordsCut from "@/components/m360/reel/WordsCut";
 import Trailer from "@/components/m360/reel/Trailer";
+import Lens360 from "@/components/m360/reel/Lens360";
+import Verticals from "@/components/m360/reel/Verticals";
+import FrameRows from "@/components/m360/reel/FrameRows";
+import InlineWords from "@/components/m360/reel/InlineWords";
 
 export const metadata: Metadata = { title: "Showreel options", robots: { index: false, follow: false } };
 
@@ -30,8 +34,20 @@ export default function ShowreelOptions() {
         <span className="label" style={{ color: "var(--red)" }}>Showreel options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how the reel opens.</h1>
         <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>
-          Round three: built from our real projects and their films instead of one placeholder video. Newest first. Each plays it silently in the background and opens it with sound on click. The video is still a placeholder until you send the real reel. The current version is on the <Link href="/#showreel" className="underline-link">homepage</Link>.
+          Round four is first, then the earlier rounds. Each plays it silently in the background and opens it with sound on click. The video is still a placeholder until you send the real reel. The current version is on the <Link href="/#showreel" className="underline-link">homepage</Link>.
         </p>
+      </div>
+      <Divider code="Option 13" name="The 360 lens" text="Ties into the hero. The reel plays inside a circle wearing the same turning degree dial as the MEDIA 360 graphic. As you scroll, the lens opens until the film fills the screen." />
+      <Lens360 />
+      <Divider code="Option 14" name="In reels" text="Social-first. The reel as three vertical phone screens side by side, each one a real project playing on loop, the way people actually watch now. Tap one to watch that film." />
+      <section style={{ paddingBottom: 120 }}><Verticals /></section>
+      <Divider code="Option 15" name="The stream" text="Two rows of frames from our projects stream past in opposite directions, like the moving marquee, and speed up as you scroll. A big red Play sits in the middle of the stream." />
+      <FrameRows />
+      <Divider code="Option 16" name="Words with windows" text="One big sentence with small pictures from our projects set into the line itself: We film [ ] villages, stage [ ] summits… Point at a window and it opens; click to watch." />
+      <InlineWords />
+      <div className="opt-divider" style={{ paddingTop: 40 }}>
+        <span className="label" style={{ color: "var(--muted)" }}>Round three</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>Rounds three, two and one are below.</p>
       </div>
       <Divider code="Option 9" name="The edit suite" text="Our editing room. A programme monitor sits above a timeline of our real projects, and the red playhead runs along it, cutting the monitor to each project in turn. Click any clip to watch that project's real film." />
       <section style={{ paddingBottom: 120 }}><EditSuite /></section>
