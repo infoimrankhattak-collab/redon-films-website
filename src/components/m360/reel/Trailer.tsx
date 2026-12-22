@@ -18,7 +18,7 @@ export default function Trailer() {
   }, [i, paused, film]);
   const c = clips[i];
   return (
-    <section className={`tr ${paused ? "is-paused" : ""}`} aria-label="Showreel" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+    <section className={`trl ${paused ? "is-paused" : ""}`} aria-label="Showreel" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
       {clips.map((x, k) => (
         <div key={x.key + (k === i ? i : "")} className={`tr-shot ${k === i ? "is-on" : ""}`} aria-hidden={k !== i}>
           <Image src={x.image} alt={x.alt} fill sizes="100vw" style={{ objectFit: "cover" }} />

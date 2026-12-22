@@ -1709,11 +1709,11 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .wc-end .ct2-btn { font-size: 15px; }
 
 /* 12 trailer */
-.tr { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: #000; color: #fff; }
+.trl { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: #000; color: #fff; }
 .tr-shot { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; }
 .tr-shot.is-on { opacity: 1; }
 .tr-shot.is-on img { animation: tr-kb 5.4s linear both; }
-.tr.is-paused .tr-shot.is-on img, .tr.is-paused .tr-bars .is-on i { animation-play-state: paused; }
+.trl.is-paused .tr-shot.is-on img, .trl.is-paused .tr-bars .is-on i { animation-play-state: paused; }
 @keyframes tr-kb { from { transform: scale(1.04); } to { transform: scale(1.16) translate(-2%, -1%); } }
 .tr-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.85), rgba(0,0,0,0) 55%), linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,0) 20%); }
 .tr-bars { position: absolute; top: 90px; left: var(--pad); right: var(--pad); display: flex; gap: 6px; z-index: 2; }
