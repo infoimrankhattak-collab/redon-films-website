@@ -1,11 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, projects, team } from "@/content/site";
+import { clientLogos, clients, team } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
 import KineticMarquee from "@/components/m360/KineticMarquee";
-import WorkShowcase from "@/components/m360/WorkShowcase";
+import MosaicBento from "@/components/m360/work/MosaicBento";
 import FrameRows from "@/components/m360/reel/FrameRows";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamMosaic from "@/components/m360/team/TeamMosaic";
@@ -47,10 +47,10 @@ export default function Home() {
 
 
       {/* WORK */}
-      <section id="work" className="section" style={{ display: "flex", flexDirection: "column", gap: 48 }}>
+      <section id="work" className="section" style={{ display: "flex", flexDirection: "column", gap: 48, paddingBottom: 48 }}>
         <SectionHead code="RF / 03 · Selected work" title="Ideas that" italic="made an impact." action={<Link href="/work" className="underline-link">All work →</Link>} />
-        <WorkShowcase projects={projects.filter((p) => p.slug !== "apt-symposium-2026")} />
       </section>
+      <MosaicBento />
 
 
 

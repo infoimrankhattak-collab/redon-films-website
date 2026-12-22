@@ -1,33 +1,55 @@
 import Image from "next/image";
 import Link from "next/link";
-import { work, short } from "./data";
+import { projects, moreCredits as credits, type Project, type Credit } from "@/content/site";
 
-// Option I: a bento mosaic. Edge to edge like the team mosaic, but the tiles come in different
-// sizes and a few of them carry words and numbers instead of pictures.
-function Tile({ p, cls }: { p: (typeof work)[number]; cls: string }) {
+// The bento mosaic: edge to edge like the team mosaic, tiles of different sizes.
+// Projects with photos open their pages; other recent credits are designed text tiles.
+const bySlug = (s: string) => projects.find((p) => p.slug === s)!;
+
+function Pic({ p, cls }: { p: Project; cls: string }) {
   return (
     <Link href={`/work/${p.slug}`} className={`mb-t mb-pic ${cls}`} data-cursor="view" aria-label={`${p.name}, ${p.client}`}>
-      <Image src={p.image} alt={p.imageAlt} fill sizes="(max-width: 900px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+      <Image src={p.image} alt={p.imageAlt} fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
       <span className="mb-cap">
         <span className="label">{p.category} · {p.client}</span>
         <span className="mb-name display">{p.name}</span>
-        <span className="wk-tags">{p.disciplines.map((k) => <i key={k}>{short(k)}</i>)}</span>
       </span>
     </Link>
   );
 }
 
+function Txt({ c, n }: { c: Credit; n: number }) {
+  return (
+    <div className={`mb-t mb-txt is-${c.category.toLowerCase()}`}>
+      <span className="mb-txt-top label"><span>{c.category}</span><span>{String(n).padStart(2, "0")}</span></span>
+      <span className="mb-txt-name display">{c.title}</span>
+      <span className="mb-txt-client">{c.client}</span>
+    </div>
+  );
+}
+
 export default function MosaicBento() {
-  const [a, b, c, d] = work;
+  const t = credits.map((c, i) => <Txt key={c.title} c={c} n={i + 6} />);
   return (
     <section className="mb" aria-label="Selected work">
-      <Tile p={a} cls="mb-a" />
-      <div className="mb-t mb-word mb-red"><span className="display">Selected<br />work</span><span className="label">2016 – 2026</span></div>
-      <Tile p={b} cls="mb-b" />
-      <div className="mb-t mb-word"><span className="mb-big display">0{work.length}</span><span className="label">Stories told on screen and in print</span></div>
-      <Tile p={c} cls="mb-c" />
-      <Tile p={d} cls="mb-d" />
-      <Link href="/work" className="mb-t mb-word mb-all"><span className="display">All work →</span></Link>
+      <Pic p={bySlug("apt-symposium-2026")} cls="mb-2x2" />
+      <div className="mb-t mb-word mb-red mb-2x1"><span className="display">Films. Events. Print.</span><span className="label">What we have made, 2016 – 2026</span></div>
+      <Pic p={bySlug("jhuggiwala")} cls="mb-2x2" />
+      {t[0]}{t[1]}
+      <Pic p={bySlug("lasoona-brave")} cls="mb-2x1" />
+      {t[2]}{t[3]}
+      <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
+      {t[4]}
+      <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
+      {t[5]}
+      <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
+        <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
+        <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
+      </Link>
+      {t[6]}
+      <Pic p={bySlug("lasbela-connectivity")} cls="mb-2x1" />
+      {t[7]}{t[8]}{t[9]}{t[10]}{t[11]}
+      <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
     </section>
   );
 }

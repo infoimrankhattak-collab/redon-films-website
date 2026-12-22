@@ -221,6 +221,23 @@ export const showreel = {
   isPlaceholder: true,
 };
 
+// Other recent credits from the current site, shown as text tiles until we have photos.
+export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design" };
+export const moreCredits: Credit[] = [
+  { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
+  { title: "CCC Forum, Serena Hotel", client: "Universal Service Fund", category: "Event" },
+  { title: "Sports documentary", client: "PAGE", category: "Film" },
+  { title: "CCC workshop", client: "Internet Society & PTA", category: "Event" },
+  { title: "Frame design & printing", client: "UNOPS", category: "Design" },
+  { title: "Universal Acceptance Day workshop", client: "Pathfinder", category: "Event" },
+  { title: "Peering Community Roadshow & promo film", client: "Internet Society", category: "Event" },
+  { title: "Policy Dialogue CCC event", client: "Universal Service Fund", category: "Event" },
+  { title: "Documentary production", client: "NPO", category: "Film" },
+  { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
+  { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
+  { title: "Two-day CCC workshop, Sargodha", client: "Internet Society", category: "Event" },
+];
+
 export const menu = [
   { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
   { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print" },
