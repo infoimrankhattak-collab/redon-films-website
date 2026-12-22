@@ -4,7 +4,6 @@ import { clientLogos, clients, projects, team } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
-import PressFeature from "@/components/m360/PressFeature";
 import KineticMarquee from "@/components/m360/KineticMarquee";
 import OneBrief from "@/components/m360/OneBrief";
 import WorkShowcase from "@/components/m360/WorkShowcase";
@@ -45,7 +44,6 @@ export default function Home() {
       <Capabilities />
 
       {/* IN-HOUSE PRINT */}
-      <PressFeature />
 
       {/* ONE BRIEF, SEVEN OUTPUTS */}
       <OneBrief />
@@ -53,7 +51,7 @@ export default function Home() {
 
       {/* WORK */}
       <section id="work" className="section" style={{ display: "flex", flexDirection: "column", gap: 48 }}>
-        <SectionHead code="RF / 04 · Selected work" title="Ideas that" italic="made an impact." action={<Link href="/work" className="underline-link">All work →</Link>} />
+        <SectionHead code="RF / 03 · Selected work" title="Ideas that" italic="made an impact." action={<Link href="/work" className="underline-link">All work →</Link>} />
         <WorkShowcase projects={projects.filter((p) => p.slug !== "apt-symposium-2026")} />
       </section>
 
@@ -61,7 +59,7 @@ export default function Home() {
 
       {/* CLIENTS */}
       <section aria-labelledby="clients-h" className="logos">
-        <h2 id="clients-h" className="label logos-h">RF / 05 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
+        <h2 id="clients-h" className="label logos-h">RF / 04 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
         <ul className="logos-row">
           {clientLogos.map((l, i) => (
             <li key={l.name} className={`logo${l.tonal ? " is-tonal" : ""}`} data-reveal data-delay={i * 0.06}>
@@ -79,7 +77,7 @@ export default function Home() {
       {/* TEAM */}
       <section id="team" style={{ borderTop: "1px solid var(--line)" }}>
         <div className="section" style={{ paddingBottom: 48 }}>
-          <SectionHead code="RF / 06 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
+          <SectionHead code="RF / 05 · The team" title="The people" italic="behind every medium." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
         </div>
         <TeamMosaic team={team} />
       </section>

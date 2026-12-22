@@ -223,7 +223,7 @@ export const showreel = {
 
 export const menu = [
   { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
-  { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#print" },
+  { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print" },
   { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/work" },
   { n: "04", label: "Case study", sub: "One brief, APT 2026", href: "/#one-brief" },
   { n: "05", label: "Team", sub: "The people behind it", href: "/#team" },
@@ -259,8 +259,8 @@ export const verticals: Vertical[] = [
   },
   {
     key: "D", slug: "print", name: "Printing & Production", short: "Print",
-    line: "Printed under our own roof.",
-    text: "Our in-house Heidelberg 4-colour offset press and finishing line take a design from screen to finished piece without leaving the building.",
+    line: "We own the press.",
+    text: "Most agencies design and then send the job out. Our Heidelberg 4-colour offset press and finishing line sit in our own building, so annual reports, publications, campaign material and merchandise go from screen to finished piece under one roof.",
     services: ["Offset printing", "Digital printing", "UV lamination", "Spot UV", "Corporate printing", "Promotional materials", "Giveaways & custom merchandise", "Packaging solutions"],
     art: "print",
   },

@@ -13,6 +13,12 @@ function Fx({ slug }: { slug: string }) {
       return <div className="cap-fx fx-comms" aria-hidden="true"><span className="fx-head display">Message received.</span><span className="fx-strip label">Campaign · PR · Public awareness · Advocacy · Behaviour change · Campaign · PR</span></div>;
     case "design":
       return <div className="cap-fx fx-design" aria-hidden="true">{Array.from({ length: 6 }, (_, i) => <i key={i} />)}<span className="fx-spec label">Grid 12 · Margin 24 · Barlow Condensed 800</span></div>;
+    case "print":
+      return (
+        <div className="cap-fx fx-print" aria-hidden="true">
+          <span className="fx-spec label">Heidelberg 4/C offset · In-house</span>
+        </div>
+      );
     case "events":
       return <div className="cap-fx fx-events" aria-hidden="true"><span className="fx-live label"><b />Live · Stage A</span></div>;
     case "training":
@@ -22,6 +28,13 @@ function Fx({ slug }: { slug: string }) {
   }
 }
 
+const pressWhy = [
+  ["Colour you approved", "Proofed and printed on the same floor."],
+  ["Faster turnaround", "Changes reach the plate the same day."],
+  ["Documents stay in-house", "Confidential material never leaves us."],
+  ["Finishing on site", "Lamination, spot UV, binding, cutting."],
+];
+
 function Detail({ i }: { i: number }) {
   const v = verticals[i];
   return (
@@ -29,6 +42,11 @@ function Detail({ i }: { i: number }) {
       <p className="cap-line">{v.line}</p>
       <p className="cap-text">{v.text}</p>
       <ul className="cap-list">{v.services.map((s) => <li key={s}>{s}</li>)}</ul>
+      {v.slug === "print" && (
+        <ul className="cap-why">
+          {pressWhy.map(([t, d], n) => <li key={t}><span className="cap-why-n display">0{n + 1}</span><strong>{t}</strong><span>{d}</span></li>)}
+        </ul>
+      )}
       <Link href="/contact" className="underline-link">Start a {v.short.toLowerCase()} brief →</Link>
     </>
   );

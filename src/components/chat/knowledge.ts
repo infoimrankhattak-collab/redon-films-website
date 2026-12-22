@@ -95,7 +95,7 @@ export function localAnswer(question: string): LocalAnswer {
 
   if (has(q, ["print", "printing", "press", "heidelberg", "offset", "brochure", "merch", "packaging"])) {
     const v = verticals.find((x) => x.slug === "print")!;
-    return { text: `${v.text} Services include ${v.services.join(", ")}.`, links: [{ label: "In-house print", href: "/#print" }] };
+    return { text: `${v.text} Services include ${v.services.join(", ")}.`, links: [{ label: "In-house print", href: "/#v-print" }] };
   }
 
   // A specific discipline
