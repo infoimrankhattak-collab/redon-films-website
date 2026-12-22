@@ -8,6 +8,10 @@ import CleanBleed from "@/components/m360/reel/CleanBleed";
 import Billboard from "@/components/m360/reel/Billboard";
 import Chapters from "@/components/m360/reel/Chapters";
 import TilesMerge from "@/components/m360/reel/TilesMerge";
+import EditSuite from "@/components/m360/reel/EditSuite";
+import MosaicReel from "@/components/m360/reel/MosaicReel";
+import WordsCut from "@/components/m360/reel/WordsCut";
+import Trailer from "@/components/m360/reel/Trailer";
 
 export const metadata: Metadata = { title: "Showreel options", robots: { index: false, follow: false } };
 
@@ -26,8 +30,20 @@ export default function ShowreelOptions() {
         <span className="label" style={{ color: "var(--red)" }}>Showreel options</span>
         <h1 className="display" style={{ margin: 0, fontSize: "clamp(56px, 9vw, 140px)" }}>Pick how the reel opens.</h1>
         <p style={{ margin: 0, maxWidth: 640, color: "var(--soft)", fontSize: 18, lineHeight: 1.5 }}>
-          Round two, newest first. Each plays it silently in the background and opens it with sound on click. The video is still a placeholder until you send the real reel. The current version is on the <Link href="/#showreel" className="underline-link">homepage</Link>.
+          Round three: built from our real projects and their films instead of one placeholder video. Newest first. Each plays it silently in the background and opens it with sound on click. The video is still a placeholder until you send the real reel. The current version is on the <Link href="/#showreel" className="underline-link">homepage</Link>.
         </p>
+      </div>
+      <Divider code="Option 9" name="The edit suite" text="Our editing room. A programme monitor sits above a timeline of our real projects, and the red playhead runs along it, cutting the monitor to each project in turn. Click any clip to watch that project's real film." />
+      <section style={{ paddingBottom: 120 }}><EditSuite /></section>
+      <Divider code="Option 10" name="The reel wall" text="The same look as the team mosaic you picked. Our projects sit edge to edge in black and white. Hover a tile and that project's own film starts playing inside it, and the big red tile plays the whole reel." />
+      <section style={{ paddingBottom: 120 }}><MosaicReel /></section>
+      <Divider code="Option 11" name="Cut on the beat" text="The reel told as a sentence. One full-screen line per project (We film villages. We stage summits. We print the record.), and each line cuts to that project's frame as you scroll. It ends on Play." />
+      <WordsCut />
+      <Divider code="Option 12" name="The trailer" text="A trailer built from our work. Full-screen frames from each project drift slowly and cut every few seconds, with story-style bars along the top. Tap the sides to skip, and open any project's own film or the full reel." />
+      <Trailer />
+      <div className="opt-divider" style={{ paddingTop: 40 }}>
+        <span className="label" style={{ color: "var(--muted)" }}>Round two</span>
+        <p style={{ margin: 0, maxWidth: 620, color: "var(--soft)", fontSize: 17, lineHeight: 1.5 }}>Rounds two and one are below.</p>
       </div>
       <Divider code="Option 5" name="Just the film" text="No effects. The reel runs edge to edge with one small title, and a round Play button follows your cursor anywhere on it. Click to watch with sound." />
       <CleanBleed />

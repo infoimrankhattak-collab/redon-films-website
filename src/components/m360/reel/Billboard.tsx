@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useState } from "react";
 import { ReelBg, ReelModal, PlayIcon } from "./shared";
 
@@ -16,7 +17,7 @@ export default function Billboard() {
         <p className="bb-syn">Ten years of films, stages and pages from Redon Films, cut into two minutes. Villages, symposiums, campaigns and the people in them.</p>
         <div className="bb-btns">
           <button type="button" className="bb-play" onClick={() => setOpen(true)}><PlayIcon size={20} /> Play</button>
-          <a href="/work" className="bb-info"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M12 11v6M12 7.5v.5" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" /></svg> More info</a>
+          <Link href="/work" className="bb-info"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M12 11v6M12 7.5v.5" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" /></svg> More info</Link>
         </div>
       </div>
       <span className="bb-rating label" aria-hidden="true">All ages</span>

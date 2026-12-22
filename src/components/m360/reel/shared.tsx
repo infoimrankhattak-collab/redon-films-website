@@ -26,7 +26,7 @@ export function ReelBg({ className = "" }: { className?: string }) {
 }
 
 // The reel with sound, in a full-screen player. Escape or a click outside closes it.
-export function ReelModal({ open, onClose, start = 0 }: { open: boolean; onClose: () => void; start?: number }) {
+export function ReelModal({ open, onClose, start = 0, id = showreel.youtubeId, title = "Redon Films showreel" }: { open: boolean; onClose: () => void; start?: number; id?: string; title?: string }) {
   useEffect(() => {
     if (!open) return;
     const k = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -39,7 +39,7 @@ export function ReelModal({ open, onClose, start = 0 }: { open: boolean; onClose
     <div className="fm-modal" role="dialog" aria-modal="true" aria-label="Showreel" data-lenis-prevent onClick={onClose}>
       <button type="button" className="fm-close" aria-label="Close showreel">×</button>
       <div className="fm-frame" onClick={(e) => e.stopPropagation()}>
-        <iframe src={`https://www.youtube-nocookie.com/embed/${showreel.youtubeId}?autoplay=1&rel=0&modestbranding=1&start=${start}`} title="Redon Films showreel"
+        <iframe src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&start=${start}`} title={title}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
       </div>
     </div>
