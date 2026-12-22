@@ -2119,3 +2119,11 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .mc-t .wk-tags { display: none; } .mc-t:hover .wk-tags { display: flex; }
 @media (max-width: 700px) { .mc { grid-template-columns: repeat(2, minmax(0, 1fr)); height: 110svh; } .mc-col:nth-child(3) { display: none; } .mc-name { font-size: 20px; } }
 @media (prefers-reduced-motion: reduce) { .mc-track { animation: none; } }
+
+/* Client logos: light mode */
+.logos { background: #f5f5f1; border-top: 1px solid #dcdcd6; }
+.logos-h { color: #4d4d4d; }
+.logos .logo img { filter: brightness(0); opacity: .7; }
+.logos .logo.is-tonal img { filter: grayscale(1) contrast(1.2) brightness(.55); opacity: .85; }
+.logos .logo:hover img { opacity: 1; }
+.logos-more { color: #5a5a5a; }
