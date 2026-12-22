@@ -1732,3 +1732,8 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .tr-ghost:hover { background: #fff; color: #141414; }
 @media (max-width: 700px) { .tr-bars { top: 80px; } .tr-copy p { font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { .es-shot.is-on img, .wc-bg.is-on img, .tr-shot.is-on img { animation: none; } }
+
+/* The degree dial turns continuously, on top of the scroll-driven turn. */
+.h360-spin { transform-box: view-box; transform-origin: 0 0; animation: h360-spin 40s linear infinite; }
+@keyframes h360-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .h360-spin { animation: none; } }

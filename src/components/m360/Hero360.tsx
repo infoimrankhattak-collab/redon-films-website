@@ -72,6 +72,7 @@ export default function Hero360() {
           <span>36</span>
           <span className="h360-o">
             <svg ref={dial} className="h360-dial" viewBox="-300 -300 600 600" aria-hidden="true">
+              <g className="h360-spin">
               {Array.from({ length: 120 }, (_, i) => {
                 const a = (i * 3 * Math.PI) / 180, big = i % 10 === 0, r1 = big ? 262 : 272;
                 return <line key={i} x1={Math.cos(a) * r1} y1={Math.sin(a) * r1} x2={Math.cos(a) * 284} y2={Math.sin(a) * 284} stroke={big ? "var(--red)" : "currentColor"} strokeWidth={big ? 2 : 1} />;
@@ -80,6 +81,7 @@ export default function Hero360() {
                 const a = ((d - 90) * Math.PI) / 180;
                 return <text key={d} x={Math.cos(a) * 240} y={Math.sin(a) * 240 + 5} textAnchor="middle">{d}°</text>;
               })}
+              </g>
             </svg>
             <span ref={mag} className="h360-mag">
             <svg ref={ringEl} className="h360-ring" viewBox="0 0 200 200">
