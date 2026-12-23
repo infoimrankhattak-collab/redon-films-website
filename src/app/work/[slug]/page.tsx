@@ -58,6 +58,20 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
         </div>
       </section>
 
+      {p.gallery && (
+        <section className="pp-gallery" aria-labelledby="pp-g">
+          <div className="pp-gallery-head">
+            <span className="label" style={{ color: "var(--red)" }}>From the event</span>
+            <h2 id="pp-g" className="h2">On the <em>day.</em></h2>
+          </div>
+          <ul>
+            {p.gallery.map((g) => (
+              <li key={g.src}><Image src={g.src} alt={g.alt} width={g.w} height={g.h} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="pp-media360" aria-labelledby="pp-m">
         <h2 id="pp-m" className="label">Media 360 · Disciplines on this project</h2>
         <ul>

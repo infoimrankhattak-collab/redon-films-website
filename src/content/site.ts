@@ -37,6 +37,8 @@ export type Project = {
   image: string;
   imageAlt: string;
   youtubeId?: string;
+  /** Photos from the event itself, shown as a gallery on the project page. */
+  gallery?: { src: string; alt: string; w: number; h: number }[];
   facts?: { label: string; value: string }[];
   featured?: boolean;
   /** Media 360 verticals (A–G) this project used. */
@@ -62,8 +64,21 @@ export const projects: Project[] = [
     quote: "Connecting people. Enabling inclusion.",
     tags: ["Event production", "Venue branding", "Coverage", "Report book"],
     discipline: "Event · Production · Report",
-    image: "/images/work/apt-2026.jpg",
+    image: "/images/work/apt/branding-corner.jpg",
     imageAlt: "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
+    gallery: [
+      { src: "/images/work/apt/branding-corner.jpg", alt: "#APT2026 letters and logo wall in the hotel lobby", w: 1888, h: 1029 },
+      { src: "/images/work/apt/arch-corridor.jpg", alt: "Lit arches over a red carpet leading delegates to the hall", w: 1888, h: 1142 },
+      { src: "/images/work/apt/registration-desk.jpg", alt: "Branded registration desk with the symposium backdrop", w: 1888, h: 1150 },
+      { src: "/images/work/apt/delegate-lanyards.jpg", alt: "Colour-coded delegate and media lanyards", w: 931, h: 1129 },
+      { src: "/images/work/apt/backdrop.jpg", alt: "Media wall with APT, Ministry of IT & Telecom and USF logos", w: 1888, h: 1150 },
+      { src: "/images/work/apt/main-stage.jpg", alt: "Main stage with the Islamabad skyline screen", w: 998, h: 510 },
+      { src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 },
+      { src: "/images/work/apt/session-speaker.jpg", alt: "A speaker presenting during one of the sessions", w: 935, h: 624 },
+      { src: "/images/work/apt/souvenir-presentation.jpg", alt: "A souvenir presented to a speaker on stage", w: 935, h: 624 },
+      { src: "/images/work/apt/welcome-dinner.jpg", alt: "Delegates at the welcome dinner", w: 896, h: 760 },
+      { src: "/images/work/apt/group-photo.jpg", alt: "Group photograph of symposium participants", w: 1885, h: 1180 },
+    ],
     facts: [
       { label: "Dates", value: "13–15 Oct 2026" },
       { label: "Sessions", value: "11" },
@@ -290,7 +305,7 @@ export const verticals: Vertical[] = [
     line: "Rooms people remember.",
     text: "Conferences, symposiums and launches, branded, staged, filmed and documented by one team.",
     services: ["Event management", "Conferences & symposiums", "Exhibition branding", "Stage & screen production", "Event photography & videography", "Event collateral", "Corporate events"],
-    image: "/images/work/apt-2026.jpg", imageAlt: "The #APT2026 branding corner at the Serena Hotel, Islamabad",
+    image: "/images/work/apt/branding-corner.jpg", imageAlt: "The #APT2026 branding corner at the Serena Hotel, Islamabad",
   },
   {
     key: "G", slug: "training", name: "Training & Capacity Building", short: "Trainings",

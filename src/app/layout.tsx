@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: site.description,
     url: site.url,
     siteName: site.name,
-    images: [{ url: "/images/work/apt-2026.jpg", width: 1352, height: 739 }],
+    images: [{ url: "/images/work/apt/branding-corner.jpg", width: 1888, height: 1029 }],
     locale: "en_PK",
     type: "website",
   },
