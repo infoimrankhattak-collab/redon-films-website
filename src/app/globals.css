@@ -2189,3 +2189,9 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .tm--cut .tm-no, .tm--cut .tm-cap { z-index: 3; }
 .tm--cut .tm-hit { z-index: 4; }
 .tm--cut .tm-tile:hover img { transform: none; }
+/* cleaner edges: fade the original photo out over a solid red tile instead of tinting it */
+.tm--cut .tm-tile:has(.tm-cutimg) { background: var(--red); }
+.tm--cut .tm-tile:has(.tm-cutimg)::after { display: none; }
+.tm--cut .tm-tile > img:not(.tm-cutimg) { transition: opacity .4s; }
+.tm--cut .tm-tile:hover > img:not(.tm-cutimg), .tm--cut .tm-tile.is-open > img:not(.tm-cutimg), .tm--cut .tm-tile:focus-within > img:not(.tm-cutimg) { opacity: 0; }
+@media (max-width: 700px), (pointer: coarse) { .tm--cut .tm-tile:hover:not(.is-open) > img:not(.tm-cutimg) { opacity: 1; } }

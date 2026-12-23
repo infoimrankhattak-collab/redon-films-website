@@ -15,7 +15,7 @@ export default function TeamMosaic({ team, cutout = false }: { team: Person[]; c
         <li key={p.name} className={`tm-tile${open === i ? " is-open" : ""}`}>
           <button type="button" className="tm-hit" aria-expanded={open === i} aria-label={`${p.name}, ${p.role}. Show profile`} onClick={() => setOpen(open === i ? null : i)} />
           <Portrait p={p} sizes="(max-width: 900px) 50vw, 25vw" />
-          {cutout && p.photo && <Image className="tm-cutimg" src={p.photo.replace("/team/", "/team/cut/")} alt="" aria-hidden="true" fill sizes="(max-width: 900px) 50vw, 25vw" style={{ objectFit: "cover", objectPosition: "50% 20%" }} />}
+          {cutout && p.photo && <Image className="tm-cutimg" src={p.photo.replace("/team/", "/team/cutout/")} alt="" aria-hidden="true" fill sizes="(max-width: 900px) 50vw, 25vw" style={{ objectFit: "cover", objectPosition: "50% 20%" }} />}
           <span className="tm-no label">{String(i + 1).padStart(2, "0")}</span>
           <div className="tm-cap">
             <strong className="display">{p.name}</strong>
