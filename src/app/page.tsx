@@ -78,7 +78,7 @@ export default function Home() {
         <div className="section" style={{ paddingBottom: 48 }}>
           <SectionHead code="RF / 05 · The team" title="Individuals from every background." italic="One team behind every story." action={<Link href="/contact" className="underline-link">Work with us →</Link>} />
         </div>
-        <TeamMosaic team={team} />
+        <TeamMosaic team={team} cutout />
       </section>
 
       {/* CONTACT */}
