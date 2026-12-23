@@ -2183,3 +2183,9 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .fs-frame a:hover { color: var(--bone); } .fs-frame a b { color: var(--red); margin-right: 6px; }
 .fs-base { display: flex; justify-content: space-between; gap: 12px; padding: 20px var(--pad) 0; padding-right: calc(var(--pad) + 180px); font-size: 13px; }
 @media (max-width: 900px) { .fs-frames { grid-template-columns: 1fr; } .fs-frame { min-height: 0; } .fs-base { flex-direction: column; padding-right: var(--pad); padding-bottom: 70px; } }
+
+/* team hover preview: only the backdrop turns red, the person stays as is */
+.tm--cut .tm-cutimg { z-index: 2; }
+.tm--cut .tm-no, .tm--cut .tm-cap { z-index: 3; }
+.tm--cut .tm-hit { z-index: 4; }
+.tm--cut .tm-tile:hover img { transform: none; }
