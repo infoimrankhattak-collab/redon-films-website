@@ -39,6 +39,10 @@ export type Project = {
   youtubeId?: string;
   /** Photos from the event itself, shown as a gallery on the project page. */
   gallery?: { src: string; alt: string; w: number; h: number }[];
+  /** Step by step, what Redon built for the project. */
+  scope?: { title: string; text: string; points?: string[]; photos: { src: string; alt: string; w: number; h: number }[] }[];
+  /** Headline numbers for the project. */
+  results?: { value: string; label: string }[];
   facts?: { label: string; value: string }[];
   featured?: boolean;
   /** Media 360 verticals (A–G) this project used. */
@@ -55,35 +59,81 @@ export const projects: Project[] = [
     title: "APT Symposium 2026 on Digital Transformation and the Universal Service Fund",
     name: "APT Symposium 2026",
     summary:
-      "Three days, eleven sessions and delegates from across the Asia-Pacific, staged, branded, covered and documented at the Serena Hotel, Islamabad.",
+      "Three days, eleven sessions and delegates from across the Asia-Pacific. We managed the symposium from scratch: identity, venue, arrival, stage, programme, evenings, coverage and the final report.",
     body: [
-      "The Asia-Pacific Telecommunity (APT) Symposium 2026 brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
-      "The programme ran through an opening ceremony and eleven sessions on the Tokyo Statement 2025, infrastructure for underserved areas, affordable access, USF governance, the gender digital divide, local content and future technology readiness.",
-      "Venue branding carried an Islamabad cityscape artwork and the #APT2026 identity across every surface, from the lobby branding corner to the stage. The event closed with a full report book covering every session, the media coverage and the social reach.",
+      "The Asia-Pacific Telecommunity (APT) Symposium 2026 on Digital Transformation and the Universal Service Fund brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
+      "Redon Films managed the event from the first sketch to the last photograph. We created the look, built and branded the venue at the Serena Hotel, ran registration and the delegate experience, staged the opening ceremony and eleven sessions, and looked after the evenings in between.",
+      "Everything carried one identity: an Islamabad cityscape set against a glowing digital grid, with the #APT2026 hashtag and the APT, Ministry of IT & Telecom and USF logos on every surface, from the lobby to the stage screens. The event closed with a full report book covering every session, the venue, the press coverage and the social media results.",
     ],
     quote: "Connecting people. Enabling inclusion.",
-    tags: ["Event production", "Venue branding", "Coverage", "Report book"],
-    discipline: "Event · Production · Report",
+    tags: ["Event management", "Identity & key artwork", "Venue build & branding", "Registration & delegates", "Programme & stage", "Coverage", "Report book"],
+    discipline: "Event management, from scratch",
     image: "/images/work/apt/branding-corner.jpg",
     imageAlt: "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
     gallery: [
-      { src: "/images/work/apt/branding-corner.jpg", alt: "#APT2026 letters and logo wall in the hotel lobby", w: 1888, h: 1029 },
-      { src: "/images/work/apt/arch-corridor.jpg", alt: "Lit arches over a red carpet leading delegates to the hall", w: 1888, h: 1142 },
-      { src: "/images/work/apt/registration-desk.jpg", alt: "Branded registration desk with the symposium backdrop", w: 1888, h: 1150 },
-      { src: "/images/work/apt/delegate-lanyards.jpg", alt: "Colour-coded delegate and media lanyards", w: 931, h: 1129 },
       { src: "/images/work/apt/backdrop.jpg", alt: "Media wall with APT, Ministry of IT & Telecom and USF logos", w: 1888, h: 1150 },
-      { src: "/images/work/apt/main-stage.jpg", alt: "Main stage with the Islamabad skyline screen", w: 998, h: 510 },
-      { src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 },
       { src: "/images/work/apt/session-speaker.jpg", alt: "A speaker presenting during one of the sessions", w: 935, h: 624 },
       { src: "/images/work/apt/souvenir-presentation.jpg", alt: "A souvenir presented to a speaker on stage", w: 935, h: 624 },
       { src: "/images/work/apt/welcome-dinner.jpg", alt: "Delegates at the welcome dinner", w: 896, h: 760 },
-      { src: "/images/work/apt/group-photo.jpg", alt: "Group photograph of symposium participants", w: 1885, h: 1180 },
+    ],
+    scope: [
+      {
+        title: "The look",
+        text: "We created the symposium identity: Islamabad's landmarks set against an illuminated digital grid, joining national identity with connectivity. It ran as a static design across print and as two screen animations on stage.",
+        points: ["Key artwork and #APT2026 hashtag", "Static design and two screen animations", "One identity on every surface"],
+        photos: [{ src: "/images/work/apt/main-stage.jpg", alt: "The key artwork on the main stage screens", w: 998, h: 510 }],
+      },
+      {
+        title: "The hall",
+        text: "We laid out Shamadan Hall at the Serena Hotel: sofa lounges for dignitaries facing the stage, delegates behind them at draped tables with country flags and name plates, and a stage with lounge chairs, a podium and LED screens.",
+        points: ["Dignitary lounges and delegate seating", "Country flags and name plates", "Stage, podium and LED screens"],
+        photos: [{ src: "/images/work/apt/hall-lounges.jpg", alt: "Dignitary sofa lounges set out in Shamadan Hall", w: 617, h: 415 }, { src: "/images/work/apt/hall-tables.jpg", alt: "Draped delegate tables under purple uplighting", w: 610, h: 415 }],
+      },
+      {
+        title: "Arrival",
+        text: "Delegates were met at a custom branded registration counter with its own backdrop, and a concierge point for enquiries and lost property ran for all three days. Everyone wore colour-coded passes carrying the symposium logos.",
+        points: ["Branded registration desk and concierge", "Colour-coded lanyards and delegate badges", "Table flags for each APT member country"],
+        photos: [{ src: "/images/work/apt/registration-desk.jpg", alt: "Branded registration desk with the symposium backdrop", w: 1888, h: 1150 }, { src: "/images/work/apt/delegate-lanyards.jpg", alt: "Colour-coded delegate and media lanyards", w: 931, h: 1129 }],
+      },
+      {
+        title: "The walk in",
+        text: "Illuminated white arches and a red carpet led delegates from registration to the hall, past branded skyline walls, standees and purple uplighting. In the lobby, a branding corner with a chequered logo wall and 3-foot #APT2026 letters became the event's photo spot.",
+        points: ["8 digital standees, 7 × 3 ft", "12 roll-up standees, 6 × 2.5 ft", "25 ambiance lights", "Two 15 × 10 ft media walls", "Branding corner with 3-foot letters"],
+        photos: [{ src: "/images/work/apt/arch-corridor.jpg", alt: "Lit arches over a red carpet leading delegates to the hall", w: 1888, h: 1142 }, { src: "/images/work/apt/branding-corner.jpg", alt: "#APT2026 letters and logo wall in the hotel lobby", w: 1888, h: 1029 }],
+      },
+      {
+        title: "Three days on stage",
+        text: "We ran the programme: the opening ceremony with the Minister of IT & Telecom, then eleven sessions with 45 speakers from across the region, through to the closing session and the group photograph. Speakers and delegates were thanked with hand-painted Multani blue pottery plates, traditional rugs and acrylic shields.",
+        points: ["Opening ceremony and 11 sessions", "45 speakers", "Multani blue pottery, rugs and shields as souvenirs"],
+        photos: [{ src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 }, { src: "/images/work/apt/pottery-plate.jpg", alt: "A hand-painted Multani blue pottery plate presented on stage", w: 667, h: 445 }],
+      },
+      {
+        title: "The evenings",
+        text: "Delegates were hosted at a welcome dinner and cultural evening at 1969 Restaurant on 13 October, and a networking dinner at Monal Downtown on 14 October.",
+        points: ["Welcome dinner and cultural evening, 1969 Restaurant", "Networking dinner, Monal Downtown"],
+        photos: [{ src: "/images/work/apt/welcome-dinner-group.jpg", alt: "Delegates together at the welcome dinner", w: 935, h: 796 }, { src: "/images/work/apt/networking-dinner.jpg", alt: "Delegates at the networking dinner above the city", w: 771, h: 618 }],
+      },
+      {
+        title: "Coverage and the report",
+        text: "Our crews photographed and filmed all three days. The symposium was carried live and in bulletins on PTV News, Geo, ARY, Express, Dunya, Hum and other channels, and across the national press and social media. We closed it with a full event report book.",
+        points: ["Photography and video of every session", "Coverage across 10 TV channels", "Full event report book"],
+        photos: [{ src: "/images/work/apt/group-photo.jpg", alt: "Group photograph of symposium participants", w: 1885, h: 1180 }],
+      },
+    ],
+    results: [
+      { value: "3", label: "Days" },
+      { value: "11", label: "Sessions" },
+      { value: "45", label: "Speakers" },
+      { value: "200+", label: "Participants" },
+      { value: "70+", label: "International participants" },
+      { value: "37,980", label: "LinkedIn impressions" },
     ],
     facts: [
       { label: "Dates", value: "13–15 Oct 2026" },
       { label: "Sessions", value: "11" },
       { label: "Participants", value: "200+" },
-      { label: "Venue", value: "Serena Hotel, Islamabad" },
+      { label: "Venue", value: "Shamadan Hall, Serena Hotel, Islamabad" },
+      { label: "Our role", value: "Event management from scratch" },
     ],
     featured: true,
   },

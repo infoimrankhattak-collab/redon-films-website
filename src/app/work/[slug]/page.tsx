@@ -58,11 +58,44 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
         </div>
       </section>
 
+      {p.scope && (
+        <section className="pp-scope" aria-labelledby="pp-s">
+          <div className="pp-scope-head">
+            <span className="label" style={{ color: "var(--red)" }}>From scratch</span>
+            <h2 id="pp-s" className="h2">What we <em>built.</em></h2>
+            <p>{p.scope.length} parts, one team, from the first sketch to the final report.</p>
+          </div>
+          <ol className="pp-steps">
+            {p.scope.map((st, n) => (
+              <li key={st.title} className={`pp-step${st.photos.length > 1 ? " has-two" : ""}`}>
+                <div className="pp-step-txt" data-reveal>
+                  <span className="pp-step-n display">{String(n + 1).padStart(2, "0")}</span>
+                  <h3 className="display">{st.title}</h3>
+                  <p>{st.text}</p>
+                  {st.points && <ul>{st.points.map((t) => <li key={t}>{t}</li>)}</ul>}
+                </div>
+                <div className="pp-step-pics">
+                  {st.photos.map((ph) => (
+                    <figure key={ph.src}><Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(max-width: 900px) 100vw, 40vw" /></figure>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {p.results && (
+        <section className="pp-results" aria-label="By the numbers">
+          {p.results.map((r) => <div key={r.label}><span className="display">{r.value}</span><span className="label">{r.label}</span></div>)}
+        </section>
+      )}
+
       {p.gallery && (
         <section className="pp-gallery" aria-labelledby="pp-g">
           <div className="pp-gallery-head">
             <span className="label" style={{ color: "var(--red)" }}>From the event</span>
-            <h2 id="pp-g" className="h2">On the <em>day.</em></h2>
+            <h2 id="pp-g" className="h2">More from <em>the days.</em></h2>
           </div>
           <ul>
             {p.gallery.map((g) => (
