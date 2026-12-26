@@ -48,7 +48,7 @@ export default function CeoMessage() {
   return (
     <section ref={sec} id="ceo" aria-labelledby="ceo-h" className="ceo">
       <div className="ceo-head">
-        <span className="label" style={{ color: "var(--red)" }}>RF / 04 · A word from the CEO</span>
+        <span className="label" style={{ color: "var(--red)" }}>RF / 06 · A word from the CEO</span>
         <span className="label ceo-take">Interview · Take 01 · <span ref={tc}>00:00:00:00</span></span>
       </div>
 

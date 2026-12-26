@@ -1,0 +1,55 @@
+import Image from "next/image";
+import Link from "next/link";
+import { projects, moreCredits as credits, type Project, type Credit } from "@/content/site";
+
+// The bento mosaic: edge to edge like the team mosaic, tiles of different sizes.
+// Projects with photos open their pages; other recent credits are designed text tiles.
+const bySlug = (s: string) => projects.find((p) => p.slug === s)!;
+
+function Pic({ p, cls }: { p: Project; cls: string }) {
+  return (
+    <Link href={`/work/${p.slug}`} className={`mb-t mb-pic ${cls}`} data-cursor="view" aria-label={`${p.name}, ${p.client}`}>
+      <Image src={p.image} alt={p.imageAlt} fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
+      <span className="mb-cap">
+        <span className="label">{p.category} · {p.client}</span>
+        <span className="mb-name display">{p.name}</span>
+      </span>
+    </Link>
+  );
+}
+
+function Txt({ c, n }: { c: Credit; n: number }) {
+  return (
+    <div className={`mb-t mb-txt is-${c.category.toLowerCase()}`}>
+      <span className="mb-txt-top label"><span>{c.category}</span><span>{String(n).padStart(2, "0")}</span></span>
+      <span className="mb-txt-name display">{c.title}</span>
+      <span className="mb-txt-client">{c.client}</span>
+    </div>
+  );
+}
+
+export default function MosaicBento() {
+  const t = credits.map((c, i) => <Txt key={c.title} c={c} n={i + 6} />);
+  return (
+    <section className="mb" aria-label="Selected work">
+      <Pic p={bySlug("apt-symposium-2026")} cls="mb-2x2" />
+      <div className="mb-t mb-word mb-red mb-2x1"><span className="display">Films. Events. Print.</span><span className="label">What we have made, 2016 – 2026</span></div>
+      <Pic p={bySlug("jhuggiwala")} cls="mb-2x2" />
+      {t[0]}{t[1]}
+      <Pic p={bySlug("lasoona-brave")} cls="mb-2x1" />
+      {t[2]}{t[3]}
+      <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
+      {t[4]}
+      <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
+      {t[5]}
+      <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
+        <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
+        <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
+      </Link>
+      {t[6]}
+      <Pic p={bySlug("lasbela-connectivity")} cls="mb-2x1" />
+      {t[7]}{t[8]}{t[9]}{t[10]}{t[11]}
+      <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
+    </section>
+  );
+}

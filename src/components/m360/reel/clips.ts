@@ -1,0 +1,20 @@
+import { projects } from "@/content/site";
+
+// The reel's raw material: our real projects (and their real films where we have them), plus the training studio.
+export type Clip = { key: string; label: string; client: string; line: string; image: string; alt: string; youtubeId?: string; href?: string; verb: string };
+
+const verbs: Record<string, string> = {
+  "apt-symposium-2026": "We stage summits.",
+  jhuggiwala: "We film villages.",
+  "lasoona-brave": "We tell their stories.",
+  "lasbela-connectivity": "We go where others don't.",
+  "pta-annual-report": "We print the record.",
+};
+
+export const clips: Clip[] = [
+  ...projects.map((p) => ({
+    key: p.slug, label: p.name, client: p.client, line: p.summary, image: p.image, alt: p.imageAlt, youtubeId: p.youtubeId, href: `/work/${p.slug}`,
+    verb: verbs[p.slug] ?? "We make it matter.",
+  })),
+  { key: "studio", label: "Workshops", client: "Training & capacity building", line: "Media and communication training for teams across Pakistan.", image: "/images/studio.jpg", alt: "A Redon Films workshop session", verb: "We train the people." },
+];

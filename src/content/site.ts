@@ -9,9 +9,10 @@ export const site = {
   phone: "+92 333 2057534",
   whatsapp: "https://wa.me/923332057534",
   address: "Second Floor, F-11 Markaz, Islamabad",
-  tagline: "We make you feel.",
+  tagline: "Media 360. Ideas to Impact.",
+  positioning: "An integrated Media 360, creative, communications & production company.",
   description:
-    "Redon Films is an independent creative production studio in Islamabad, Pakistan. Documentaries, brand films, events, design and training for brands, governments and development partners.",
+    "Redon Films is an integrated Media 360 company in Islamabad, Pakistan: film and video, strategic communications, design and branding, in-house printing, digital, events and training, from the first idea to the final impact.",
   socials: [
     { name: "Instagram", href: "https://instagram.com/redonfilms" },
     { name: "LinkedIn", href: "https://pk.linkedin.com/company/redonfilms" },
@@ -36,40 +37,109 @@ export type Project = {
   image: string;
   imageAlt: string;
   youtubeId?: string;
+  /** Photos from the event itself, shown as a gallery on the project page. */
+  gallery?: { src: string; alt: string; w: number; h: number }[];
+  /** Step by step, what Redon built for the project. */
+  scope?: { title: string; text: string; points?: string[]; photos: { src: string; alt: string; w: number; h: number }[] }[];
+  /** Headline numbers for the project. */
+  results?: { value: string; label: string }[];
   facts?: { label: string; value: string }[];
   featured?: boolean;
+  /** Media 360 verticals (A–G) this project used. */
+  disciplines: string[];
 };
 
 export const projects: Project[] = [
   {
     slug: "apt-symposium-2026",
+    disciplines: ["F", "C", "A", "B"],
     category: "Event",
     code: "RF / 005",
     client: "Asia-Pacific Telecommunity · Universal Service Fund",
     title: "APT Symposium 2026 on Digital Transformation and the Universal Service Fund",
     name: "APT Symposium 2026",
     summary:
-      "Three days, eleven sessions and delegates from across the Asia-Pacific, staged, branded, covered and documented at the Serena Hotel, Islamabad.",
+      "Three days, eleven sessions and delegates from across the Asia-Pacific. We managed the symposium from scratch: identity, venue, arrival, stage, programme, evenings, coverage and the final report.",
     body: [
-      "The Asia-Pacific Telecommunity (APT) Symposium 2026 brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
-      "The programme ran through an opening ceremony and eleven sessions on the Tokyo Statement 2025, infrastructure for underserved areas, affordable access, USF governance, the gender digital divide, local content and future technology readiness.",
-      "Venue branding carried an Islamabad cityscape artwork and the #APT2026 identity across every surface, from the lobby branding corner to the stage. The event closed with a full report book covering every session, the media coverage and the social reach.",
+      "The Asia-Pacific Telecommunity (APT) Symposium 2026 on Digital Transformation and the Universal Service Fund brought policymakers, regulators, USF administrators, industry and international organisations to Islamabad from 13 to 15 October 2026. It was organised by APT and hosted by the Ministry of IT & Telecom and the Universal Service Fund, Pakistan.",
+      "Redon Films managed the event from the first sketch to the last photograph. We created the look, built and branded the venue at the Serena Hotel, ran registration and the delegate experience, staged the opening ceremony and eleven sessions, and looked after the evenings in between.",
+      "Everything carried one identity: an Islamabad cityscape set against a glowing digital grid, with the #APT2026 hashtag and the APT, Ministry of IT & Telecom and USF logos on every surface, from the lobby to the stage screens. The event closed with a full report book covering every session, the venue, the press coverage and the social media results.",
     ],
     quote: "Connecting people. Enabling inclusion.",
-    tags: ["Event production", "Venue branding", "Coverage", "Report book"],
-    discipline: "Event · Production · Report",
-    image: "/images/work/apt-2026.jpg",
+    tags: ["Event management", "Identity & key artwork", "Venue build & branding", "Registration & delegates", "Programme & stage", "Coverage", "Report book"],
+    discipline: "Event management, from scratch",
+    image: "/images/work/apt/branding-corner.jpg",
     imageAlt: "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
+    gallery: [
+      { src: "/images/work/apt/backdrop.jpg", alt: "Media wall with APT, Ministry of IT & Telecom and USF logos", w: 1888, h: 1150 },
+      { src: "/images/work/apt/session-speaker.jpg", alt: "A speaker presenting during one of the sessions", w: 935, h: 624 },
+      { src: "/images/work/apt/souvenir-presentation.jpg", alt: "A souvenir presented to a speaker on stage", w: 935, h: 624 },
+      { src: "/images/work/apt/welcome-dinner.jpg", alt: "Delegates at the welcome dinner", w: 896, h: 760 },
+    ],
+    scope: [
+      {
+        title: "The look",
+        text: "We created the symposium identity: Islamabad's landmarks set against an illuminated digital grid, joining national identity with connectivity. It ran as a static design across print and as two screen animations on stage.",
+        points: ["Key artwork and #APT2026 hashtag", "Static design and two screen animations", "One identity on every surface"],
+        photos: [{ src: "/images/work/apt/main-stage.jpg", alt: "The key artwork on the main stage screens", w: 998, h: 510 }],
+      },
+      {
+        title: "The hall",
+        text: "We laid out Shamadan Hall at the Serena Hotel: sofa lounges for dignitaries facing the stage, delegates behind them at draped tables with country flags and name plates, and a stage with lounge chairs, a podium and LED screens.",
+        points: ["Dignitary lounges and delegate seating", "Country flags and name plates", "Stage, podium and LED screens"],
+        photos: [{ src: "/images/work/apt/hall-lounges.jpg", alt: "Dignitary sofa lounges set out in Shamadan Hall", w: 617, h: 415 }, { src: "/images/work/apt/hall-tables.jpg", alt: "Draped delegate tables under purple uplighting", w: 610, h: 415 }],
+      },
+      {
+        title: "Arrival",
+        text: "Delegates were met at a custom branded registration counter with its own backdrop, and a concierge point for enquiries and lost property ran for all three days. Everyone wore colour-coded passes carrying the symposium logos.",
+        points: ["Branded registration desk and concierge", "Colour-coded lanyards and delegate badges", "Table flags for each APT member country"],
+        photos: [{ src: "/images/work/apt/registration-desk.jpg", alt: "Branded registration desk with the symposium backdrop", w: 1888, h: 1150 }, { src: "/images/work/apt/delegate-lanyards.jpg", alt: "Colour-coded delegate and media lanyards", w: 931, h: 1129 }],
+      },
+      {
+        title: "The walk in",
+        text: "Illuminated white arches and a red carpet led delegates from registration to the hall, past branded skyline walls, standees and purple uplighting. In the lobby, a branding corner with a chequered logo wall and 3-foot #APT2026 letters became the event's photo spot.",
+        points: ["8 digital standees, 7 × 3 ft", "12 roll-up standees, 6 × 2.5 ft", "25 ambiance lights", "Two 15 × 10 ft media walls", "Branding corner with 3-foot letters"],
+        photos: [{ src: "/images/work/apt/arch-corridor.jpg", alt: "Lit arches over a red carpet leading delegates to the hall", w: 1888, h: 1142 }, { src: "/images/work/apt/branding-corner.jpg", alt: "#APT2026 letters and logo wall in the hotel lobby", w: 1888, h: 1029 }],
+      },
+      {
+        title: "Three days on stage",
+        text: "We ran the programme: the opening ceremony with the Minister of IT & Telecom, then eleven sessions with 45 speakers from across the region, through to the closing session and the group photograph. Speakers and delegates were thanked with hand-painted Multani blue pottery plates, traditional rugs and acrylic shields.",
+        points: ["Opening ceremony and 11 sessions", "45 speakers", "Multani blue pottery, rugs and shields as souvenirs"],
+        photos: [{ src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 }, { src: "/images/work/apt/pottery-plate.jpg", alt: "A hand-painted Multani blue pottery plate presented on stage", w: 667, h: 445 }],
+      },
+      {
+        title: "The evenings",
+        text: "Delegates were hosted at a welcome dinner and cultural evening at 1969 Restaurant on 13 October, and a networking dinner at Monal Downtown on 14 October.",
+        points: ["Welcome dinner and cultural evening, 1969 Restaurant", "Networking dinner, Monal Downtown"],
+        photos: [{ src: "/images/work/apt/welcome-dinner-group.jpg", alt: "Delegates together at the welcome dinner", w: 935, h: 796 }, { src: "/images/work/apt/networking-dinner.jpg", alt: "Delegates at the networking dinner above the city", w: 771, h: 618 }],
+      },
+      {
+        title: "Coverage and the report",
+        text: "Our crews photographed and filmed all three days. The symposium was carried live and in bulletins on PTV News, Geo, ARY, Express, Dunya, Hum and other channels, and across the national press and social media. We closed it with a full event report book.",
+        points: ["Photography and video of every session", "Coverage across 10 TV channels", "Full event report book"],
+        photos: [{ src: "/images/work/apt/group-photo.jpg", alt: "Group photograph of symposium participants", w: 1885, h: 1180 }],
+      },
+    ],
+    results: [
+      { value: "3", label: "Days" },
+      { value: "11", label: "Sessions" },
+      { value: "45", label: "Speakers" },
+      { value: "200+", label: "Participants" },
+      { value: "70+", label: "International participants" },
+      { value: "37,980", label: "LinkedIn impressions" },
+    ],
     facts: [
       { label: "Dates", value: "13–15 Oct 2026" },
       { label: "Sessions", value: "11" },
       { label: "Participants", value: "200+" },
-      { label: "Venue", value: "Serena Hotel, Islamabad" },
+      { label: "Venue", value: "Shamadan Hall, Serena Hotel, Islamabad" },
+      { label: "Our role", value: "Event management from scratch" },
     ],
     featured: true,
   },
   {
     slug: "jhuggiwala",
+    disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 001",
     client: "Universal Service Fund",
@@ -89,6 +159,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasoona-brave",
+    disciplines: ["A"],
     category: "Documentary",
     code: "RF / 002",
     client: "Lasoona",
@@ -106,6 +177,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lasbela-connectivity",
+    disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 003",
     client: "Internet Society",
@@ -125,6 +197,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pta-annual-report",
+    disciplines: ["C", "D", "A"],
     category: "Design",
     code: "RF / 004",
     client: "Pakistan Telecommunication Authority",
@@ -152,22 +225,20 @@ export const services = [
 ];
 
 // bio: short starter lines written from each role. Replace with each person's own words.
-export type Person = { name: string; role: string; photo?: string; bio: string; focus: string[] };
+export type Person = { name: string; role: string; photo?: string; bio: string; focus: string[]; /** Longer hover profile, 3–4 lines. Role-based until we have real details. */ profile?: string };
 
 export const team: Person[] = [
-  { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"] },
-  { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"] },
-  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp", bio: "Shapes and manages programmes with development partners, from first brief to final report.", focus: ["Programmes", "Partnerships"] },
-  { name: "Mussawir Gill", role: "Creative Director", photo: "/images/team/mussawir-gill.webp", bio: "Sets the creative direction, so every frame, page and stage looks and feels like one idea.", focus: ["Creative direction", "Design"] },
-  { name: "Saad Bin Saeed", role: "Creative Director", bio: "Guides concepts and visual style across films, campaigns and events.", focus: ["Creative direction", "Concepts"] },
-  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"] },
-  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"] },
-  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"] },
-  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", bio: "Works alongside our directors to plan, shoot and produce films from brief to delivery.", focus: ["Directing", "Producing"] },
-  // TODO: roles for the three below
+  { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"], profile: "Leads Redon Films as an integrated Media 360 company. He believes in stories that make people feel and move them to act." },
+  { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"], profile: "Runs the studio day to day, keeping productions, budgets, clients and deadlines moving together across every discipline." },
+  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp", bio: "Shapes and manages programmes with development partners, from first brief to final report.", focus: ["Programmes", "Partnerships"], profile: "Shapes and manages programmes with development partners, turning their goals into a clear plan from first brief to final report." },
+  { name: "Mussawir Gill", role: "Creative Director", photo: "/images/team/mussawir-gill.webp", bio: "Sets the creative direction, so every frame, page and stage looks and feels like one idea.", focus: ["Creative direction", "Design"], profile: "Sets the creative direction, so every frame, page, screen and stage looks and feels like one idea." },
+  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"], profile: "Directs and produces films in the field, from the first shot list to the final cut, with people telling their own stories." },
+  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
+  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"], profile: "Directs and produces, planning the shoot, leading the crew on the day and shaping the film in the edit." },
+  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", bio: "Works alongside our directors to plan, shoot and produce films from brief to delivery.", focus: ["Directing", "Producing"], profile: "Works alongside our directors to plan, shoot and produce films, keeping each production organised from brief to delivery." },
+  // TODO: roles for the two below
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
-  { name: "Mehmood Rehman", role: "Team member", photo: "/images/team/mehmood-rehman.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
 export const clientLogos = [
@@ -185,32 +256,128 @@ export const clients = [
 ];
 
 export const credits = [
-  ["Lasoona", "Documentary production in Swat & Nowshera", "Film"],
+  ["Lasoona", "Documentary production in Swat & Nowshera", "Films"],
   ["Pakistan Telecommunication Authority", "Annual Report design, printing & launch film", "Design"],
-  ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Film"],
+  ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
   ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
-  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Film"],
-  ["PAGE", "Sports documentary production", "Film"],
+  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Films"],
+  ["PAGE", "Sports documentary production", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
   ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["Universal Service Fund", "Policy Dialogue CCC event", "Event"],
-  ["NPO", "Documentary production", "Film"],
+  ["NPO", "Documentary production", "Films"],
   ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
-  ["International Rescue Committee", "Production partnership", "Film"],
+  ["International Rescue Committee", "Production partnership", "Films"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
 
+// SHOWREEL: put the YouTube ID of Redon's showreel here.
+// TEMPORARY: until Imran sends it, this plays The Jhuggiwala Story.
+export const showreel = {
+  youtubeId: "s89JDyuNDbs",
+  poster: "/images/work/jhuggiwala.jpg",
+  posterAlt: "Technicians at work in The Jhuggiwala Story",
+  isPlaceholder: true,
+};
+
+// Other recent credits from the current site, shown as text tiles until we have photos.
+export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design" };
+export const moreCredits: Credit[] = [
+  { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
+  { title: "CCC Forum, Serena Hotel", client: "Universal Service Fund", category: "Event" },
+  { title: "Sports documentary", client: "PAGE", category: "Film" },
+  { title: "CCC workshop", client: "Internet Society & PTA", category: "Event" },
+  { title: "Frame design & printing", client: "UNOPS", category: "Design" },
+  { title: "Universal Acceptance Day workshop", client: "Pathfinder", category: "Event" },
+  { title: "Peering Community Roadshow & promo film", client: "Internet Society", category: "Event" },
+  { title: "Policy Dialogue CCC event", client: "Universal Service Fund", category: "Event" },
+  { title: "Documentary production", client: "NPO", category: "Film" },
+  { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
+  { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
+  { title: "Two-day CCC workshop, Sargodha", client: "Internet Society", category: "Event" },
+];
+
 export const menu = [
-  { n: "01", label: "Work", sub: "Stories that go somewhere", href: "/#work" },
-  { n: "02", label: "Services", sub: "What we make", href: "/#services" },
-  { n: "03", label: "Studio", sub: "How we think", href: "/#studio" },
-  { n: "04", label: "Team", sub: "The people behind the lens", href: "/#team" },
+  { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
+  { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print" },
+  { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/work" },
+  { n: "04", label: "Team", sub: "The people behind it", href: "/#team" },
   { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
 ];
+
+// THE SEVEN VERTICALS (Media 360). Service lists from Imran's brief, 19 Dec 2026.
+export type Vertical = {
+  key: string; slug: string; name: string; short: string; line: string; text: string;
+  services: string[]; image?: string; imageAlt?: string; art?: "print" | "digital";
+};
+export const verticals: Vertical[] = [
+  {
+    key: "A", slug: "film", name: "Film & Video Production", short: "Films",
+    line: "Stories people feel.",
+    text: "Documentaries, corporate films and commercials, shot by our own crews from remote villages to national stages.",
+    services: ["Documentary filmmaking", "Corporate films", "Television commercials", "Promotional videos", "Animation & motion graphics", "Photography & videography", "Interviews & digital storytelling"],
+    image: "/images/work/lasbela.jpg", imageAlt: "A woman in Lasbela, from our Internet Society documentary",
+  },
+  {
+    key: "B", slug: "communications", name: "Strategic Communications & Media", short: "Communications",
+    line: "Messages that move people.",
+    text: "Strategy, PR and campaigns that change what people know, think and do, built for governments, UN agencies and development partners.",
+    services: ["Strategic communication", "Public relations", "Media campaigns", "Public awareness campaigns", "Advocacy campaigns", "Behaviour change communication", "Content development", "Communication strategies"],
+    image: "/images/work/jhuggiwala.jpg", imageAlt: "Field work from The Jhuggiwala Story",
+  },
+  {
+    key: "C", slug: "design", name: "Creative Design & Branding", short: "Design",
+    line: "Identities that speak first.",
+    text: "Brands, annual reports and campaign visuals with a clear editorial voice, on screen and on paper.",
+    services: ["Corporate branding & identity", "Graphic design", "Illustration", "Annual reports", "Publications & editorial design", "Brochures & catalogues", "Infographics", "Campaign key visuals", "Corporate stationery"],
+    image: "/images/work/pta-annual-report.jpg", imageAlt: "The PTA Annual Report, designed and printed by Redon",
+  },
+  {
+    key: "D", slug: "print", name: "Printing & Production", short: "Print",
+    line: "We own the press.",
+    text: "Most agencies design and then send the job out. Our Heidelberg 4-colour offset press and finishing line sit in our own building, so annual reports, publications, campaign material and merchandise go from screen to finished piece under one roof.",
+    services: ["Offset printing", "Digital printing", "UV lamination", "Spot UV", "Corporate printing", "Promotional materials", "Giveaways & custom merchandise", "Packaging solutions"],
+    art: "print",
+  },
+  {
+    key: "E", slug: "digital", name: "Digital & Technology", short: "Digital",
+    line: "Built to be found and used.",
+    text: "Websites, software and campaigns that run online, with the content to keep them alive.",
+    services: ["Website development", "Software development", "Digital advertising", "Digital marketing", "Social media management", "Digital content solutions", "Online campaigns"],
+    art: "digital",
+  },
+  {
+    key: "F", slug: "events", name: "Events & Experiential", short: "Events",
+    line: "Rooms people remember.",
+    text: "Conferences, symposiums and launches, branded, staged, filmed and documented by one team.",
+    services: ["Event management", "Conferences & symposiums", "Exhibition branding", "Stage & screen production", "Event photography & videography", "Event collateral", "Corporate events"],
+    image: "/images/work/apt/branding-corner.jpg", imageAlt: "The #APT2026 branding corner at the Serena Hotel, Islamabad",
+  },
+  {
+    key: "G", slug: "training", name: "Training & Capacity Building", short: "Trainings",
+    line: "Skills that stay behind.",
+    text: "Hands-on programmes that leave teams and young creatives able to tell their own stories.",
+    services: ["Media training", "Communication workshops", "Digital literacy", "Organizational capacity building", "Creative & technical training"],
+    image: "/images/studio.jpg", imageAlt: "A Redon Films workshop session",
+  },
+];
+
+// Ideas to Impact: how one brief moves through the studio.
+export const steps = [
+  { n: "01", name: "Idea", text: "We start with what has to change, and who has to feel it.", uses: ["B"] },
+  { n: "02", name: "Strategy", text: "Audiences, messages and channels, set before anything is made.", uses: ["B", "E"] },
+  { n: "03", name: "Create", text: "Concepts, scripts, identities and key visuals from one creative team.", uses: ["A", "C"] },
+  { n: "04", name: "Produce", text: "Our own crews shoot, edit, animate and grade.", uses: ["A"] },
+  { n: "05", name: "Print", text: "Reports, collateral and merchandise come off our own Heidelberg press.", uses: ["D"] },
+  { n: "06", name: "Distribute", text: "Websites, social, digital ads and media placements put it in front of people.", uses: ["E", "B"] },
+  { n: "07", name: "Activate", text: "Events, exhibitions and training take it into the room.", uses: ["F", "G"] },
+];
+
+export const sectors = ["Government", "UN agencies", "Development partners", "NGOs", "Corporates", "Private sector"];
 
 // Numbers section under the hero.
 // PLACEHOLDER FIGURES (requested by Imran, 18 Dec 2026). Replace with real numbers before launch.
@@ -219,7 +386,7 @@ export type Stat = { value: string | null; label: string; note?: string };
 export const stats: { lead: Stat; cards: Stat[]; row: Stat[] } = {
   lead: { value: "1M+", label: "People reached", note: "through films, campaigns and live events" },
   cards: [
-    { value: "250+", label: "Films & documentaries", note: "Film" },
+    { value: "250+", label: "Films & documentaries", note: "Films" },
     { value: "120+", label: "Events produced", note: "Events" },
     { value: "300+", label: "Design & print projects", note: "Design" },
     { value: "10", label: "Years since we registered", note: "Since 2016" },
