@@ -37,11 +37,11 @@ export default function StripHero({ home = false, reelUrl }: { home?: boolean; r
       <div className="opt-stick optB-stick">
         <div className="optB-head-row">
           {home
-            ? <h1 className="display optB-title hero-in">We make<br />you <em>feel.</em></h1>
+            ? <h1 className="display optB-title hero-in">Ten years of<br />looking <em>closer.</em></h1>
             : <h2 className="display optB-title">We make<br />you <em>feel.</em></h2>}
           {home && (
             <div className="optB-intro hero-in" style={{ animationDelay: "1.8s" }}>
-              <p>An independent production studio telling stories for brands, governments and development partners. <em>Film, culture, impact.</em></p>
+              <p>A 360° media company for brands, governments and development partners. <em>Film, events, design, coverage and training.</em></p>
               {reelUrl && (
                 <a href={reelUrl} target="_blank" rel="noopener noreferrer" className="pulse hero2-play">
                   <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1.5v11l9-5.5z" fill="var(--bone)" /></svg></span>

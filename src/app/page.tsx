@@ -100,10 +100,10 @@ export default function Home() {
           <span className="label" style={{ color: "var(--red)" }}>RF / 03 · The studio</span>
           <h2 className="h2" data-reveal style={{ fontSize: "clamp(44px, 5vw, 76px)" }}>Big picture thinkers.<br /><em>Detail obsessed makers.</em></h2>
           <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, color: "var(--soft)" }}>
-            For over 20 years, Redon Films has taken stories from &ldquo;what if&rdquo; to &ldquo;there it is&rdquo;, from field shoots in remote villages to national launch events. Filmmakers, designers and producers handle the idea, the shoot, the edit, the design and the stage as one team. Women, young creatives and persons with disabilities are part of our perspective, our crews and our stories.
+            For ten years, Redon Films has taken stories from &ldquo;what if&rdquo; to &ldquo;there it is&rdquo;, from field shoots in remote villages to national launch events. Filmmakers, designers and producers handle the idea, the shoot, the edit, the design and the stage as one team. Women, young creatives and persons with disabilities are part of our perspective, our crews and our stories.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 40, paddingTop: 12, borderTop: "1px solid var(--line)" }}>
-            {[["20+", "Years in production"], ["5", "Disciplines under one roof"], ["360°", "Complete production"]].map(([n, l]) => (
+            {[["10", "Years of Redon Films"], ["5", "Disciplines under one roof"], ["360°", "Complete production"]].map(([n, l]) => (
               <div key={l} style={{ display: "flex", flexDirection: "column", gap: 4, paddingTop: 20 }}>
                 <span className="display" style={{ fontSize: 56 }}>{n}</span>
                 <span style={{ fontSize: 14, color: "var(--muted)" }}>{l}</span>

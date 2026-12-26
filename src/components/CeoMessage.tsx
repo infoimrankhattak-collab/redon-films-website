@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 // Draft message: replace with the CEO's own words.
 const lines: { text: string; accent?: boolean }[] = [
   { text: "When we started Redon Films, we wanted to make work people remember long after the screen goes dark." },
-  { text: "Twenty years on, that is still the only measure we care about." },
+  { text: "Ten years on, that is still the only measure we care about." },
   { text: "We have filmed in villages waiting for their first connection, on stages in front of ministers, and in classrooms where young people picked up a camera for the first time." },
   { text: "Attention is a moment.", accent: true },
   { text: "Feeling stays.", accent: true },

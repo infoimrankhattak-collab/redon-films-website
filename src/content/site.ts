@@ -9,9 +9,9 @@ export const site = {
   phone: "+92 333 2057534",
   whatsapp: "https://wa.me/923332057534",
   address: "Second Floor, F-11 Markaz, Islamabad",
-  tagline: "We make you feel.",
+  tagline: "Ten years of looking closer.",
   description:
-    "Redon Films is an independent creative production studio in Islamabad, Pakistan. Documentaries, brand films, events, design and training for brands, governments and development partners.",
+    "Redon Films is a 360° media company in Islamabad, Pakistan. Documentaries, brand films, events, design and training for brands, governments and development partners.",
   socials: [
     { name: "Instagram", href: "https://instagram.com/redonfilms" },
     { name: "LinkedIn", href: "https://pk.linkedin.com/company/redonfilms" },

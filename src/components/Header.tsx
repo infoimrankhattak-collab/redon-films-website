@@ -52,7 +52,7 @@ export default function Header() {
               <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 <span className="label" style={{ letterSpacing: "0.14em" }}>Menu / RF</span>
                 <p style={{ margin: 0, fontWeight: 600, fontSize: "clamp(30px, 3vw, 44px)", lineHeight: 1.05, letterSpacing: "-0.035em" }}>
-                  We make you feel.<br /><em className="serif">Independent spirit, complete production.</em>
+                  Ten years of looking closer.<br /><em className="serif">Independent spirit, complete production.</em>
                 </p>
               </div>
               <Link href="/contact" onClick={close} className="label" style={{ alignSelf: "flex-start", fontWeight: 600, fontSize: 14, letterSpacing: "0.14em", borderBottom: "2px solid var(--ink)", paddingBottom: 6 }}>Start a project ↗</Link>
