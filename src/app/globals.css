@@ -300,6 +300,7 @@ img { max-width: 100%; display: block; }
 .optB-frame figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; padding: 10px 12px; font: 600 11px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; background: linear-gradient(transparent, rgba(0,0,0,.7)); }
 .optB-head { position: absolute; left: 50%; top: -18px; bottom: -18px; width: 2px; background: var(--red); }
 .optB-head span { position: absolute; top: -26px; left: 50%; transform: translateX(-50%); background: var(--red); color: var(--ink); font: 700 11px var(--font-sans); letter-spacing: .1em; padding: 4px 8px; border-radius: 3px; font-variant-numeric: tabular-nums; }
+.optB.is-home .optB-head span { top: auto; bottom: 2px; }
 .optC { position: relative; height: 100svh; min-height: 620px; overflow: hidden; background: var(--ink); }
 .optC-still img { filter: grayscale(1) brightness(.4); }
 .optC-light { position: absolute; inset: 0; z-index: 1; pointer-events: none; -webkit-mask-image: radial-gradient(circle 300px at var(--x, 60%) var(--y, 50%), #000 0, #000 35%, transparent 100%); mask-image: radial-gradient(circle 300px at var(--x, 60%) var(--y, 50%), #000 0, #000 35%, transparent 100%); }
