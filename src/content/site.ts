@@ -254,6 +254,72 @@ export const projects: Project[] = [
     gallery: [{ src: "/images/work/ccc/speaker-02.jpg", alt: "A speaker at the podium", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-side-view.jpg", alt: "The panel seen from the side of the stage", w: 1600, h: 1065 }, { src: "/images/work/ccc/speaker-01.jpg", alt: "A speaker opening a session at the podium", w: 1065, h: 1600 }, { src: "/images/work/ccc/hall-front-rows.jpg", alt: "Guests in the front rows", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-close.jpg", alt: "Two panellists in discussion", w: 1600, h: 1065 }, { src: "/images/work/ccc/speaker-04.jpg", alt: "A speaker presenting at the podium", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-group.jpg", alt: "Panellists together after the discussion", w: 1600, h: 1065 }, { src: "/images/work/ccc/insights-group.jpg", alt: "Insights Sharing speakers together on stage", w: 1600, h: 1065 }],
   },
   {
+    // Title, dates and logos as printed on the backdrop. Venue and role from Imran. The four models and who attended: APP, 25 September 2025.
+    // Nobody pictured is named.
+    slug: "ccc-training-workshop",
+    disciplines: ["F", "C", "A"],
+    category: "Event",
+    code: "RF / 010",
+    client: "Internet Society · Pakistan Telecommunication Authority",
+    title: "Community-Centered Connectivity Training Workshop",
+    name: "Community-Centered Connectivity Training Workshop",
+    summary: "Two days at PTA in Islamabad, where regulators, operators and rural organisations worked out how communities can build and run their own networks. We handled everything.",
+    body: [
+      "On 22 and 23 September 2025, the Community-Centered Connectivity Training Workshop brought the people who shape Pakistan's internet to one table at the Pakistan Telecommunication Authority. We organised it with the Internet Society and PTA as partners.",
+      "Participants came from the Ministry of IT & Telecom, PTA, the Universal Service Fund, rural support programmes and telecom operators. By the end, they had designed four community network models for Pakistan, each meant to be built, run and sustained by local people.",
+    ],
+    quote: "Two days, four models, one shared table.",
+    tags: ["Event management", "Event identity", "Stage & backdrop", "Certificates & shields", "Photography"],
+    discipline: "Event management, start to finish",
+    image: "/images/work/ccc-pta/participants-table-02.jpg",
+    imageAlt: "Participants share a light moment around a table at the training workshop",
+    facts: [
+      { label: "Dates", value: "22 – 23 September 2025" },
+      { label: "Venue", value: "Pakistan Telecommunication Authority, Islamabad" },
+      { label: "Partners", value: "Internet Society, PTA and the Global Digital Inclusion Partnership" },
+      { label: "Our role", value: "Everything, from planning to photography" },
+    ],
+    results: [
+      { value: "2", label: "Days of training" },
+      { value: "4", label: "Community network models designed" },
+    ],
+    link: { label: "Read the APP news report", href: "https://www.app.com.pk/national/pta-hosts-community-centered-connectivity-workshop/" },
+    scopeHead: { label: "Inside the workshop", title: "From first talk", em: "to final model.", text: "How two days moved from listening to building." },
+    scope: [
+      {
+        title: "Setting the scene",
+        text: "A deep purple backdrop with a line drawing of a connected village gave the workshop its look, and carried on to the certificates.",
+        points: ["Workshop identity and backdrop", "Hall and stage set-up"],
+        photos: [{ src: "/images/work/ccc-pta/backdrop-title-speaker.jpg", alt: "A speaker in front of the workshop backdrop with its title and dates", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/hall-wide-01.jpg", alt: "The hall at PTA during a session", w: 1800, h: 1202 }],
+      },
+      {
+        title: "The sessions",
+        text: "Speakers opened with the big picture: what community-centered connectivity is, who is still offline, and what a regulator can do about it.",
+        points: ["Talks and presentations", "Group activity on the role of the regulator"],
+        photos: [{ src: "/images/work/ccc-pta/speaker-podium-02.jpg", alt: "A speaker at the PTA podium beside the opening slide", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/speaker-podium-04.jpg", alt: "A speaker introduces Group Activity 3, The role of the regulator", w: 1800, h: 1013 }],
+      },
+      {
+        title: "Around the table",
+        text: "Then the room split into groups. With maps on laptops and mentors at their side, participants planned networks for real places.",
+        points: ["Guided group work", "Planning with maps"],
+        photos: [{ src: "/images/work/ccc-pta/mentor-helping.jpg", alt: "A mentor helps participants at a laptop", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/participants-map-laptop.jpg", alt: "A group studies a satellite map on a laptop", w: 1800, h: 1013 }],
+      },
+      {
+        title: "On the wall",
+        text: "Ideas went up on paper, were questioned by everyone in the room, and came back stronger.",
+        photos: [{ src: "/images/work/ccc-pta/chart-writing-02.jpg", alt: "Participants write their ideas on a wall chart", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/chart-discussion.jpg", alt: "A participant explains a point on a wall chart", w: 1800, h: 1013 }],
+      },
+      {
+        title: "The close",
+        text: "The workshop ended with certificates for participants and commemorative shields.",
+        points: ["Certificates", "Commemorative shields"],
+        photos: [{ src: "/images/work/ccc-pta/shield-01.jpg", alt: "A commemorative shield being presented in front of the backdrop", w: 1800, h: 1202 }, { src: "/images/work/ccc-pta/certificate-02.jpg", alt: "A participant receives a certificate", w: 900, h: 506 }],
+      },
+    ],
+    galleryHead: { label: "From the workshop", title: "More from", em: "the two days." },
+    gallery: [{ src: "/images/work/ccc-pta/group-photo-outside.jpg", alt: "Participants and organisers together outside", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/participants-table-03.jpg", alt: "A group works around a table", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/group-work-drawing.jpg", alt: "A participant sketches a plan on a large sheet", w: 1800, h: 1202 }, { src: "/images/work/ccc-pta/hall-wide-02.jpg", alt: "Participants listening to a session", w: 1800, h: 1202 }, { src: "/images/work/ccc-pta/speaker-podium-01.jpg", alt: "A speaker presenting at the podium", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/participants-table-01.jpg", alt: "Participants talking during group work", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/chart-writing-01.jpg", alt: "A participant writes on a wall chart", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/session-speaker-02.jpg", alt: "A speaker leading a discussion", w: 1800, h: 1013 }, { src: "/images/work/ccc-pta/group-photo-angle.jpg", alt: "The group photo in front of the workshop backdrop", w: 1800, h: 1013 }],
+  },
+  {
     // Facts from Imran and from the printed banner. Venue and attendance are not confirmed, so neither is stated. Nobody pictured is named.
     // TODO: promo film, when Imran sends the link.
     slug: "ccc-sargodha-workshop",
@@ -590,9 +656,7 @@ export const showreel = {
 export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design" };
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
-  { title: "CCC Forum, Serena Hotel", client: "Universal Service Fund", category: "Event" },
   { title: "Sports documentary", client: "PAGE", category: "Film" },
-  { title: "CCC workshop", client: "Internet Society & PTA", category: "Event" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Universal Acceptance Day workshop", client: "Pathfinder", category: "Event" },
   { title: "Peering Community Roadshow & promo film", client: "Internet Society", category: "Event" },
