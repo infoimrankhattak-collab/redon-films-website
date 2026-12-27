@@ -12,6 +12,7 @@ const verbs: Record<string, string> = {
   "pakistan-peering-roadshow": "We connect the connectors.",
   "unops-pakistan-floods": "We go where the water is.",
   "unops-female-police": "We film the firsts.",
+  "disability-policy-exchange": "We follow the journey.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",
