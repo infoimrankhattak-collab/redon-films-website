@@ -3,8 +3,9 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/content/site";
+import { nav } from "@/lib/nav";
 
-const kinds = ["Film & production", "Documentary", "Brand film or campaign", "Event", "Design & print", "Training", "Something else"];
+const kinds = ["Film & production", "Documentary", "Brand film or campaign", "Event", "Design & print", "Trainings", "Something else"];
 
 type Brief = { name: string; email: string; org: string; kind: string; when: string; idea: string };
 
@@ -29,8 +30,7 @@ export default function ContactBrief() {
   const ready = useRef<HTMLDivElement>(null);
 
   const close = () => {
-    const sameSite = document.referrer.startsWith(location.origin);
-    if (sameSite && history.length > 1) router.back();
+    if (nav.moved) router.back();
     else router.push("/");
   };
 
