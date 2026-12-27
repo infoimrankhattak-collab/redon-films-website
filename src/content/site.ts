@@ -1233,7 +1233,6 @@ export const credits = [
   ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
-  ["NPO", "Documentary production", "Films"],
   ["Internet Society, PTA, PITB & APNIC", "IX Technical Workshop & RPKI in Pakistan", "Event"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
@@ -1253,7 +1252,6 @@ export type Credit = { title: string; client: string; category: "Film" | "Event"
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
-  { title: "Documentary production", client: "NPO", category: "Film" },
 ];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };

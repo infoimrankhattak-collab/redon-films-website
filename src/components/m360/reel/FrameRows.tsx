@@ -1,10 +1,10 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { clips } from "./clips";
+import { wall } from "./wall";
 import { ReelModal, PlayIcon } from "./shared";
 
-// Option 15: two rows of frames from our projects streaming past in opposite directions, like the moving marquee,
+// Option 15: four rows of photos from our projects streaming past in opposite directions, like the moving marquee,
 // faster when you scroll faster. A big red Play sits in the middle of the stream.
 export default function FrameRows({ id }: { id?: string }) {
   const [open, setOpen] = useState(false);
@@ -15,8 +15,8 @@ export default function FrameRows({ id }: { id?: string }) {
       const y = window.scrollY; v = v * 0.9 + (y - last) * 0.1; last = y;
       x += 0.6 + Math.abs(v) * 0.5;
       const el = rows.current, row = el?.firstElementChild as HTMLElement | null;
-      // One loop is a quarter of a row (the clips repeat four times), so the wrap is seamless at any screen width.
-      const p = row ? (row.scrollWidth + 14) / 4 : 2000;
+      // Each row holds its photos twice and one loop is half of it. One set is wider than the screen, so a photo never shows twice.
+      const p = row ? (row.scrollWidth + 14) / 2 : 2000;
       el?.style.setProperty("--p", `${p}px`);
       el?.style.setProperty("--x", `${x % p}px`);
       raf = requestAnimationFrame(tick);
@@ -24,14 +24,13 @@ export default function FrameRows({ id }: { id?: string }) {
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
   }, []);
-  const set = [...clips, ...clips, ...clips, ...clips];
   return (
     <section id={id} className="fr" aria-label="Showreel">
       <div ref={rows} className="fr-rows" aria-hidden="true">
-        {[0, 1, 2, 3].map((r) => (
+        {wall.map((shots, r) => (
           <div key={r} className={`fr-row ${r % 2 ? "is-rev" : ""}`}>
-            {(r % 2 ? [...set].reverse() : set).map((c, i) => (
-              <div key={i} className="fr-frame"><Image src={c.image} alt="" fill sizes="360px" style={{ objectFit: "cover" }} /><span className="label">{c.label}</span></div>
+            {[...shots, ...shots].map((c, i) => (
+              <div key={i} className="fr-frame"><Image src={c.src} alt="" fill sizes="360px" style={{ objectFit: "cover" }} /><span className="label">{c.label}</span></div>
             ))}
           </div>
         ))}
