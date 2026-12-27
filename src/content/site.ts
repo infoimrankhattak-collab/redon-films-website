@@ -715,6 +715,47 @@ export const projects: Project[] = [
     ],
   },
   {
+    // Everything here is read from the photos: the screen, the cake and the map wall. The year follows from "79 Years" (1947 + 79) and the photo files. The role is not confirmed yet, so it is left out.
+    slug: "usf-independence-day",
+    disciplines: ["F", "A"],
+    category: "Event",
+    code: "RF / 020",
+    client: "Universal Service Fund",
+    title: "79 years. One connected future.",
+    name: "USF 14 August Celebration",
+    summary: "Independence Day at the Universal Service Fund, with a stage, a cake and a map of Pakistan that the guests helped to colour in.",
+    body: [
+      "The Universal Service Fund marked Pakistan's Independence Day in August 2026 with the 79th Azadi Digital Celebration, held with the Ministry of IT and Telecom.",
+      "The office was dressed in green and white, with balloons, hanging 79 tags and cut-out signs. Speakers took the podium beside a screen in the day's own artwork, under the hashtag #DigitalAzadPakistan.",
+      "Then the guests made their mark. On a large map of Pakistan, people left finger and hand prints in coloured paint.",
+    ],
+    quote: "79 Years. One Nation. A Connected Future.",
+    tags: ["Independence Day", "Event", "Film", "#DigitalAzadPakistan"],
+    discipline: "Event",
+    image: "/images/work/usf-azadi/hero-team-cake.jpg",
+    imageAlt: "A group with Pakistan flags stands behind an Independence Day cake",
+    youtubeId: "TWP6VCMhqPw",
+    poster: "/images/work/usf-azadi/stage-and-guests.jpg",
+    facts: [
+      { label: "Date", value: "August 2026" },
+      { label: "Occasion", value: "79th Azadi Digital Celebration" },
+      { label: "With", value: "Ministry of IT & Telecom" },
+    ],
+    scopeHead: { label: "The day", title: "Green, white", em: "and digital.", text: "The map and the cake." },
+    scope: [
+      {
+        title: "The map",
+        text: "Guests added their own prints in paint to a map of Pakistan.",
+        photos: [{ src: "/images/work/usf-azadi/map-guest.jpg", alt: "A guest presses a painted finger on a map of Pakistan", w: 1600, h: 1064 }, { src: "/images/work/usf-azadi/map-handprint.jpg", alt: "A guest leaves a handprint on the map while others watch", w: 1600, h: 1064 }],
+      },
+      {
+        title: "The cake",
+        text: "A 79th Independence cake, with the country's landmarks standing behind it.",
+        photos: [{ src: "/images/work/usf-azadi/independence-cake.jpg", alt: "A white and green cake that reads 79th Independence, with a cut-out skyline of Pakistani landmarks", w: 1600, h: 1064 }],
+      },
+    ],
+  },
+  {
     // Facts: the UNOPS story and film. UNOPS credits no photographer or film crew, and Redon's exact role is still to come from Imran. Nobody pictured is named.
     slug: "unops-pakistan-floods",
     disciplines: ["A"],
@@ -1246,12 +1287,6 @@ export const showreel = {
   posterAlt: "A woman speaks to a circle of women outdoors, from Connecting Pakistan",
   isPlaceholder: true,
 };
-
-// Other recent credits from the current site, shown as text tiles until we have photos.
-export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design"; /** false: counted, but not shown as a tile, so the mosaic stays full. */ tile?: boolean };
-export const moreCredits: Credit[] = [
-  { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
-];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
 export const menu: MenuItem[] = [
