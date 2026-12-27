@@ -7,10 +7,11 @@ const verbs: Record<string, string> = {
   "apt-symposium-2026": "We stage summits.",
   "pakistan-policy-film": "We put policy on camera.",
   "ccc-policy-dialogue": "We set the table for change.",
+  "ccc-sargodha-workshop": "We bring skills to villages.",
   jhuggiwala: "We film villages.",
   "lasoona-brave": "We tell their stories.",
-  "lasbela-connectivity": "We go where others don't.",
-  "pta-annual-report": "We design the record.",
+  "connecting-pakistan": "We go where others don't.",
+  "pta-annual-report": "We print the record.",
 };
 
 export const clips: Clip[] = [

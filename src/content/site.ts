@@ -50,6 +50,8 @@ export type Project = {
   results?: { value: string; label: string }[];
   facts?: { label: string; value: string }[];
   featured?: boolean;
+  /** Where to read more, on the client's own site. */
+  link?: { label: string; href: string };
   /** Media 360 verticals (A–G) this project used. */
   disciplines: string[];
 };
@@ -252,6 +254,67 @@ export const projects: Project[] = [
     gallery: [{ src: "/images/work/ccc/speaker-02.jpg", alt: "A speaker at the podium", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-side-view.jpg", alt: "The panel seen from the side of the stage", w: 1600, h: 1065 }, { src: "/images/work/ccc/speaker-01.jpg", alt: "A speaker opening a session at the podium", w: 1065, h: 1600 }, { src: "/images/work/ccc/hall-front-rows.jpg", alt: "Guests in the front rows", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-close.jpg", alt: "Two panellists in discussion", w: 1600, h: 1065 }, { src: "/images/work/ccc/speaker-04.jpg", alt: "A speaker presenting at the podium", w: 1600, h: 1065 }, { src: "/images/work/ccc/panel-group.jpg", alt: "Panellists together after the discussion", w: 1600, h: 1065 }, { src: "/images/work/ccc/insights-group.jpg", alt: "Insights Sharing speakers together on stage", w: 1600, h: 1065 }],
   },
   {
+    // Facts from Imran and from the printed banner. Venue and attendance are not confirmed, so neither is stated. Nobody pictured is named.
+    // TODO: promo film, when Imran sends the link.
+    slug: "ccc-sargodha-workshop",
+    disciplines: ["F", "C", "A"],
+    category: "Event",
+    code: "RF / 008",
+    client: "Internet Society · National Rural Support Programme (NRSP)",
+    title: "Community-Centered Connectivity Sargodha Workshop",
+    name: "Community-Centered Connectivity Sargodha Workshop",
+    summary: "A two-day rural workshop in Sargodha where people learned to set up routers and switches, make their own cables and build small networks.",
+    body: [
+      "On 15 and 16 October 2026, people from rural communities came together in Sargodha, Punjab, to learn how a network works and how to build one themselves. The workshop was held for the Internet Society and the National Rural Support Programme.",
+      "It was practical from the start. Participants prepared cables, tested them, configured routers and switches, and worked in groups to put small networks together. These are skills they can take home and use in their own villages.",
+    ],
+    quote: "Learn it by hand. Take it home.",
+    tags: ["Rural workshop", "Digital skills", "Community networks", "Event branding", "Photography"],
+    discipline: "Workshop & event",
+    image: "/images/work/sargodha/cable-making-demo-02.jpg",
+    imageAlt: "A trainer shows participants how to prepare a network cable at the Sargodha workshop",
+    facts: [
+      { label: "Dates", value: "15 – 16 October 2026" },
+      { label: "Location", value: "Sargodha, Punjab" },
+      { label: "Clients", value: "Internet Society and NRSP" },
+      { label: "Skills taught", value: "Routers, switches, cabling and small networks" },
+    ],
+    scopeHead: { label: "Inside the workshop", title: "From first cable", em: "to first network.", text: "Two days of learning by doing, step by step." },
+    scope: [
+      {
+        title: "The basics",
+        text: "Sessions opened with a simple question: what is a computer network? Trainers explained it with the real equipment in their hands.",
+        points: ["What a network is", "What each device does"],
+        photos: [{ src: "/images/work/sargodha/trainer-computer-networks.jpg", alt: "A trainer holds up a cable beside a slide titled What is a Computer Network", w: 1800, h: 1200 }, { src: "/images/work/sargodha/trainer-with-router.jpg", alt: "A trainer explains a router at the front of the room", w: 1200, h: 1800 }],
+      },
+      {
+        title: "Making the cable",
+        text: "Participants cut, wired and crimped network cables at the table, with trainers working beside them.",
+        points: ["Preparing and crimping cables", "Using the right tools"],
+        photos: [{ src: "/images/work/sargodha/cabling-demo.jpg", alt: "A trainer holds up a cable at a table of tools and connectors", w: 1800, h: 1200 }, { src: "/images/work/sargodha/crimping-cable-01.jpg", alt: "A participant uses a crimping tool on a cable", w: 1800, h: 1200 }],
+      },
+      {
+        title: "Testing it",
+        text: "A cable is only useful if it carries a signal. Working in pairs, participants connected their cables to a small device and checked their own work.",
+        photos: [{ src: "/images/work/sargodha/testing-cable-01.jpg", alt: "Two participants connect a cable to a small network device", w: 1800, h: 1200 }, { src: "/images/work/sargodha/crimping-tool.jpg", alt: "A crimping tool on the table", w: 1800, h: 1200 }],
+      },
+      {
+        title: "Routers, switches and small networks",
+        text: "In groups around a laptop, participants opened the settings, configured routers and switches, and connected devices into small working networks.",
+        points: ["Configuring routers and switches", "Building small networks"],
+        photos: [{ src: "/images/work/sargodha/group-work-laptop-01.jpg", alt: "A group works at a laptop with a network switch on the table", w: 1800, h: 1200 }, { src: "/images/work/sargodha/group-work-laptop-03.jpg", alt: "Participants gather around a laptop during a network exercise", w: 1800, h: 1200 }],
+      },
+      {
+        title: "The look",
+        text: "One deep blue identity ran across the workshop, from the banner at the front of the room to the bag and notebook each person used.",
+        points: ["Banner", "Bags and notebooks"],
+        photos: [{ src: "/images/work/sargodha/banner.jpg", alt: "The workshop banner with its title, dates and place", w: 1800, h: 1200 }, { src: "/images/work/sargodha/workshop-bag.jpg", alt: "A branded workshop bag", w: 1800, h: 1200 }],
+      },
+    ],
+    galleryHead: { label: "From the workshop", title: "More from", em: "the two days." },
+    gallery: [{ src: "/images/work/sargodha/hall-wide-02.jpg", alt: "The full room during a session", w: 2400, h: 1600 }, { src: "/images/work/sargodha/group-photo.jpg", alt: "Participants and organisers together on the steps outside", w: 2400, h: 1600 }, { src: "/images/work/sargodha/participants-making-cables.jpg", alt: "Participants working on their cables", w: 1800, h: 1200 }, { src: "/images/work/sargodha/trainer-holding-router.jpg", alt: "A trainer holds up a router", w: 1800, h: 1200 }, { src: "/images/work/sargodha/group-work-laptop-04.jpg", alt: "A trainer helps a group at a laptop", w: 1800, h: 1200 }, { src: "/images/work/sargodha/workshop-notebook.jpg", alt: "A branded workshop notebook and pen", w: 1800, h: 1200 }, { src: "/images/work/sargodha/testing-cable-02.jpg", alt: "Two participants check a finished cable", w: 1800, h: 1200 }, { src: "/images/work/sargodha/shield-presentation.jpg", alt: "A commemorative shield being presented", w: 1800, h: 1200 }],
+  },
+  {
     slug: "jhuggiwala",
     disciplines: ["A", "B"],
     category: "Documentary",
@@ -290,43 +353,120 @@ export const projects: Project[] = [
     youtubeId: "plvHzvbDIGc",
   },
   {
-    slug: "lasbela-connectivity",
+    // Facts from the Internet Society's own story on the project, linked on the page. Text is ours.
+    slug: "connecting-pakistan",
     disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 003",
     client: "Internet Society",
-    title: "The signal reaches Lasbela.",
-    name: "Lasbela connectivity",
-    summary: "Girls in rural Lasbela, Balochistan, tackling inequality through the internet.",
+    title: "Girls in rural Pakistan, tackling inequality online.",
+    name: "Connecting Pakistan",
+    summary: "A documentary for the Internet Society about a solar-powered learning lab in rural Balochistan, and the girls who are changing their futures there.",
     body: [
-      "The documentary follows girls in Lasbela, Balochistan, who use connectivity to challenge inequality.",
-      "It shows access through learning, ambition and everyday use rather than statistics.",
+      "In June 2022, Fatima Baloch left high school. The work around her paid about 200 rupees a day. That October, a new kind of place opened in her community: the WANG Lab of Innovation, or WALI, a solar-powered centre with free internet and training.",
+      "The lab was set up by the Welfare Association for New Generation, a nonprofit that sociologist Qaisar Roonjha founded in 2012 to bring education and digital skills to young people who are usually left out. The Internet Society supported the project.",
+      "Connecting Pakistan tells the story from inside the community: what a connection changes for a girl, then for her family, and then for everyone around her. Redon Films did both the filming and the photography.",
     ],
-    quote: "Connection, seen through the eyes of the people it empowers.",
-    tags: ["Documentary film", "Digital inclusion", "Development communications"],
+    quote: "One connection, and a whole community moves.",
+    tags: ["Documentary film", "Photography", "Digital inclusion", "Women & girls", "Community networks"],
     discipline: "Documentary",
-    image: "/images/work/lasbela.jpg",
-    imageAlt: "A smiling woman in Lasbela from the Connecting Pakistan documentary",
+    image: "/images/work/connecting-pakistan/session-portrait.jpg",
+    imageAlt: "A young woman in orange speaks to a group outdoors, from the Connecting Pakistan film",
     youtubeId: "F0aSyRMBrLE",
+    facts: [
+      { label: "Location", value: "Lasbela, Balochistan" },
+      { label: "Featured", value: "WANG Lab of Innovation (WALI)" },
+      { label: "Lab opened", value: "October 2022, solar-powered" },
+      { label: "Our role", value: "Filming and photography" },
+    ],
+    results: [
+      { value: "2012", label: "WANG founded" },
+      { value: "2022", label: "The lab opens" },
+      { value: "50", label: "Homes funded for families led by women after the 2022 floods" },
+    ],
+    link: { label: "Read the full story on internetsociety.org", href: "https://www.internetsociety.org/issues/community-networks/success-stories/tackling-inequality-using-the-internet/" },
+    scopeHead: { label: "The story", title: "What one connection", em: "can change.", text: "Three places where the internet is doing real work." },
+    scope: [
+      {
+        title: "A lab that runs on sunlight",
+        text: "WALI opened in October 2022 with solar power, free internet and training for people who had never had either close to home.",
+        points: ["Solar-powered", "Free internet access and training"],
+        photos: [{ src: "/images/work/connecting-pakistan/centre-solar-aerial.jpg", alt: "A centre with solar panels on its roof, seen from above", w: 1800, h: 1011 }, { src: "/images/work/connecting-pakistan/computer-lab.jpg", alt: "Women working at computers in the lab", w: 1800, h: 1011 }],
+      },
+      {
+        title: "Room for women to meet",
+        text: "Kaka's Garden is a public space made with women in mind and looked after by a volunteer. The community also runs a stitching unit that sells online and shares the profit.",
+        points: ["A women-focused public space", "A stitching unit selling online"],
+        photos: [{ src: "/images/work/connecting-pakistan/outdoor-session.jpg", alt: "A woman speaks to a circle of women sitting on the grass", w: 2400, h: 1348 }],
+      },
+      {
+        title: "Stories in their own voice",
+        text: "Being online also means being heard. Campus Kahani, a podcast by Hafs Qadir, is one of the voices that came out of the community.",
+        photos: [{ src: "/images/work/connecting-pakistan/podcast-recording.jpg", alt: "A young woman at a microphone during a recording", w: 1800, h: 1011 }],
+      },
+    ],
+    galleryHead: { label: "From the film", title: "Frames from", em: "Lasbela." },
+    gallery: [{ src: "/images/work/connecting-pakistan/family-portrait.jpg", alt: "A woman sitting with three smiling children", w: 1800, h: 1011 }, { src: "/images/work/connecting-pakistan/village-aerial.jpg", alt: "A village and its fields from the air", w: 1800, h: 1011 }],
   },
   {
+    // Facts from the printed report. Page 4 credits "Creative Design, Layout, and Printing: Redon Films".
+    // The film, published on PTA's channel, is ours too (Imran, 27 Dec 2026). Mockups are rendered from the real cover and pages.
     slug: "pta-annual-report",
-    disciplines: ["C", "A"],
+    disciplines: ["C", "D", "A"],
     category: "Design",
     code: "RF / 004",
     client: "Pakistan Telecommunication Authority",
-    title: "A year, beautifully told.",
+    title: "Thirty years, one report.",
     name: "PTA Annual Report 2026",
-    summary: "The Pakistan Telecommunication Authority's annual report for the year of its 30th anniversary, designed by Redon Films.",
+    summary: "Creative design, layout, printing and the film for the Pakistan Telecommunication Authority's 30 Years Commemorative Edition.",
     body: [
-      "Redon Films designed the Pakistan Telecommunication Authority's Annual Report 2026, published as PTA marked 30 years of service.",
-      "The report turns a full year of the telecom sector, from coverage and investment to the arrival of 5G, into pages people can read.",
+      "The Annual Report 2026 is the Pakistan Telecommunication Authority's record of the financial year 2025-26, and its 30 Years Commemorative Edition. Redon Films handled the creative design, the layout, the printing and the film that goes with it.",
+      "The report covers a year of telecom data, policy and milestones in eight chapters. Our job was to make it feel like one story: a cover led by people, a clear page for every number, and a single visual world that holds from the first page to the last.",
     ],
-    tags: ["Report design", "Editorial design", "Film"],
-    discipline: "Editorial design · Film",
-    image: "/images/work/pta-annual-report.jpg",
-    imageAlt: "Collage of news coverage from the PTA Annual Report launch film",
+    quote: "5G. The Future is Here.",
+    tags: ["Creative design", "Layout", "Infographics", "Printing", "Film"],
+    discipline: "Design, print & film",
+    image: "/images/work/pta/hero.jpg",
+    imageAlt: "Three copies of the PTA Annual Report 2026 standing side by side",
     youtubeId: "zahye1po7ks",
+    facts: [
+      { label: "Edition", value: "30 Years Commemorative Edition" },
+      { label: "Covers", value: "Financial year 2025-26" },
+      { label: "Format", value: "A4 portrait, eight chapters" },
+      { label: "Our role", value: "Creative design, layout, printing and film" },
+    ],
+    scopeHead: { label: "Inside the report", title: "Page by", em: "page.", text: "From the cover to the finished copies." },
+    scope: [
+      {
+        title: "The cover",
+        text: "Faces from across the country run up a bold diagonal, each one on a phone. Below them, a lit skyline of Pakistan's landmarks sits under a glowing arc of network lines, with the 5G message up front.",
+        points: ["5G: The Future is Here", "30 Years Commemorative Edition mark"],
+        photos: [{ src: "/images/work/pta/detail.jpg", alt: "Close view of the report cover and page edges", w: 1800, h: 1200 }],
+      },
+      {
+        title: "Thirty years, one spread",
+        text: "The Authority's journey from 1996 to 2026 reads as a single colour-coded timeline across two pages, so three decades can be followed at a glance.",
+        points: ["Timeline: 30 Years of Connecting Pakistan"],
+        photos: [{ src: "/images/work/pta/open1.jpg", alt: "The report open at the 30-year timeline", w: 1800, h: 1200 }],
+      },
+      {
+        title: "Numbers you can read",
+        text: "Subscribers, infrastructure, data usage and finances each have an infographic page. Icons, gauges and simple charts do the explaining, and one palette ties them together.",
+        points: ["Dedicated infographics section", "One chart style throughout"],
+        photos: [{ src: "/images/work/pta/pages.jpg", alt: "Infographic pages laid out beside the report cover", w: 1800, h: 1200 }],
+      },
+      {
+        title: "Chapters that open wide",
+        text: "Each chapter starts with a full double-page picture on near-black, with one large number and a short title. They give the reader a pause between pages of data.",
+        photos: [{ src: "/images/work/pta/open2.jpg", alt: "The report open at chapter six, Advancing Digital Gender Inclusion", w: 1800, h: 1200 }, { src: "/images/work/pta/open3.jpg", alt: "The report open at chapter eight, Strategic Priorities", w: 1800, h: 1200 }],
+      },
+      {
+        title: "In print",
+        text: "We printed the report as well as designing it, taking it from the first layout to finished copies.",
+        points: ["Printed by Redon Films"],
+        photos: [{ src: "/images/work/pta/stack.jpg", alt: "A stack of report copies with one beside it", w: 1800, h: 1200 }],
+      },
+    ],
   },
 ];
 
@@ -410,7 +550,6 @@ export const moreCredits: Credit[] = [
   { title: "Documentary production", client: "NPO", category: "Film" },
   { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
   { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
-  { title: "Two-day CCC workshop, Sargodha", client: "Internet Society", category: "Event" },
 ];
 
 export const menu = [
@@ -446,7 +585,7 @@ export const verticals: Vertical[] = [
     line: "Identities that speak first.",
     text: "Brands, annual reports and campaign visuals with a clear editorial voice, on screen and on paper.",
     services: ["Corporate branding & identity", "Graphic design", "Illustration", "Annual reports", "Publications & editorial design", "Brochures & catalogues", "Infographics", "Campaign key visuals", "Corporate stationery"],
-    image: "/images/work/pta-annual-report.jpg", imageAlt: "The PTA Annual Report, designed and printed by Redon",
+    image: "/images/work/pta/stack.jpg", imageAlt: "The PTA Annual Report 2026, designed and printed by Redon Films",
   },
   {
     key: "D", slug: "print", name: "Printing & Production", short: "Print",

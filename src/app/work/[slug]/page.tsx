@@ -56,6 +56,7 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
           {p.body.map((para, i) => <p key={i} data-reveal>{para}</p>)}
           {p.quote && <blockquote data-reveal>&ldquo;{p.quote}&rdquo;</blockquote>}
           <ul className="pp-tags">{p.tags.map((t) => <li key={t} className="label">{t}</li>)}</ul>
+          {p.link && <a className="underline-link" href={p.link.href} target="_blank" rel="noreferrer" style={{ alignSelf: "flex-start" }}>{p.link.label} ↗</a>}
         </div>
       </section>
 

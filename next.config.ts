@@ -16,6 +16,10 @@ const nextConfig: NextConfig = {
     trailingSlash: true,
     images: { unoptimized: true },
   }),
+  // The Lasbela film page was renamed. (Static exports don't support redirects.)
+  ...(!staticExport && {
+    redirects: async () => [{ source: "/work/lasbela-connectivity", destination: "/work/connecting-pakistan", permanent: true }],
+  }),
   turbopack: {
     rules: {
       "*.css": {

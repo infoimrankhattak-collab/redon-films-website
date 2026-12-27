@@ -48,10 +48,12 @@ export default function MosaicBento() {
         <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
       </Link>
       {t[6]}
-      <Pic p={bySlug("lasbela-connectivity")} cls="mb-2x1" />
+      <Pic p={bySlug("connecting-pakistan")} cls="mb-2x1" />
       <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
-      {t[7]}{t[8]}{t[9]}{t[10]}
-      <Link href="/work" className="mb-t mb-word mb-all mb-3x1"><span className="display">All work →</span></Link>
+      {t[7]}{t[8]}
+      <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x1" />
+      {t[9]}
+      <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
     </section>
   );
 }

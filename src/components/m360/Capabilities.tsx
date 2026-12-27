@@ -16,7 +16,7 @@ const photo: Record<string, { src: string; alt: string; pos?: string }> = {
 const note: Record<string, string> = {
   print: "In-house · Heidelberg 4-colour offset",
   events: "APT Symposium 2026 · Serena Hotel",
-  film: "Internet Society · Lasbela",
+  film: "Internet Society · Connecting Pakistan",
   design: "PTA Annual Report",
 };
 
