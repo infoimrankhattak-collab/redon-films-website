@@ -197,8 +197,8 @@ export const projects: Project[] = [
     code: "RF / 007",
     client: "Internet Society · Ministry of IT & Telecom · Universal Service Fund",
     title: "Community-Centered Connectivity Policy Dialogue",
-    name: "Connectivity Policy Dialogue",
-    summary: "The Community-Centered Connectivity Policy Dialogue brought policy and rural communities into one room at the Serena Hotel, Islamabad. We handled everything, from design to final execution.",
+    name: "Community-Centered Connectivity Policy Dialogue",
+    summary: "A one-day event that brought policy and rural communities into one room at the Serena Hotel, Islamabad. We handled everything, from design to final execution.",
     body: [
       "On 15 December 2025, the Community-Centered Connectivity Policy Dialogue looked at how community networks can bring rural Pakistan online. We organised it for the Internet Society, the Ministry of IT & Telecom and the Universal Service Fund.",
       "Redon Films took it from the first design to the final execution: the event identity, the stage and hall, the printed material, the running of the day, the promo film and the photography.",
@@ -206,8 +206,8 @@ export const projects: Project[] = [
     quote: "One day, one hall, one team behind it.",
     tags: ["Event management", "Event identity", "Stage & screen", "Print & branding", "Promo film", "Photography"],
     discipline: "Event management, design to execution",
-    image: "/images/work/ccc/stage-and-backdrop.jpg",
-    imageAlt: "The stage and illustrated backdrop of the Community-Centered Connectivity Policy Dialogue",
+    image: "/images/work/ccc/hall-full.jpg",
+    imageAlt: "A full hall at the Community-Centered Connectivity Policy Dialogue, Serena Hotel, Islamabad",
     facts: [
       { label: "Date", value: "15 December 2025" },
       { label: "Venue", value: "Serena Hotel, Islamabad" },
@@ -219,7 +219,7 @@ export const projects: Project[] = [
         title: "The look",
         text: "We drew the event as a line illustration of village life, set in white on deep blue and joined by network lines. The same artwork ran from the big screen to the standees.",
         points: ["Illustrated event identity", "Branded roll-up standees"],
-        photos: [{ src: "/images/work/ccc/standee.jpg", alt: "Roll-up standee with the illustrated event artwork", w: 1065, h: 1600 }],
+        photos: [{ src: "/images/work/ccc/stage-and-backdrop.jpg", alt: "The stage and its illustrated backdrop before guests arrived", w: 2400, h: 1597 }, { src: "/images/work/ccc/standee.jpg", alt: "Roll-up standee with the illustrated event artwork", w: 1065, h: 1600 }],
       },
       {
         title: "The details",
@@ -231,7 +231,7 @@ export const projects: Project[] = [
         title: "The hall",
         text: "Round tables, front-row seating and a full-width stage screen turned the ballroom into a room made for conversation, with a registration desk at the door.",
         points: ["Hall and stage set-up", "Registration desk"],
-        photos: [{ src: "/images/work/ccc/hall-wide.jpg", alt: "The full hall seated at round tables, facing the stage", w: 1600, h: 1065 }, { src: "/images/work/ccc/registration-desk.jpg", alt: "A guest signing in at the registration desk", w: 1600, h: 1065 }],
+        photos: [{ src: "/images/work/ccc/hall-before-start.jpg", alt: "Round tables set for guests as the hall begins to fill", w: 1600, h: 1065 }, { src: "/images/work/ccc/registration-desk.jpg", alt: "A guest signing in at the registration desk", w: 1600, h: 1065 }],
       },
       {
         title: "On stage",
