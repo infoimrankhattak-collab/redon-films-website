@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import type { MenuProps } from "./shared";
 import ScreeningRoom from "./ScreeningRoom";
 import Viewfinder from "./Viewfinder";
@@ -7,6 +7,7 @@ import Dial360 from "./Dial360";
 import Shutter from "./Shutter";
 import EditSuite from "./EditSuite";
 import FilmStrip from "./FilmStrip";
+import { LightPicture, PlainList, SidePanel, SmallCard, TopSheet } from "./Simple";
 
 const options: { name: string; text: string; Menu: (p: MenuProps) => React.ReactNode }[] = [
   { name: "Screening room", text: "Point at a word and the whole screen becomes that picture. The simplest to use, and it puts our photography first.", Menu: ScreeningRoom },
@@ -15,7 +16,14 @@ const options: { name: string; text: string; Menu: (p: MenuProps) => React.React
   { name: "Shutter", text: "Six blades close over the screen. The one you point at opens wide and turns to colour.", Menu: Shutter },
   { name: "Edit suite", text: "Every page is a clip on a timeline. The playhead jumps to it and the monitor shows it.", Menu: EditSuite },
   { name: "Film strip", text: "A strip of film you scroll, swipe or step through with the arrows. The frame in the gate lights up.", Menu: FilmStrip },
+  { name: "Plain list", text: "Just the words, large, on black, with the studio's contact details in the corner.", Menu: PlainList },
+  { name: "Side panel", text: "A panel slides in from the right and the page stays in view behind it.", Menu: SidePanel },
+  { name: "Small card", text: "A small white card opens under the menu button. The quickest and quietest of all.", Menu: SmallCard },
+  { name: "Top sheet", text: "A slim sheet drops from the top with every page in one row.", Menu: TopSheet },
+  { name: "Light with picture", text: "A light page with a plain list and one picture that changes with the word.", Menu: LightPicture },
 ];
+// The simpler ones come first; every option keeps the number it was first shown with.
+const groups = [{ title: "Simpler menus", from: 6, to: 11 }, { title: "The first six", from: 0, to: 6 }];
 
 export default function MenuOptions() {
   const [open, setOpen] = useState<number | null>(null);
@@ -31,14 +39,22 @@ export default function MenuOptions() {
   return (
     <div className="mo">
       <div className="mo-head">
-        <h1 className="h2">Six menus <em>to choose from.</em></h1>
+        <h1 className="h2">Menus <em>to choose from.</em></h1>
         <p>Each one is live, with real links. Press &ldquo;Open full screen&rdquo; to see it the way a visitor would.</p>
       </div>
-      {options.map(({ name, text, Menu }, i) => (
-        <section key={name} className="mo-opt" aria-label={`Option ${i + 1}: ${name}`}>
-          <header><div><h2><span>{i + 1}</span>{name}</h2><p>{text}</p></div><button type="button" className="mo-open" onClick={() => setOpen(i)}>Open full screen</button></header>
-          <div className="mx-box"><Menu onClose={() => {}} /></div>
-        </section>
+      {groups.map((g) => (
+        <Fragment key={g.title}>
+          <p className="mo-group">{g.title}</p>
+          {options.slice(g.from, g.to).map(({ name, text, Menu }, k) => {
+            const i = g.from + k;
+            return (
+              <section key={name} className="mo-opt" aria-label={`Option ${i + 1}: ${name}`}>
+                <header><div><h2><span>{i + 1}</span>{name}</h2><p>{text}</p></div><button type="button" className="mo-open" onClick={() => setOpen(i)}>Open full screen</button></header>
+                <div className="mx-box"><Menu onClose={() => {}} /></div>
+              </section>
+            );
+          })}
+        </Fragment>
       ))}
       {Full && <div className="mx-box mo-full" role="dialog" aria-modal="true" aria-label="Site menu" data-lenis-prevent><Full onClose={close} keys /></div>}
     </div>
