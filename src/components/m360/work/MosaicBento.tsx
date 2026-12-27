@@ -35,20 +35,19 @@ export default function MosaicBento() {
       <Pic p={bySlug("apt-symposium-2026")} cls="mb-2x2" />
       <div className="mb-t mb-word mb-red mb-2x1"><span className="display">Films. Events. Print.</span><span className="label">What we have made, 2016 – 2026</span></div>
       <Pic p={bySlug("pakistan-policy-film")} cls="mb-2x2" />
-      <Pic p={bySlug("jhuggiwala")} cls="mb-2x2" />
+      <Pic p={bySlug("connecting-pakistan")} cls="mb-2x2" />
       {t[0]}{t[1]}
-      <Pic p={bySlug("lasoona-brave")} cls="mb-2x1" />
+      <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
+        <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
+        <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
+      </Link>
       {t[2]}{t[3]}
       <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
       {t[4]}
       <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
       {t[5]}
-      <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
-        <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
-        <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
-      </Link>
+      <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       {t[6]}
-      <Pic p={bySlug("connecting-pakistan")} cls="mb-2x1" />
       <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
       {t[7]}{t[8]}
       <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x1" />

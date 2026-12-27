@@ -8,7 +8,6 @@ const verbs: Record<string, string> = {
   "pakistan-policy-film": "We put policy on camera.",
   "ccc-policy-dialogue": "We set the table for change.",
   "ccc-sargodha-workshop": "We bring skills to villages.",
-  jhuggiwala: "We film villages.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",
   "pta-annual-report": "We print the record.",

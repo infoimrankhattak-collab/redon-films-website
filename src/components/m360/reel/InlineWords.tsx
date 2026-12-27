@@ -25,7 +25,7 @@ export default function InlineWords() {
     <section className="iw" aria-label="Showreel">
       <span className="label" style={{ color: "var(--red)" }}>Showreel · 2016–2026</span>
       <p className="iw-line display">
-        We film <Pill k="jhuggiwala" onPlay={setFilm} /> villages, stage <Pill k="apt-symposium-2026" onPlay={setFilm} /> summits, print <Pill k="pta-annual-report" onPlay={setFilm} /> the record and tell <Pill k="lasoona-brave" onPlay={setFilm} /> stories that make <Pill k="connecting-pakistan" onPlay={setFilm} /> you feel.
+        We film <Pill k="connecting-pakistan" onPlay={setFilm} /> villages, stage <Pill k="apt-symposium-2026" onPlay={setFilm} /> summits, print <Pill k="pta-annual-report" onPlay={setFilm} /> the record and tell <Pill k="lasoona-brave" onPlay={setFilm} /> stories that make <Pill k="pakistan-policy-film" onPlay={setFilm} /> you feel.
       </p>
       <button type="button" className="ct2-btn" onClick={() => setFilm(showreel.youtubeId)}><PlayIcon /> Play the full reel</button>
       <ReelModal open={!!film} id={film ?? undefined} onClose={() => setFilm(null)} />

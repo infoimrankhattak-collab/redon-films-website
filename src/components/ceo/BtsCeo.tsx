@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const moments = [
-  { src: "/images/work/jhuggiwala.jpg", cap: "On location · Jhuggiwala" },
+  { src: "/images/work/connecting-pakistan/village-aerial.jpg", cap: "On location · Balochistan" },
   { src: "/images/work/apt/branding-corner.jpg", cap: "Show day · APT Symposium 2026" },
-  { src: "/images/work/lasoona.jpg", cap: "In the field · Lasoona" },
+  { src: "/images/work/lasoona-clean.jpg", cap: "In the field · Lasoona" },
   { src: "/images/work/lasbela.jpg", cap: "Village shoot · Lasbela" },
   { src: "/images/studio.jpg", cap: "Workshop · the studio" },
 ];

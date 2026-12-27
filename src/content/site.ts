@@ -315,26 +315,6 @@ export const projects: Project[] = [
     gallery: [{ src: "/images/work/sargodha/hall-wide-02.jpg", alt: "The full room during a session", w: 2400, h: 1600 }, { src: "/images/work/sargodha/group-photo.jpg", alt: "Participants and organisers together on the steps outside", w: 2400, h: 1600 }, { src: "/images/work/sargodha/participants-making-cables.jpg", alt: "Participants working on their cables", w: 1800, h: 1200 }, { src: "/images/work/sargodha/trainer-holding-router.jpg", alt: "A trainer holds up a router", w: 1800, h: 1200 }, { src: "/images/work/sargodha/group-work-laptop-04.jpg", alt: "A trainer helps a group at a laptop", w: 1800, h: 1200 }, { src: "/images/work/sargodha/workshop-notebook.jpg", alt: "A branded workshop notebook and pen", w: 1800, h: 1200 }, { src: "/images/work/sargodha/testing-cable-02.jpg", alt: "Two participants check a finished cable", w: 1800, h: 1200 }, { src: "/images/work/sargodha/shield-presentation.jpg", alt: "A commemorative shield being presented", w: 1800, h: 1200 }],
   },
   {
-    slug: "jhuggiwala",
-    disciplines: ["A", "B"],
-    category: "Documentary",
-    code: "RF / 001",
-    client: "Universal Service Fund",
-    title: "A village, reconnected.",
-    name: "The Jhuggiwala Story",
-    summary: "A once-remote village tells, in its own voice, what changed when the connection arrived.",
-    body: [
-      "The Jhuggiwala Story follows a village that was once cut off, and the changes that came with connectivity.",
-      "Residents tell their own stories about access, opportunity and what a connection makes possible in daily life.",
-    ],
-    quote: "Digital inclusion, told by the people who live it.",
-    tags: ["Documentary film", "Digital inclusion", "Field production"],
-    discipline: "Documentary",
-    image: "/images/work/jhuggiwala.jpg",
-    imageAlt: "Technicians installing equipment for The Jhuggiwala Story",
-    youtubeId: "s89JDyuNDbs",
-  },
-  {
     slug: "lasoona-brave",
     disciplines: ["A"],
     category: "Documentary",
@@ -348,7 +328,7 @@ export const projects: Project[] = [
     ],
     tags: ["Documentary film", "Community", "Field production"],
     discipline: "Documentary",
-    image: "/images/work/lasoona.jpg",
+    image: "/images/work/lasoona-clean.jpg",
     imageAlt: "A trainee at work in the Lasoona Brave Project",
     youtubeId: "plvHzvbDIGc",
   },
@@ -515,7 +495,6 @@ export const credits = [
   ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
   ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
-  ["Universal Service Fund", "The Jhuggiwala Story documentary", "Films"],
   ["PAGE", "Sports documentary production", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
   ["UNOPS", "Frame design & printing", "Design"],
@@ -529,11 +508,11 @@ export const credits = [
 ] as const;
 
 // SHOWREEL: put the YouTube ID of Redon's showreel here.
-// TEMPORARY: until Imran sends it, this plays The Jhuggiwala Story.
+// TEMPORARY: until Imran sends it, this plays Connecting Pakistan.
 export const showreel = {
-  youtubeId: "s89JDyuNDbs",
-  poster: "/images/work/jhuggiwala.jpg",
-  posterAlt: "Technicians at work in The Jhuggiwala Story",
+  youtubeId: "F0aSyRMBrLE",
+  poster: "/images/work/connecting-pakistan/outdoor-session.jpg",
+  posterAlt: "A woman speaks to a circle of women outdoors, from Connecting Pakistan",
   isPlaceholder: true,
 };
 
@@ -578,7 +557,7 @@ export const verticals: Vertical[] = [
     line: "Messages that move people.",
     text: "Strategy, PR and campaigns that change what people know, think and do, built for governments, UN agencies and development partners.",
     services: ["Strategic communication", "Public relations", "Media campaigns", "Public awareness campaigns", "Advocacy campaigns", "Behaviour change communication", "Content development", "Communication strategies"],
-    image: "/images/work/jhuggiwala.jpg", imageAlt: "Field work from The Jhuggiwala Story",
+    image: "/images/work/connecting-pakistan/podcast-recording.jpg", imageAlt: "A young woman at a microphone, from the film Connecting Pakistan",
   },
   {
     key: "C", slug: "design", name: "Creative Design & Branding", short: "Design",

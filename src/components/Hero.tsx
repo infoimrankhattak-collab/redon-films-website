@@ -10,9 +10,9 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Stills from our own work play inside the giant letters, then fill the screen.
 const reel = [
-  { src: "/images/work/jhuggiwala.jpg", tag: "Jhuggiwala" },
+  { src: "/images/work/connecting-pakistan/village-aerial.jpg", tag: "Connecting Pakistan" },
   { src: "/images/work/apt/branding-corner.jpg", tag: "APT Symposium 2026" },
-  { src: "/images/work/lasoona.jpg", tag: "Lasoona" },
+  { src: "/images/work/lasoona-clean.jpg", tag: "Lasoona" },
   { src: "/images/work/lasbela.jpg", tag: "Lasbela" },
   { src: "/images/studio.jpg", tag: "The studio" },
 ];
