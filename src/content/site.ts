@@ -475,13 +475,19 @@ export const team: Person[] = [
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
-export const clientLogos = [
-  { name: "Emirates", src: "/images/clients/emirates.png", w: 561, h: 399 },
-  { name: "USAID", src: "/images/clients/usaid.png", w: 727, h: 230 },
-  { name: "Internet Society", src: "/images/clients/isoc.png", w: 768, h: 263 },
-  { name: "Pakistan Telecommunication Authority", src: "/images/clients/pta.png", w: 605, h: 415 },
-  { name: "UNOPS", src: "/images/clients/unops.png", w: 728, h: 120 },
-  { name: "U.S. Department of State", src: "/images/clients/embassy.png", w: 536, h: 528, tonal: true },
+// Official logo files, never cut out of pictures. Sources: project files, images/clients/official/NOTES.md.
+// `height` is the height on desktop in px, set per logo so they all look the same size. `dark`: made for dark backgrounds.
+export type ClientLogo = { name: string; src: string; w: number; h: number; height: number; dark?: boolean };
+export const clientLogos: ClientLogo[] = [
+  { name: "Emirates", src: "/images/clients/official/emirates.svg", w: 131, h: 90, height: 84 },
+  { name: "Government of Pakistan", src: "/images/clients/official/government-of-pakistan-emblem.svg", w: 595, h: 683, height: 92 },
+  { name: "Internet Society", src: "/images/clients/official/internet-society.svg", w: 850, h: 283, height: 64 },
+  { name: "USAID", src: "/images/clients/official/usaid.svg", w: 240, h: 72, height: 68 },
+  { name: "Pakistan Telecommunication Authority", src: "/images/clients/pta.png", w: 605, h: 415, height: 72 },
+  { name: "UNOPS", src: "/images/clients/unops.png", w: 728, h: 120, height: 36 },
+  { name: "Global Digital Inclusion Partnership", src: "/images/clients/official/gdip.png", w: 1000, h: 186, height: 46 },
+  { name: "U.S. Department of State", src: "/images/clients/official/us-department-of-state-seal.svg", w: 600, h: 600, height: 92 },
+  { name: "DEMO", src: "/images/clients/official/demo.png", w: 687, h: 242, height: 58, dark: true },
 ];
 
 export const clients = [

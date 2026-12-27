@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { clientLogos, clients, team } from "@/content/site";
@@ -60,8 +61,8 @@ export default function Home() {
         <div className="logos-marquee">
           <ul className="logos-track">
             {[0, 1, 2, 3, 4, 5].flatMap((set) => clientLogos.map((l) => (
-              <li key={`${set}-${l.name}`} className={`logo${l.tonal ? " is-tonal" : ""}`} aria-hidden={set > 0 || undefined}>
-                <Image src={l.src} alt={set > 0 ? "" : l.name} width={l.w} height={l.h} sizes="180px" />
+              <li key={`${set}-${l.name}`} className={`logo${l.dark ? " is-dark" : ""}`} style={{ "--lh": `${l.height}px` } as CSSProperties} aria-hidden={set > 0 || undefined}>
+                <Image src={l.src} alt={set > 0 ? "" : l.name} width={l.w} height={l.h} sizes="280px" />
               </li>
             )))}
           </ul>

@@ -2122,9 +2122,10 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 /* Client logos: light mode */
 .logos { background: #f5f5f1; border-top: 1px solid #dcdcd6; }
 .logos-h { color: #4d4d4d; }
-.logos .logo { height: 76px; }
-.logos .logo img { filter: none; opacity: 1; max-width: 220px; } /* Real colours: a one-colour filter erases the detail inside seals and emblems. */
-@media (max-width: 700px) { .logos .logo { height: 58px; } .logos .logo img { max-width: 160px; } }
+.logos .logo { height: 100px; }
+.logos .logo img { filter: none; opacity: 1; max-width: none; height: var(--lh); } /* Real colours: a one-colour filter erases the detail inside seals and emblems. */
+.logos .logo.is-dark { height: auto; background: #141414; padding: 14px 22px; border-radius: 6px; }
+@media (max-width: 700px) { .logos .logo { height: 76px; } .logos .logo img { height: calc(var(--lh) * .76); } .logos .logo.is-dark { padding: 10px 16px; } }
 .logos .logo:hover img { opacity: 1; }
 .logos-more { color: #5a5a5a; }
 
