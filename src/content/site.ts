@@ -37,6 +37,8 @@ export type Project = {
   image: string;
   imageAlt: string;
   youtubeId?: string;
+  /** A film we host ourselves, when it isn't on YouTube. */
+  video?: { src: string; poster: string };
   /** Photos from the event itself, shown as a gallery on the project page. */
   gallery?: { src: string; alt: string; w: number; h: number }[];
   /** Step by step, what Redon built for the project. */
@@ -208,6 +210,7 @@ export const projects: Project[] = [
     discipline: "Event management, design to execution",
     image: "/images/work/ccc/hall-full.jpg",
     imageAlt: "A full hall at the Community-Centered Connectivity Policy Dialogue, Serena Hotel, Islamabad",
+    video: { src: "/video/ccc-policy-dialogue.mp4", poster: "/images/work/ccc/promo-poster.jpg" },
     facts: [
       { label: "Date", value: "15 December 2025" },
       { label: "Venue", value: "Serena Hotel, Islamabad" },
