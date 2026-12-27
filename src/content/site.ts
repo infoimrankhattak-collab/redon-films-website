@@ -138,29 +138,37 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    // TODO(Imran): real film name, client and HD frames from the raw footage still to come.
-    // The picture is the film's own YouTube thumbnail until then.
-    slug: "four-locations-film",
-    disciplines: ["A"],
+    // TODO: HD stills from the raw footage go in /images/work/internet-accessible-pakistan/.
+    // Until then the cover is the film's own YouTube thumbnail.
+    slug: "internet-accessible-pakistan",
+    disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 006",
-    client: "Client to be confirmed",
-    title: "Four locations, one film.",
-    name: "Four Locations, One Film",
-    summary: "A documentary shot on location in Jhuggiwala, Pakpattan, Islamabad and Rawalpindi.",
+    client: "Internet Society",
+    title: "The last mile, on camera.",
+    name: "Making the Internet More Accessible in Pakistan",
+    summary: "A documentary for the Internet Society on how community networks can bring rural Pakistan online.",
     body: [
-      "We took a full crew and high-end camera equipment on location to Jhuggiwala and Pakpattan, and filmed further scenes in Islamabad and Rawalpindi.",
+      "Around four in ten Pakistanis are still offline. This film for the Internet Society explains how a new licensing framework lets social enterprises and nonprofits run community-centred networks, and what that means for rural and remote areas.",
+      "We filmed in Jhuggiwala and Pakpattan, and in Islamabad and Rawalpindi, with the people closest to the problem: farmers, community network founders and the officials shaping the policy.",
     ],
-    tags: ["Documentary film", "Field production", "Location shoots"],
+    quote: "Connectivity, from the policy room to the field.",
+    tags: ["Documentary film", "Interviews", "Field production", "Aerial filming", "Digital inclusion"],
     discipline: "Documentary",
     image: "https://i.ytimg.com/vi/PB2HRMam-7A/maxresdefault.jpg",
-    imageAlt: "A frame from the film",
+    imageAlt: "A frame from Making the Internet More Accessible in Pakistan",
     youtubeId: "PB2HRMam-7A",
     facts: [
       { label: "Filmed in", value: "Jhuggiwala, Pakpattan, Islamabad and Rawalpindi" },
-      { label: "Kit", value: "High-end cinema cameras and production equipment" },
+      { label: "Cameras", value: "Sony FX3 and Sony A7 III, 4K S-Log3" },
+      { label: "Also", value: "Drone aerials and 100 fps slow motion" },
+      { label: "Featuring", value: "CEO, Universal Service Fund · Director General, PTA · Founder, Digital Dera · farmers in the field" },
     ],
-    results: [{ value: "4", label: "Shooting locations" }],
+    results: [
+      { value: "4", label: "Shooting locations" },
+      { value: "4K", label: "Ultra HD, shot in S-Log3" },
+      { value: "100", label: "fps slow motion" },
+    ],
   },
   {
     slug: "jhuggiwala",
