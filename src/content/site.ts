@@ -149,13 +149,22 @@ export const projects: Project[] = [
     body: [
       "The Jhuggiwala Story follows a village that was once cut off, and the changes that came with connectivity.",
       "Residents tell their own stories about access, opportunity and what a connection makes possible in daily life.",
+      "We took a full crew and high-end camera equipment on location to Jhuggiwala and Pakpattan, and filmed further scenes in Islamabad and Rawalpindi.",
     ],
     quote: "Digital inclusion, told by the people who live it.",
-    tags: ["Documentary film", "Digital inclusion", "Field production"],
+    tags: ["Documentary film", "Digital inclusion", "Field production", "Location shoots"],
     discipline: "Documentary",
     image: "/images/work/jhuggiwala.jpg",
     imageAlt: "Technicians installing equipment for The Jhuggiwala Story",
-    youtubeId: "s89JDyuNDbs",
+    youtubeId: "PB2HRMam-7A",
+    facts: [
+      { label: "Filmed in", value: "Jhuggiwala, Pakpattan, Islamabad and Rawalpindi" },
+      { label: "Kit", value: "High-end cinema cameras and production equipment" },
+      { label: "Our role", value: "Film production on location" },
+    ],
+    results: [
+      { value: "4", label: "Shooting locations" },
+    ],
   },
   {
     slug: "lasoona-brave",
