@@ -647,6 +647,73 @@ export const projects: Project[] = [
     ],
   },
   {
+    // Film title and supporter are from the title card. Programme facts are from page.org.pk/bat-for-a-chance. Players look under 18: no names, no school name, no close portraits. Film is waiting for a YouTube link.
+    slug: "bat-for-a-chance",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 019",
+    client: "Pakistan Alliance for Girls Education",
+    title: "Empowering girls through cricket.",
+    name: "Bat for a Chance",
+    summary: "A short film for PAGE about Achieve, a life skills programme that put a cricket bat in the hands of girls in Islamabad.",
+    body: [
+      "Achieve is a life skills programme for adolescent girls, run by PAGE and King's Trust International. Bat for a Chance added cricket to it, with a three-month pilot for 50 girls at two schools in Islamabad.",
+      "Women coaches taught the game, and the sessions around it covered teamwork, resilience, leadership and confidence. The pilot ended with a six-a-side tournament between the schools.",
+      "Our film, \"Achieve: Empowering Girls Through Cricket\", is about the girls and the coaches who took part. We photographed the day as well.",
+    ],
+    tags: ["Short film", "Girls' education", "Cricket", "Photography"],
+    discipline: "Documentary",
+    image: "/images/work/bat-chance/hero-coach-and-team.jpg",
+    imageAlt: "A coach with a bat talks to a line of girls in pink and green tracksuits",
+    link: { label: "Read about the programme on PAGE", href: "https://page.org.pk/bat-for-a-chance/" },
+    facts: [
+      { label: "Programme", value: "Achieve" },
+      { label: "Supported by", value: "Bat for a Chance" },
+      { label: "Our role", value: "Film and photography" },
+    ],
+    scopeHead: { label: "The shoot", title: "A day", em: "on the pitch.", text: "From the welcome to the match." },
+    scope: [
+      {
+        title: "The welcome",
+        text: "The players lined up to greet their coaches.",
+        photos: [{ src: "/images/work/bat-chance/welcome-walk.jpg", alt: "Coaches walk in between two lines of clapping players", w: 1600, h: 900 }, { src: "/images/work/bat-chance/handshakes.jpg", alt: "A coach shakes hands along the line of players", w: 1600, h: 900 }],
+      },
+      {
+        title: "The coaching",
+        text: "Grip, stance and shots, shown first and then tried.",
+        photos: [{ src: "/images/work/bat-chance/coach-shows-shot.jpg", alt: "A coach demonstrates a shot to the group", w: 1600, h: 900 }, { src: "/images/work/bat-chance/coach-shows-grip.jpg", alt: "A coach shows how to hold the bat", w: 1600, h: 900 }],
+      },
+      {
+        title: "The match",
+        text: "Two teams played while the rest of the school watched from the steps.",
+        photos: [{ src: "/images/work/bat-chance/batting-2.jpg", alt: "A player in pink swings at the ball", w: 1600, h: 900 }, { src: "/images/work/bat-chance/bowling-2.jpg", alt: "A bowler in mid delivery with the school watching", w: 1600, h: 900 }],
+      },
+      {
+        title: "The film",
+        text: "The opening title of the finished film.",
+        photos: [{ src: "/images/work/bat-chance/film-title-card.jpg", alt: "The film title card, Achieve, Empowering Girls Through Cricket", w: 1600, h: 900 }],
+      },
+    ],
+    results: [
+      { value: "50", label: "Girls in the pilot" },
+      { value: "2", label: "Schools in Islamabad" },
+      { value: "3", label: "Months" },
+    ],
+    galleryHead: { label: "From the shoot", title: "More from", em: "the pitch." },
+    gallery: [
+      { src: "/images/work/bat-chance/group-photo-all.jpg", alt: "Players and coaches in one group picture", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/match-with-crowd.jpg", alt: "The match with pupils watching from the steps", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/batting-1.jpg", alt: "A player hits the ball", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/bowling-1.jpg", alt: "A bowler in green runs in", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coaching-circle-wide.jpg", alt: "Players gather around the coaches", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coach-from-behind-team.jpg", alt: "The coach seen over the heads of the players", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/team-talk.jpg", alt: "A team talk, seen from behind", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/stumps-detail.jpg", alt: "Three stumps in focus with players behind", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/batter-walking-in.jpg", alt: "A batter walks in to the crease", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coach-with-ball.jpg", alt: "A coach demonstrates with the ball", w: 1600, h: 900 },
+    ],
+  },
+  {
     // Facts: the UNOPS story and film. UNOPS credits no photographer or film crew, and Redon's exact role is still to come from Imran. Nobody pictured is named.
     slug: "unops-pakistan-floods",
     disciplines: ["A"],
@@ -1161,7 +1228,7 @@ export const credits = [
   ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
   ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
-  ["PAGE", "Sports documentary production", "Films"],
+  ["Pakistan Alliance for Girls Education", "Achieve: Empowering Girls Through Cricket, short film", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
   ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
@@ -1185,7 +1252,6 @@ export const showreel = {
 export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design"; /** false: counted, but not shown as a tile, so the mosaic stays full. */ tile?: boolean };
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
-  { title: "Sports documentary", client: "PAGE", category: "Film" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Documentary production", client: "NPO", category: "Film" },
 ];
