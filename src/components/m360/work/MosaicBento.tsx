@@ -18,9 +18,9 @@ function Pic({ p, cls }: { p: Project; cls: string }) {
   );
 }
 
-function Txt({ c, n, wide }: { c: Credit; n: number; wide?: boolean }) {
+function Txt({ c, n }: { c: Credit; n: number }) {
   return (
-    <div className={`mb-t mb-txt is-${c.category.toLowerCase()}${wide ? " mb-2x1" : ""}`}>
+    <div className={`mb-t mb-txt mb-2x1 is-${c.category.toLowerCase()}`}>
       <span className="mb-txt-top label"><span>{c.category}</span><span>{String(n).padStart(2, "0")}</span></span>
       <span className="mb-txt-name display">{c.title}</span>
       <span className="mb-txt-client">{c.client}</span>
@@ -29,9 +29,8 @@ function Txt({ c, n, wide }: { c: Credit; n: number; wide?: boolean }) {
 }
 
 export default function MosaicBento() {
-  // With an odd number of text tiles the last one goes double width, so the mosaic stays a full rectangle.
-  const t = credits.filter((c) => c.tile !== false).map((c, i, all) => (
-    <Txt key={c.title} c={c} n={i + projects.length + 1} wide={all.length % 2 === 1 && i === all.length - 1} />
+  const t = credits.filter((c) => c.tile !== false).map((c, i) => (
+    <Txt key={c.title} c={c} n={i + projects.length + 1} />
   ));
   return (
     <section className="mb" aria-label="Selected work">
@@ -39,7 +38,7 @@ export default function MosaicBento() {
       <div className="mb-t mb-word mb-red mb-2x1"><span className="display">Films. Events. Print.</span><span className="label">What we have made, 2016 – 2026</span></div>
       <Pic p={bySlug("pakistan-policy-film")} cls="mb-2x2" />
       <Pic p={bySlug("connecting-pakistan")} cls="mb-2x2" />
-      {t[2]}
+      {t[0]}
       <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
         <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
         <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
@@ -51,7 +50,7 @@ export default function MosaicBento() {
       <Pic p={bySlug("haidri-beverages")} cls="mb-2x2" />
       <Pic p={bySlug("universal-acceptance-day-2025")} cls="mb-2x2" />
       <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
-      {t[0]}{t[1]}
+      {t[1]}
       <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x2" />
