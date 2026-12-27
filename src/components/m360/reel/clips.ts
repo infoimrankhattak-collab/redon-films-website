@@ -17,6 +17,7 @@ const verbs: Record<string, string> = {
   werise: "We give women the floor.",
   "haidri-beverages": "We photograph the people.",
   "ix-technical-workshop": "We manage the workshop.",
+  "bat-for-a-chance": "We film the game.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",
