@@ -46,6 +46,7 @@ export default function MosaicBento() {
       </Link>
       <Pic p={bySlug("ccc-training-workshop")} cls="mb-2x2" />
       <Pic p={bySlug("unops-pakistan-floods")} cls="mb-2x2" />
+      <Pic p={bySlug("ix-technical-workshop")} cls="mb-2x2" />
       <Pic p={bySlug("haidri-beverages")} cls="mb-2x2" />
       <Pic p={bySlug("universal-acceptance-day-2025")} cls="mb-2x2" />
       <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
@@ -59,8 +60,7 @@ export default function MosaicBento() {
       <Pic p={bySlug("emirates")} cls="mb-2x2" />
       <Pic p={bySlug("werise")} cls="mb-2x2" />
       <Pic p={bySlug("disability-policy-exchange")} cls="mb-2x2" />
-      <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x2" />
-      {t[4]}
+      <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x1" />
       <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
     </section>
   );
