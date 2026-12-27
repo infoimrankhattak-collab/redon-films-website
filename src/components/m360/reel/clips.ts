@@ -16,6 +16,7 @@ const verbs: Record<string, string> = {
   "universal-acceptance-day-2025": "We make room for everyone.",
   werise: "We give women the floor.",
   "haidri-beverages": "We photograph the people.",
+  "ix-technical-workshop": "We manage the workshop.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",

@@ -532,7 +532,7 @@ export const projects: Project[] = [
       { label: "Location", value: "Islamabad and community visits" },
       { label: "Our role", value: "Photography" },
     ],
-    scopeHead: { label: "The shoot", title: "People", em: "first.", text: "Teams, portraits, awards and community work." },
+    scopeHead: { label: "The shoot", title: "People", em: "first.", text: "Teams, portraits, awards, industry and community work." },
     scope: [
       {
         title: "The teams",
@@ -555,6 +555,11 @@ export const projects: Project[] = [
         photos: [{ src: "/images/work/haidri/award-plant-of-the-year.jpg", alt: "The Plant of the Year trophy", w: 1600, h: 900 }, { src: "/images/work/haidri/award-caleb-bradham-gold.jpg", alt: "The Caleb Bradham Gold Award for quality excellence, 2021", w: 1600, h: 900 }],
       },
       {
+        title: "SW Sugar Mills",
+        text: "We also photographed SW Sugar Mills, from the lighting of the furnace to the people at work.",
+        photos: [{ src: "/images/work/haidri/sw-torch.jpg", alt: "Two men hold a burning torch at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-feeding-furnace.jpg", alt: "A worker in a hard hat reaches up to the furnace at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-boiler-lighting-wide.jpg", alt: "A torch is carried to the furnace at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-worker-portrait.jpg", alt: "Portrait of a worker in a yellow hard hat at SW Sugar Mills", w: 1600, h: 900 }],
+      },
+      {
         title: "The community",
         text: "Visits with the Khadija Foundation, which works to raise awareness of hepatitis B.",
         photos: [{ src: "/images/work/haidri/community-school-painting.jpg", alt: "Children paint with visitors in a school yard", w: 1600, h: 900 }, { src: "/images/work/haidri/community-gift-bags-team.jpg", alt: "Three men stand behind a row of Pepsi gift bags", w: 1600, h: 1067 }],
@@ -572,6 +577,73 @@ export const projects: Project[] = [
       { src: "/images/work/haidri/team-seated-entrance.jpg", alt: "Colleagues seated at the entrance", w: 1600, h: 900 },
       { src: "/images/work/haidri/community-gathering-wide.jpg", alt: "A community gathering in front of a painted mosque", w: 1600, h: 900 },
       { src: "/images/work/haidri/community-school-assembly.jpg", alt: "A speaker addresses a school assembly, seen from behind the pupils", w: 1600, h: 900 },
+    ],
+  },
+  {
+    // Dates and city are from the printed standees. Venue and role confirmed by Imran. Films are waiting for YouTube links.
+    slug: "ix-technical-workshop",
+    disciplines: ["F"],
+    category: "Event",
+    code: "RF / 018",
+    client: "Internet Society · PTA · PITB",
+    title: "Keeping the internet close to home.",
+    name: "IX Technical Workshop & RPKI",
+    summary: "Three days in Lahore for the engineers behind Pakistan's internet, with a technical workshop on internet exchanges and a session on routing security.",
+    body: [
+      "An internet exchange is where networks meet and pass traffic to each other directly, so local data can stay local. From 14 to 16 April 2025, network engineers came together at the Punjab Information Technology Board in Lahore to work on how these exchanges are built and run.",
+      "On 16 April the programme moved to an auditorium for a session on Resource Public Key Infrastructure, or RPKI. It lets a network prove which internet addresses it is allowed to announce, which helps stop traffic from being misdirected.",
+      "Both events were held by the Internet Society, the Pakistan Telecommunication Authority and the Punjab Information Technology Board, with APNIC and PKIX. Redon Films managed the events.",
+    ],
+    tags: ["Workshop", "Internet exchange", "Routing security", "Lahore"],
+    discipline: "Event",
+    image: "/images/work/ix-workshop/hero-workshop-wide.jpg",
+    imageAlt: "A trainer speaks to engineers around a long table of laptops",
+    facts: [
+      { label: "Date", value: "14 to 16 April 2025" },
+      { label: "Venue", value: "Punjab Information Technology Board, Lahore" },
+      { label: "Partners", value: "Internet Society, PTA, PITB, APNIC, PKIX" },
+      { label: "Our role", value: "Event management" },
+    ],
+    scopeHead: { label: "The programme", title: "Two events,", em: "one week.", text: "Hands-on work around the table, then a session in the auditorium." },
+    scope: [
+      {
+        title: "The IX workshop",
+        text: "Engineers worked through internet exchanges and peering on their own laptops, with a trainer in the room.",
+        photos: [{ src: "/images/work/ix-workshop/trainer-and-table.jpg", alt: "A trainer stands at the head of a table of participants", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/hands-on-table.jpg", alt: "Participants work on laptops along both sides of the table", w: 1600, h: 1067 }],
+      },
+      {
+        title: "RPKI in Pakistan",
+        text: "Talks on routing security, with questions from the floor.",
+        photos: [{ src: "/images/work/ix-workshop/rpki-auditorium-wide.jpg", alt: "The auditorium during the RPKI session", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/rpki-audience-question.jpg", alt: "A participant asks a question with a microphone", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The branding",
+        text: "Both events had their own standees, with printed bags for the guests.",
+        photos: [{ src: "/images/work/ix-workshop/standee.jpg", alt: "The IX Technical Workshop standee, 14 to 16 April 2025, Lahore", w: 1600, h: 2400 }, { src: "/images/work/ix-workshop/gift-bag.jpg", alt: "A white gift bag with the Internet Society and APNIC logos", w: 1600, h: 2400 }],
+      },
+      {
+        title: "The thanks",
+        text: "Shields were presented at both events.",
+        photos: [{ src: "/images/work/ix-workshop/shield-presentation.jpg", alt: "A shield is presented at the IX workshop", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/rpki-shield-presentation.jpg", alt: "A shield is presented on the auditorium stage", w: 1600, h: 1067 }],
+      },
+    ],
+    results: [
+      { value: "3", label: "Days" },
+      { value: "2", label: "Events" },
+      { value: "5", label: "Partner organisations" },
+    ],
+    galleryHead: { label: "From Lahore", title: "More from", em: "the week." },
+    gallery: [
+      { src: "/images/work/ix-workshop/group-photo-all.jpg", alt: "Everyone from the IX workshop in one group picture", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-hero-stage-wide.jpg", alt: "The auditorium stage before the RPKI session, with partner logos on screen", w: 1600, h: 900 },
+      { src: "/images/work/ix-workshop/session-wide.jpg", alt: "A slide on internet peering during a session", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/lab-presentation.jpg", alt: "A presentation at the screen", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-auditorium-speaker.jpg", alt: "A speaker faces the auditorium", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-audience.jpg", alt: "The audience in the auditorium", w: 1600, h: 900 },
+      { src: "/images/work/ix-workshop/participants-listening.jpg", alt: "Participants listen around the table", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/room-wide-day3.jpg", alt: "The workshop room seen from the end of the table", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/gift-bags-row.jpg", alt: "Rows of gift bags ready for guests", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/dinner-badshahi-mosque.jpg", alt: "Dinner in the evening, with the Badshahi Mosque behind", w: 1600, h: 900 },
     ],
   },
   {
@@ -709,7 +781,7 @@ export const projects: Project[] = [
     body: [
       "WeRISE brought women from government, industry, start-ups and academia together at the Ramada Hotel in Islamabad on 11 December 2021. The subject was the gap between men and women online, and what it takes to close it.",
       "One panel looked at the role of women in Pakistan's digital transformation, the other at workplaces that support them. The keynote came from the GSMA, whose figures put Pakistan's gender gap in mobile internet use at 43% at the time.",
-      "Alongside the main programme, a training called \"Empowering Young Girls To Lead Successful ICT Careers\" ran for 30 trainees.",
+      "Alongside the main programme, a training called \"Empowering Young Girls To Lead Successful ICT Careers\" ran for 30 trainees. Redon Films managed the event.",
     ],
     quote: "Digital Empowerment of Women in Pakistan.",
     tags: ["Women in technology", "Conference", "Panels", "Training"],
@@ -721,6 +793,7 @@ export const projects: Project[] = [
       { label: "Date", value: "11 December 2021" },
       { label: "Venue", value: "Ramada Hotel, Islamabad" },
       { label: "Partners", value: "Internet Society, Internet Society Pakistan Islamabad Chapter, PTA" },
+      { label: "Our role", value: "Event management" },
     ],
     scopeHead: { label: "The day", title: "One day,", em: "two rooms.", text: "Panels and speeches in the hall, with a training alongside." },
     scope: [
@@ -1094,7 +1167,7 @@ export const credits = [
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["NPO", "Documentary production", "Films"],
-  ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
+  ["Internet Society, PTA, PITB & APNIC", "IX Technical Workshop & RPKI in Pakistan", "Event"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
@@ -1115,7 +1188,6 @@ export const moreCredits: Credit[] = [
   { title: "Sports documentary", client: "PAGE", category: "Film" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Documentary production", client: "NPO", category: "Film" },
-  { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
 ];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
