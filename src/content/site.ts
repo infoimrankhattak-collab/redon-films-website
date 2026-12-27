@@ -138,6 +138,31 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    // TODO(Imran): real film name, client and HD frames from the raw footage still to come.
+    // The picture is the film's own YouTube thumbnail until then.
+    slug: "four-locations-film",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 006",
+    client: "Client to be confirmed",
+    title: "Four locations, one film.",
+    name: "Four Locations, One Film",
+    summary: "A documentary shot on location in Jhuggiwala, Pakpattan, Islamabad and Rawalpindi.",
+    body: [
+      "We took a full crew and high-end camera equipment on location to Jhuggiwala and Pakpattan, and filmed further scenes in Islamabad and Rawalpindi.",
+    ],
+    tags: ["Documentary film", "Field production", "Location shoots"],
+    discipline: "Documentary",
+    image: "https://i.ytimg.com/vi/PB2HRMam-7A/maxresdefault.jpg",
+    imageAlt: "A frame from the film",
+    youtubeId: "PB2HRMam-7A",
+    facts: [
+      { label: "Filmed in", value: "Jhuggiwala, Pakpattan, Islamabad and Rawalpindi" },
+      { label: "Kit", value: "High-end cinema cameras and production equipment" },
+    ],
+    results: [{ value: "4", label: "Shooting locations" }],
+  },
+  {
     slug: "jhuggiwala",
     disciplines: ["A", "B"],
     category: "Documentary",

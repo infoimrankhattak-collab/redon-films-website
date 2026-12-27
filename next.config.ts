@@ -5,6 +5,8 @@ import type { NextConfig } from "next";
 const staticExport = process.env.STATIC_EXPORT === "1";
 
 const nextConfig: NextConfig = {
+  // Thumbnails of our own YouTube films, used until HD stills arrive.
+  images: { remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }] },
   // Cache Components and Partial Prefetching are not supported with static exports.
   cacheComponents: !staticExport,
   // Files named *.server.ts (the chatbot API) only exist on Vercel; the static
@@ -14,7 +16,7 @@ const nextConfig: NextConfig = {
   ...(staticExport && {
     output: "export" as const,
     trailingSlash: true,
-    images: { unoptimized: true },
+    images: { unoptimized: true, remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }] },
   }),
   turbopack: {
     rules: {
