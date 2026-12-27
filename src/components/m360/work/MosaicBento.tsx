@@ -18,9 +18,9 @@ function Pic({ p, cls }: { p: Project; cls: string }) {
   );
 }
 
-function Txt({ c, n }: { c: Credit; n: number }) {
+function Txt({ c, n, wide }: { c: Credit; n: number; wide?: boolean }) {
   return (
-    <div className={`mb-t mb-txt is-${c.category.toLowerCase()}`}>
+    <div className={`mb-t mb-txt is-${c.category.toLowerCase()}${wide ? " mb-2x1" : ""}`}>
       <span className="mb-txt-top label"><span>{c.category}</span><span>{String(n).padStart(2, "0")}</span></span>
       <span className="mb-txt-name display">{c.title}</span>
       <span className="mb-txt-client">{c.client}</span>
@@ -29,7 +29,10 @@ function Txt({ c, n }: { c: Credit; n: number }) {
 }
 
 export default function MosaicBento() {
-  const t = credits.filter((c) => c.tile !== false).map((c, i) => <Txt key={c.title} c={c} n={i + projects.length + 1} />);
+  // With an odd number of text tiles the last one goes double width, so the mosaic stays a full rectangle.
+  const t = credits.filter((c) => c.tile !== false).map((c, i, all) => (
+    <Txt key={c.title} c={c} n={i + projects.length + 1} wide={all.length % 2 === 1 && i === all.length - 1} />
+  ));
   return (
     <section className="mb" aria-label="Selected work">
       <Pic p={bySlug("apt-symposium-2026")} cls="mb-2x2" />
@@ -43,6 +46,7 @@ export default function MosaicBento() {
       </Link>
       <Pic p={bySlug("ccc-training-workshop")} cls="mb-2x2" />
       <Pic p={bySlug("unops-pakistan-floods")} cls="mb-2x2" />
+      <Pic p={bySlug("haidri-beverages")} cls="mb-2x2" />
       <Pic p={bySlug("universal-acceptance-day-2025")} cls="mb-2x2" />
       <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
       {t[2]}
@@ -50,13 +54,13 @@ export default function MosaicBento() {
       {t[3]}
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x2" />
-      <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
+      <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x2" />
       <Pic p={bySlug("unops-female-police")} cls="mb-2x2" />
       <Pic p={bySlug("emirates")} cls="mb-2x2" />
       <Pic p={bySlug("werise")} cls="mb-2x2" />
       <Pic p={bySlug("disability-policy-exchange")} cls="mb-2x2" />
       <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x2" />
-      {t[4]}{t[5]}
+      {t[4]}
       <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
     </section>
   );
