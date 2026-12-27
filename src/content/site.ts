@@ -316,7 +316,7 @@ export const projects: Project[] = [
   },
   {
     // Landing facts: Emirates media centre and Dawn, July 2018. Passenger figures differ between outlets, so none are given.
-    // TODO: golf tournament name, date, venue and pictures, from Imran or Redon's Facebook page.
+    // TODO: golf tournament name, date and venue, from Imran. Nobody pictured is named.
     slug: "emirates",
     disciplines: ["A", "F"],
     category: "Event",
@@ -324,13 +324,13 @@ export const projects: Project[] = [
     client: "Emirates",
     title: "A first. In every sense.",
     name: "Emirates",
-    summary: "On the runway and in the cabin for the first Airbus A380 ever to land in Pakistan.",
+    summary: "On the runway and in the cabin for the first Airbus A380 ever to land in Pakistan, and on the course for Emirates' golf tournament.",
     body: [
       "On 8 July 2018, Emirates flight EK2524 from Dubai touched down at Islamabad International Airport. It was the first time the world's largest passenger aircraft had landed in Pakistan.",
       "Redon Films covered it from both sides of the aircraft door: trackside as it came in, and inside the cabin once it had arrived. We have also covered Emirates' golf tournament.",
     ],
     quote: "An arrival worth remembering.",
-    tags: ["Aviation photography", "In-cabin photography", "Event coverage", "Film"],
+    tags: ["Aviation photography", "In-cabin photography", "Sports photography", "Event coverage", "Film"],
     discipline: "Photography & film coverage",
     image: "/images/work/emirates/a380-flags.jpg",
     imageAlt: "Two pilots wave the flags of Pakistan and the UAE from the cockpit windows of an A380",
@@ -339,9 +339,9 @@ export const projects: Project[] = [
       { label: "Date", value: "8 July 2018" },
       { label: "Flight", value: "EK2524, Dubai to Islamabad" },
       { label: "Location", value: "Islamabad International Airport" },
-      { label: "Our role", value: "Trackside and in-cabin coverage" },
+      { label: "Our role", value: "Trackside, in-cabin and tournament coverage" },
     ],
-    scopeHead: { label: "The day", title: "From runway", em: "to cabin.", text: "One aircraft, one landing and no second take." },
+    scopeHead: { label: "The day", title: "From runway", em: "to cabin.", text: "The A380 landing, the crew on board and a day on the golf course." },
     scope: [
       {
         title: "Touchdown",
@@ -363,11 +363,19 @@ export const projects: Project[] = [
       },
       {
         title: "On board",
-        text: "Then we stepped inside, to photograph the cabin, the crew and the Onboard Lounge.",
-        points: ["Cabin and crew", "Onboard Lounge"],
-        photos: [{ src: "/images/work/emirates/onboard-lounge.jpg", alt: "A member of cabin crew at the Onboard Lounge bar", w: 1280, h: 720 }, { src: "/images/work/emirates/cabin.jpg", alt: "A member of cabin crew walks through the A380 cabin", w: 1280, h: 720 }],
+        text: "Then we stepped inside, to photograph the crew at work in the cabin and at the Onboard Lounge.",
+        points: ["Cabin crew portraits", "Onboard Lounge"],
+        photos: [{ src: "/images/work/emirates/crew-lounge.jpg", alt: "A member of cabin crew behind the Onboard Lounge bar", w: 1684, h: 1122 }, { src: "/images/work/emirates/crew-economy.jpg", alt: "A member of cabin crew between rows of seats", w: 1684, h: 1122 }],
+      },
+      {
+        title: "On the golf course",
+        text: "Away from the airport, we also covered Emirates' golf tournament, from the first tee shot to the guests between holes.",
+        points: ["Tournament photography", "Players and guests"],
+        photos: [{ src: "/images/work/emirates/golf-emirates-banner.jpg", alt: "A golfer prepares to play in front of an Emirates banner", w: 1600, h: 1066 }, { src: "/images/work/emirates/golf-tee-shot.jpg", alt: "A golfer in a straw hat swings from the tee", w: 1600, h: 1066 }],
       },
     ],
+    galleryHead: { label: "More pictures", title: "In the air", em: "and on the green." },
+    gallery: [{ src: "/images/work/emirates/crew-portrait.jpg", alt: "A member of cabin crew smiles from behind a row of seats", w: 1684, h: 1122 }, { src: "/images/work/emirates/crew-pair.jpg", alt: "Two members of cabin crew in the economy cabin", w: 1684, h: 1122 }, { src: "/images/work/emirates/crew-business.jpg", alt: "Two members of cabin crew in the business cabin", w: 1684, h: 1122 }, { src: "/images/work/emirates/crew-aisle.jpg", alt: "A member of cabin crew in the aisle", w: 900, h: 600 }, { src: "/images/work/emirates/golf-buggy.jpg", alt: "Players in a golf buggy", w: 1600, h: 1066 }, { src: "/images/work/emirates/golf-player.jpg", alt: "A golfer smiles beside a bag of clubs", w: 1600, h: 1066 }, { src: "/images/work/emirates/golf-gift-bags.jpg", alt: "A host prepares Emirates gift bags for guests", w: 1600, h: 1066 }],
   },
   {
     slug: "lasoona-brave",
