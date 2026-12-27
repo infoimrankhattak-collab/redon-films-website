@@ -38,7 +38,9 @@ export type Project = {
   imageAlt: string;
   youtubeId?: string;
   /** An unlisted Vimeo film: the hash is the h= part of its link, and it won't play without it. */
-  vimeo?: { id: string; hash: string; poster?: string };
+  vimeo?: { id: string; hash: string };
+  /** The still shown before the film plays, when it should not be the main picture. */
+  poster?: string;
   /** A film we host ourselves, when it isn't on YouTube. */
   video?: { src: string; poster: string };
   /** Photos from the event itself, shown as a gallery on the project page. */
@@ -458,7 +460,8 @@ export const projects: Project[] = [
     discipline: "Film & photo story",
     image: "/images/work/unops-floods/canal-tents-wide.jpg",
     imageAlt: "Tents line the bank of a flooded canal in Sindh",
-    vimeo: { id: "793313255", hash: "1b591d040b", poster: "/images/work/unops-floods/film-flooded-road-aerial.jpg" },
+    vimeo: { id: "793313255", hash: "1b591d040b" },
+    poster: "/images/work/unops-floods/film-flooded-road-aerial.jpg",
     link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/a-difficult-lesson-from-the-pakistan-floods" },
     facts: [
       { label: "Floods", value: "2022" },
@@ -517,7 +520,8 @@ export const projects: Project[] = [
     discipline: "Film & photo story",
     image: "/images/work/unops-police/hero-drill.jpg",
     imageAlt: "Women police trainees in berets during drill on the parade ground",
-    vimeo: { id: "704040968", hash: "749bb778bb", poster: "/images/work/unops-police/film-parade-salute.jpg" },
+    vimeo: { id: "704040968", hash: "749bb778bb" },
+    poster: "/images/work/unops-police/film-parade-salute.jpg",
     link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/breaking-down-barriers-for-female-police-officers" },
     facts: [
       { label: "Published", value: "26 April 2022" },
@@ -556,6 +560,79 @@ export const projects: Project[] = [
       { src: "/images/work/unops-police/film-trainees-walking-campus.jpg", alt: "Trainees walk across the campus carrying folders", w: 1400, h: 788 },
       { src: "/images/work/unops-police/film-driving-training.jpg", alt: "A trainee at the wheel during a driving lesson", w: 1400, h: 788 },
       { src: "/images/work/unops-police/old-dormitory.jpg", alt: "Trainees get ready in a shared dormitory", w: 900, h: 900 },
+    ],
+  },
+  {
+    // Facts: our old project page, the film's own credits, and MIUSA's page on the exchange (miusa.org/event/pakistanexchange). Nobody pictured is named or described by role.
+    slug: "disability-policy-exchange",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 014",
+    client: "U.S. Embassy",
+    title: "A different view of possibility.",
+    name: "Disability Policy Exchange",
+    summary: "Leaders and policy-makers from Pakistan went to the United States to see what access looks like in practice. We documented the journey.",
+    body: [
+      "The Pakistan U.S. Disability Policy Professional Exchange Program brought together parliamentarians, civil society representatives and persons with disabilities. Over two weeks in April 2017 they met disability rights leaders in Oregon and California and saw how accessibility, independent living and inclusive education work day to day.",
+      "Redon Films documented the exchange in a 21-minute film and in photographs. The film was also presented on Pakistan Television.",
+      "The exchange was run by Mobility International USA (MIUSA) with the Special Talent Exchange Program (STEP) in Pakistan, and funded by the U.S. Embassy in Islamabad.",
+    ],
+    quote: "A record of exchange, lived experience and a shared commitment to inclusion.",
+    tags: ["Documentary film", "Programme documentation", "Photography", "Inclusion"],
+    discipline: "Documentary film & photography",
+    image: "/images/work/disability-exchange/hero-oregon-coast-group.jpg",
+    imageAlt: "The exchange group together on the Oregon coast",
+    youtubeId: "_1i_7d9a9ws",
+    poster: "/images/work/disability-exchange/golden-gate-group.jpg",
+    link: { label: "About the exchange on miusa.org", href: "https://www.miusa.org/event/pakistanexchange/" },
+    facts: [
+      { label: "Date", value: "April 2017" },
+      { label: "Location", value: "Oregon and California, USA" },
+      { label: "Partners", value: "MIUSA and STEP" },
+      { label: "Directed by", value: "Imran Karim Khattak" },
+    ],
+    scopeHead: { label: "The journey", title: "Two weeks", em: "on the road.", text: "From the bus stop to the classroom, with the camera alongside." },
+    scope: [
+      {
+        title: "Getting around",
+        text: "Everyday transport was part of the lesson, from buses with ramps to parking that leaves room.",
+        photos: [{ src: "/images/work/disability-exchange/boarding-accessible-bus.jpg", alt: "The group boards a bus over a ramp in Eugene", w: 1600, h: 1067 }, { src: "/images/work/disability-exchange/bus-group.jpg", alt: "The group beside a bus with its ramp lowered", w: 1600, h: 1067 }],
+      },
+      {
+        title: "On the move",
+        text: "The group tried adaptive cycles and spent time in the gym.",
+        photos: [{ src: "/images/work/disability-exchange/adaptive-cycling-recumbent.jpg", alt: "Riding a blue recumbent tricycle", w: 1600, h: 1067 }, { src: "/images/work/disability-exchange/adaptive-cycling-handcycle.jpg", alt: "A rider in a helmet on an adaptive cycle", w: 1600, h: 1067 }],
+      },
+      {
+        title: "In the room",
+        text: "Workshops, talks and small group discussions ran throughout the exchange.",
+        photos: [{ src: "/images/work/disability-exchange/participant-presenting-drawing.jpg", alt: "A speaker with a microphone holds up a drawing to the room", w: 1600, h: 1067 }, { src: "/images/work/disability-exchange/small-group-discussion.jpg", alt: "A small group in discussion", w: 1600, h: 1067 }],
+      },
+      {
+        title: "In the community",
+        text: "Visits included a school and The Arc in Lane County.",
+        photos: [{ src: "/images/work/disability-exchange/bertha-holt-school-group.jpg", alt: "The group outside Bertha Holt Elementary school", w: 1600, h: 1067 }, { src: "/images/work/disability-exchange/the-arc-lane-county-group.jpg", alt: "The group outside The Arc, Lane County", w: 1600, h: 1067 }],
+      },
+    ],
+    results: [
+      { value: "10", label: "Leaders and policy-makers from Pakistan" },
+      { value: "2", label: "Weeks in the United States" },
+      { value: "21", label: "Minute documentary" },
+    ],
+    galleryHead: { label: "From the road", title: "More from", em: "the exchange." },
+    gallery: [
+      { src: "/images/work/disability-exchange/adaptive-cycling-path.jpg", alt: "On a path with adaptive cycles", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/gesturing-in-hall.jpg", alt: "A woman in blue gestures to the room in a full hall", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/gym-circle-session.jpg", alt: "A session in a circle on the gym floor", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/accessible-gym.jpg", alt: "A demonstration of gym equipment", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/classroom-sign-language-chart.jpg", alt: "A conversation in a classroom with sign language charts on the wall", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/participant-addressing-group.jpg", alt: "A speaker addresses the group", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/conversation-in-lobby.jpg", alt: "Two people in conversation in a lobby", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/photographer-in-wheelchair.jpg", alt: "A photographer in a wheelchair takes a picture", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/miusa-shirt-exchange.jpg", alt: "A T-shirt is handed over during a session", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/bus-stop-at-night.jpg", alt: "Waiting at a bus stop at night", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/arriving-accessible-parking.jpg", alt: "The group crosses a car park", w: 1600, h: 1067 },
+      { src: "/images/work/disability-exchange/office-group.jpg", alt: "A group photo in an office", w: 1600, h: 1067 },
     ],
   },
   {
