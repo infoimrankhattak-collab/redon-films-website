@@ -68,7 +68,7 @@ export default function Home() {
           </ul>
         </div>
         <p className="logos-more">
-          {clients.filter((c) => !["USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "Emirates"].includes(c)).map((c, i, arr) => (
+          {clients.filter((c) => !["USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "Emirates", "Universal Service Fund"].includes(c)).map((c, i, arr) => (
             <span key={c}>{c}{i < arr.length - 1 && <span style={{ color: "var(--red)" }}> / </span>}</span>
           ))}
         </p>
