@@ -140,14 +140,14 @@ export const projects: Project[] = [
   {
     // TODO: HD stills from the raw footage go in /images/work/internet-accessible-pakistan/.
     // Until then the cover is the film's own YouTube thumbnail.
-    slug: "internet-accessible-pakistan",
+    slug: "pakistan-policy-film",
     disciplines: ["A", "B"],
     category: "Documentary",
     code: "RF / 006",
     client: "Internet Society",
     title: "The last mile, on camera.",
-    name: "Making the Internet More Accessible in Pakistan",
-    summary: "A documentary for the Internet Society on how community networks can bring rural Pakistan online.",
+    name: "Pakistan Policy Film",
+    summary: "Making the Internet More Accessible in Pakistan: a documentary for the Internet Society on how community networks can bring rural Pakistan online.",
     body: [
       "Around four in ten Pakistanis are still offline. This film for the Internet Society explains how a new licensing framework lets social enterprises and nonprofits run community-centred networks, and what that means for rural and remote areas.",
       "We filmed in Jhuggiwala and Pakpattan, and in Islamabad and Rawalpindi, with the people closest to the problem: farmers, community network founders and the officials shaping the policy.",
