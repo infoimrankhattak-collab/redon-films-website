@@ -49,8 +49,9 @@ export default function MosaicBento() {
       </Link>
       {t[6]}
       <Pic p={bySlug("lasbela-connectivity")} cls="mb-2x1" />
-      {t[7]}{t[8]}{t[9]}{t[10]}{t[11]}
-      <Link href="/work" className="mb-t mb-word mb-all mb-4x1"><span className="display">All work →</span></Link>
+      <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
+      {t[7]}{t[8]}{t[9]}{t[10]}
+      <Link href="/work" className="mb-t mb-word mb-all mb-3x1"><span className="display">All work →</span></Link>
     </section>
   );
 }

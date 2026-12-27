@@ -6,6 +6,7 @@ export type Clip = { key: string; label: string; client: string; line: string; i
 const verbs: Record<string, string> = {
   "apt-symposium-2026": "We stage summits.",
   "pakistan-policy-film": "We put policy on camera.",
+  "ccc-policy-dialogue": "We set the table for change.",
   jhuggiwala: "We film villages.",
   "lasoona-brave": "We tell their stories.",
   "lasbela-connectivity": "We go where others don't.",
