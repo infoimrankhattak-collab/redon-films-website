@@ -315,6 +315,61 @@ export const projects: Project[] = [
     gallery: [{ src: "/images/work/sargodha/hall-wide-02.jpg", alt: "The full room during a session", w: 2400, h: 1600 }, { src: "/images/work/sargodha/group-photo.jpg", alt: "Participants and organisers together on the steps outside", w: 2400, h: 1600 }, { src: "/images/work/sargodha/participants-making-cables.jpg", alt: "Participants working on their cables", w: 1800, h: 1200 }, { src: "/images/work/sargodha/trainer-holding-router.jpg", alt: "A trainer holds up a router", w: 1800, h: 1200 }, { src: "/images/work/sargodha/group-work-laptop-04.jpg", alt: "A trainer helps a group at a laptop", w: 1800, h: 1200 }, { src: "/images/work/sargodha/workshop-notebook.jpg", alt: "A branded workshop notebook and pen", w: 1800, h: 1200 }, { src: "/images/work/sargodha/testing-cable-02.jpg", alt: "Two participants check a finished cable", w: 1800, h: 1200 }, { src: "/images/work/sargodha/shield-presentation.jpg", alt: "A commemorative shield being presented", w: 1800, h: 1200 }],
   },
   {
+    // Landing facts: Emirates media centre and Dawn, July 2018. Passenger figures differ between outlets, so none are given.
+    // TODO: golf tournament name, date, venue and pictures, from Imran or Redon's Facebook page.
+    slug: "emirates",
+    disciplines: ["A", "F"],
+    category: "Event",
+    code: "RF / 009",
+    client: "Emirates",
+    title: "A first. In every sense.",
+    name: "Emirates",
+    summary: "On the runway and in the cabin for the first Airbus A380 ever to land in Pakistan.",
+    body: [
+      "On 8 July 2018, Emirates flight EK2524 from Dubai touched down at Islamabad International Airport. It was the first time the world's largest passenger aircraft had landed in Pakistan.",
+      "Redon Films covered it from both sides of the aircraft door: trackside as it came in, and inside the cabin once it had arrived. We have also covered Emirates' golf tournament.",
+    ],
+    quote: "An arrival worth remembering.",
+    tags: ["Aviation photography", "In-cabin photography", "Event coverage", "Film"],
+    discipline: "Photography & film coverage",
+    image: "/images/work/emirates/a380-flags.jpg",
+    imageAlt: "Two pilots wave the flags of Pakistan and the UAE from the cockpit windows of an A380",
+    youtubeId: "oJtt5SnJfDg",
+    facts: [
+      { label: "Date", value: "8 July 2018" },
+      { label: "Flight", value: "EK2524, Dubai to Islamabad" },
+      { label: "Location", value: "Islamabad International Airport" },
+      { label: "Our role", value: "Trackside and in-cabin coverage" },
+    ],
+    scopeHead: { label: "The day", title: "From runway", em: "to cabin.", text: "One aircraft, one landing and no second take." },
+    scope: [
+      {
+        title: "Touchdown",
+        text: "We were beside the runway when the A380 came in over Islamabad.",
+        points: ["Trackside photography and film"],
+        photos: [{ src: "/images/work/emirates/touchdown.jpg", alt: "The Emirates A380 with its nose raised on the runway", w: 1280, h: 720 }],
+      },
+      {
+        title: "The water salute",
+        text: "Two fire engines met the aircraft with an arch of water, the traditional welcome for a first arrival.",
+        points: ["Ceremonial water cannon salute"],
+        photos: [{ src: "/images/work/emirates/water-salute-wide.jpg", alt: "Fire engines arch water over the arriving A380", w: 1280, h: 720 }, { src: "/images/work/emirates/water-salute-front.jpg", alt: "The A380 taxis towards the camera under the water salute", w: 1280, h: 720 }],
+      },
+      {
+        title: "The welcome",
+        text: "Guests and crew gathered for a ceremony that also honoured the captains of Emirates' first ever flight, Fazle Ghani and Ejaz ul Haq from Pakistan.",
+        points: ["Ceremony coverage", "Group portraits"],
+        photos: [{ src: "/images/work/emirates/ceremony.jpg", alt: "Guests, pilots and cabin crew in front of an Emirates A380 backdrop", w: 1280, h: 566 }],
+      },
+      {
+        title: "On board",
+        text: "Then we stepped inside, to photograph the cabin, the crew and the Onboard Lounge.",
+        points: ["Cabin and crew", "Onboard Lounge"],
+        photos: [{ src: "/images/work/emirates/onboard-lounge.jpg", alt: "A member of cabin crew at the Onboard Lounge bar", w: 1280, h: 720 }, { src: "/images/work/emirates/cabin.jpg", alt: "A member of cabin crew walks through the A380 cabin", w: 1280, h: 720 }],
+      },
+    ],
+  },
+  {
     slug: "lasoona-brave",
     disciplines: ["A"],
     category: "Documentary",
