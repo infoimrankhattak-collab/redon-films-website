@@ -10,7 +10,7 @@ const verbs: Record<string, string> = {
   jhuggiwala: "We film villages.",
   "lasoona-brave": "We tell their stories.",
   "lasbela-connectivity": "We go where others don't.",
-  "pta-annual-report": "We print the record.",
+  "pta-annual-report": "We design the record.",
 };
 
 export const clips: Clip[] = [
