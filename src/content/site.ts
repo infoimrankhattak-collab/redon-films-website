@@ -448,7 +448,7 @@ export const projects: Project[] = [
     disciplines: ["A", "C", "D", "F"],
     category: "Event",
     code: "RF / 015",
-    client: "Internet Society Islamabad Chapter",
+    client: "Path Finder Solutions",
     title: "An internet for everyone.",
     name: "Universal Acceptance Day 2025",
     summary: "A UA Day event on making the internet work for everyone, persons with disabilities included. We managed it from start to finish.",
