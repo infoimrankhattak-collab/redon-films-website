@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { verticals, type Vertical } from "@/content/site";
+import { DISCIPLINE } from "@/lib/sections";
 import VerticalArt from "./VerticalArt";
 
 // Project photographs for the preview, where we have one that fits the discipline better
@@ -65,6 +66,16 @@ export default function Capabilities() {
     return () => ro.disconnect();
   }, []);
 
+  // A link to one discipline, such as "In-house print" in the menu, opens it.
+  useEffect(() => {
+    const open = (e: Event) => {
+      const i = verticals.findIndex((x) => x.slug === (e as CustomEvent<string>).detail);
+      if (i >= 0) setActive(i);
+    };
+    window.addEventListener(DISCIPLINE, open);
+    return () => window.removeEventListener(DISCIPLINE, open);
+  }, []);
+
   // Arrow keys move between disciplines, as in any tab list.
   const onKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
     const last = verticals.length - 1;
@@ -104,7 +115,8 @@ export default function Capabilities() {
                   aria-selected={on} aria-controls="sv-panel" tabIndex={on ? 0 : -1}
                   className="sv-row"
                   onClick={() => setActive(i)}
-                  onMouseEnter={() => setActive(i)}
+                  // Only when the mouse itself moves, not when the page scrolls underneath it.
+                  onPointerMove={(e) => { if (!on && e.pointerType === "mouse" && (e.movementX || e.movementY)) setActive(i); }}
                   onKeyDown={(e) => onKey(e, i)}
                 >
                   <span className="sv-k">{x.key}</span>
