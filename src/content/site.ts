@@ -919,12 +919,14 @@ export const moreCredits: Credit[] = [
   { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
 ];
 
-export const menu = [
-  { n: "01", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities" },
-  { n: "02", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print" },
-  { n: "03", label: "Work", sub: "Ideas that made an impact", href: "/work" },
-  { n: "04", label: "Team", sub: "The people behind it", href: "/#team" },
-  { n: "05", label: "Contact", sub: "Bring us a real brief", href: "/contact" },
+export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
+export const menu: MenuItem[] = [
+  { n: "01", label: "Home", sub: "Back to the start", href: "/", image: "/images/work/connecting-pakistan/outdoor-session.jpg" },
+  { n: "02", label: "Media 360", sub: "Seven disciplines, one partner", href: "/#capabilities", image: "/images/work/apt/arch-corridor.jpg" },
+  { n: "03", label: "In-house print", sub: "Our Heidelberg press", href: "/#v-print", image: "/images/work/pta/stack.jpg", pos: "30% 40%" },
+  { n: "04", label: "Work", sub: "Ideas that made an impact", href: "/work", image: "/images/work/emirates/touchdown.jpg", pos: "70% 60%" },
+  { n: "05", label: "Team", sub: "The people behind it", href: "/#team", image: "/images/team/imran-k-khattak.webp" },
+  { n: "06", label: "Contact", sub: "Bring us a real brief", href: "/contact", image: "/images/work/ppf/islamabad-faisal-mosque-wide.jpg" },
 ];
 
 // THE SEVEN VERTICALS (Media 360). Service lists from Imran's brief, 19 Dec 2026.

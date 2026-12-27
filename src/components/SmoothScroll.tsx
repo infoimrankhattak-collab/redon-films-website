@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { goToSection, setLenis } from "@/lib/sections";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -14,7 +15,8 @@ export default function SmoothScroll() {
   useEffect(() => {
     document.documentElement.classList.add("js");
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const lenis = new Lenis({ lerp: 0.1, anchors: { offset: -20 } });
+    const lenis = new Lenis({ lerp: 0.1 });
+    setLenis(lenis);
     lenis.on("scroll", ScrollTrigger.update);
     const raf = (t: number) => lenis.raf(t * 1000);
     gsap.ticker.add(raf);
@@ -22,7 +24,30 @@ export default function SmoothScroll() {
     return () => {
       gsap.ticker.remove(raf);
       lenis.destroy();
+      setLenis(null);
     };
+  }, []);
+
+  // Links to a section of the page we are already on. Links from other pages are handled below, once the new page is in place.
+  useEffect(() => {
+    let stop = () => {};
+    const onClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element).closest?.("a");
+      if (!a || a.target === "_blank") return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || url.pathname !== location.pathname) return;
+      const hash = url.hash;
+      if (hash && !document.getElementById(decodeURIComponent(hash.slice(1)))) return;
+      if (!hash && url.search !== location.search) return;
+      e.preventDefault();
+      stop();
+      if (hash !== location.hash) history.pushState(null, "", url.pathname + url.search + hash);
+      stop = goToSection(hash || "#top", false);
+      if (!hash && !document.getElementById("top")) window.scrollTo(0, 0);
+    };
+    document.addEventListener("click", onClick, true);
+    return () => { stop(); document.removeEventListener("click", onClick, true); };
   }, []);
 
   // Scroll reveals, re-run on every page.
@@ -48,7 +73,8 @@ export default function SmoothScroll() {
     });
     window.scrollTo(0, 0);
     ScrollTrigger.refresh();
-    return () => ctx.revert();
+    const stop = goToSection(location.hash, true);
+    return () => { stop(); ctx.revert(); };
   }, [pathname]);
 
   return null;
