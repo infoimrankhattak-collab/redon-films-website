@@ -32,7 +32,8 @@ export default function MosaicBento() {
       <Pic p={bySlug("ix-technical-workshop")} cls="mb-2x2" />
       <Pic p={bySlug("haidri-beverages")} cls="mb-2x2" />
       <Pic p={bySlug("universal-acceptance-day-2025")} cls="mb-2x2" />
-      <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length}</span><span className="label">Recent projects in film, events and print</span></div>
+      {/* 1500+ is the total Imran gave (27 Dec 2026), not a count of the tiles here. */}
+      <div className="mb-t mb-word mb-2x1"><span className="mb-big display">1500+</span><span className="label">Recent projects in film, events and print</span></div>
       <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x1" />
