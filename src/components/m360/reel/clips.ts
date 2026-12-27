@@ -7,6 +7,7 @@ const verbs: Record<string, string> = {
   "apt-symposium-2026": "We stage summits.",
   "pakistan-policy-film": "We put policy on camera.",
   "ccc-policy-dialogue": "We set the table for change.",
+  "ccc-training-workshop": "We bring people to the table.",
   "ccc-sargodha-workshop": "We bring skills to villages.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
