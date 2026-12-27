@@ -658,7 +658,7 @@ export const projects: Project[] = [
     summary: "A short film for PAGE about Achieve, a life skills programme that put a cricket bat in the hands of girls in Islamabad.",
     body: [
       "Achieve is a life skills programme for adolescent girls, run by PAGE and King's Trust International. Bat for a Chance added cricket to it, with a three-month pilot for 50 girls at two schools in Islamabad.",
-      "Women coaches taught the game, and the sessions around it covered teamwork, resilience, leadership and confidence. The pilot ended with a six-a-side tournament between the schools.",
+      "Women coaches taught the game, led by Nida Dar, former captain of the Pakistan women's cricket team. The sessions around it covered teamwork, resilience, leadership and confidence. The pilot ended with a six-a-side tournament between the schools.",
       "Our film, \"Achieve: Empowering Girls Through Cricket\", is about the girls and the coaches who took part. We photographed the day as well.",
     ],
     tags: ["Short film", "Girls' education", "Cricket", "Photography"],
@@ -668,7 +668,8 @@ export const projects: Project[] = [
     link: { label: "Read about the programme on PAGE", href: "https://page.org.pk/bat-for-a-chance/" },
     facts: [
       { label: "Programme", value: "Achieve" },
-      { label: "Supported by", value: "Bat for a Chance" },
+      { label: "Partner", value: "King's Trust International" },
+      { label: "Funding partner", value: "Bat for a Chance" },
       { label: "Our role", value: "Film and photography" },
     ],
     scopeHead: { label: "The shoot", title: "A day", em: "on the pitch.", text: "From the welcome to the match." },
@@ -1230,7 +1231,6 @@ export const credits = [
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
   ["Pakistan Alliance for Girls Education", "Achieve: Empowering Girls Through Cricket, short film", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
-  ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["Internet Society, PTA, PITB & APNIC", "IX Technical Workshop & RPKI in Pakistan", "Event"],
@@ -1251,7 +1251,6 @@ export const showreel = {
 export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design"; /** false: counted, but not shown as a tile, so the mosaic stays full. */ tile?: boolean };
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
-  { title: "Frame design & printing", client: "UNOPS", category: "Design" },
 ];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
