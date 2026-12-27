@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { menu } from "@/content/site";
+import { menu, verticals } from "@/content/site";
 import SocialIcons from "./SocialIcons";
 
 export default function Header() {
@@ -37,13 +37,13 @@ export default function Header() {
       {open && (
         <div role="dialog" aria-modal="true" aria-label="Site menu" data-lenis-prevent
           style={{ position: "fixed", inset: 0, zIndex: 70, background: "var(--red)", color: "var(--ink)", overflowY: "auto", display: "flex", flexDirection: "column", padding: "clamp(16px, 2.6vh, 28px) var(--pad) clamp(14px, 2.2vh, 24px)", animation: "menu-in .5s cubic-bezier(.2,.7,.1,1)" }}>
-          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16, paddingBottom: "clamp(12px, 2.2vh, 24px)", borderBottom: "1px solid rgba(10,10,10,.35)" }}>
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16, margin: "calc(-1 * clamp(16px, 2.6vh, 28px)) calc(-1 * var(--pad)) 0", padding: "clamp(12px, 2vh, 20px) var(--pad)", background: "var(--ink)", color: "var(--bone)" }}>
             <Image src="/images/redon-logo.png" alt="Redon Films" width={146} height={56} style={{ height: 56, width: "auto" }} />
             <div className="label hide-sm" style={{ display: "flex", flexWrap: "wrap", gap: 32, color: "var(--bone)", letterSpacing: "0.14em" }}>
               <span>Media 360 · Ideas to impact</span><span>Islamabad / Worldwide</span>
             </div>
             <button type="button" onClick={close} aria-label="Close menu"
-              style={{ width: 56, height: 56, borderRadius: "50%", border: "1.5px solid var(--ink)", background: "transparent", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              style={{ width: 56, height: 56, borderRadius: "50%", border: "1.5px solid var(--bone)", background: "transparent", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M3 3l16 16" /><path d="M19 3L3 19" /></svg>
             </button>
           </div>
@@ -60,7 +60,7 @@ export default function Header() {
             <nav aria-label="Menu" style={{ flex: "999 1 560px", minWidth: 0, display: "flex", flexDirection: "column", borderTop: "1px solid rgba(10,10,10,.35)" }}>
               {menu.map((m, i) => (
                 <Link key={m.n} href={m.href} onClick={close} className="menu-row menu-stagger"
-                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, padding: "clamp(6px, 1.4vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)", animationDelay: `${0.12 + i * 0.06}s` }}>
+                  style={{ display: "grid", gridTemplateColumns: "64px minmax(0,1fr) auto", alignItems: "center", gap: 24, flex: "1 1 auto", padding: "clamp(6px, 1.2vh, 18px) 0", borderBottom: "1px solid rgba(10,10,10,.35)", animationDelay: `${0.12 + i * 0.06}s` }}>
                   <span style={{ fontSize: 14, letterSpacing: "0.08em" }}>{m.n}</span>
                   <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
                     <span className="menu-label" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(34px, min(7.4vw, 7.4vh), 116px)", lineHeight: 0.85, letterSpacing: "-0.01em", transition: "color .3s" }}>{m.label}</span>
@@ -72,7 +72,9 @@ export default function Header() {
             </nav>
           </div>
           <div className="label" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, marginTop: "clamp(12px, 2.6vh, 28px)", paddingTop: 16, borderTop: "1px solid rgba(10,10,10,.35)", letterSpacing: "0.14em" }}>
-            <span>Film · Communications · Design · Print · Digital · Events · Training</span><span>Redon Films © 2026</span>
+            <nav aria-label="Disciplines" style={{ display: "flex", flexWrap: "wrap", gap: "8px 20px" }}>
+              {verticals.map((v) => <Link key={v.key} href={`/#v-${v.slug}`} onClick={close} className="menu-disc">{v.short}</Link>)}
+            </nav><span>Redon Films © 2026</span>
           </div>
         </div>
       )}
