@@ -14,6 +14,7 @@ const verbs: Record<string, string> = {
   "unops-female-police": "We film the firsts.",
   "disability-policy-exchange": "We follow the journey.",
   "universal-acceptance-day-2025": "We make room for everyone.",
+  werise: "We give women the floor.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",

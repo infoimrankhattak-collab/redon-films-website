@@ -631,6 +631,75 @@ export const projects: Project[] = [
     ],
   },
   {
+    // Facts: the event's shields and backdrop, and ProPakistani's report of 17 December 2021. PTA as partner is from Imran. Nobody pictured is named.
+    // TODO: Redon's exact role, and the 5-minute event film once it is on YouTube.
+    slug: "werise",
+    disciplines: ["F"],
+    category: "Event",
+    code: "RF / 016",
+    client: "Internet Society · Pakistan Telecommunication Authority",
+    title: "Digital power, in women's hands.",
+    name: "WeRISE",
+    summary: "A day in Islamabad about the digital empowerment of women in Pakistan, with two panels, a keynote and a training for young women starting careers in technology.",
+    body: [
+      "WeRISE brought women from government, industry, start-ups and academia together at the Ramada Hotel in Islamabad on 11 December 2021. The subject was the gap between men and women online, and what it takes to close it.",
+      "One panel looked at the role of women in Pakistan's digital transformation, the other at workplaces that support them. The keynote came from the GSMA, whose figures put Pakistan's gender gap in mobile internet use at 43% at the time.",
+      "Alongside the main programme, a training called \"Empowering Young Girls To Lead Successful ICT Careers\" ran for 30 trainees.",
+    ],
+    quote: "Digital Empowerment of Women in Pakistan.",
+    tags: ["Women in technology", "Conference", "Panels", "Training"],
+    discipline: "Event",
+    image: "/images/work/werise/hero-panel-stage-wide.jpg",
+    imageAlt: "Five women on a panel under the WeRISE backdrop",
+    link: { label: "Read the report on ProPakistani", href: "https://propakistani.pk/2021/12/17/isoc-organizes-werise-to-emphasize-the-big-gender-gap-in-mobile-internet-usage/" },
+    facts: [
+      { label: "Date", value: "11 December 2021" },
+      { label: "Venue", value: "Ramada Hotel, Islamabad" },
+      { label: "Partners", value: "Internet Society, Internet Society Pakistan Islamabad Chapter, PTA" },
+    ],
+    scopeHead: { label: "The day", title: "One day,", em: "two rooms.", text: "Panels and speeches in the hall, with a training alongside." },
+    scope: [
+      {
+        title: "The stage",
+        text: "The WeRISE identity ran from the backdrop to the media wall at the back of the hall.",
+        photos: [{ src: "/images/work/werise/stage-set-before-event.jpg", alt: "The stage and WeRISE backdrop before the event", w: 1600, h: 1068 }, { src: "/images/work/werise/media-wall-and-tables.jpg", alt: "Guests at round tables in front of the WeRISE media wall", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The arrival",
+        text: "Signs in the lobby pointed the way, and guests picked up their passes at the registration desk.",
+        photos: [{ src: "/images/work/werise/registration-desk.jpg", alt: "The registration desk with lanyards and passes laid out", w: 1600, h: 1068 }, { src: "/images/work/werise/signage-lobby.jpg", alt: "WeRISE signs in the hotel lobby", w: 1600, h: 1068 }],
+      },
+      {
+        title: "The panels",
+        text: "Two panels of women leaders spoke about work, skills and access.",
+        photos: [{ src: "/images/work/werise/panel-one-angle.jpg", alt: "The first panel in discussion on stage", w: 1600, h: 1067 }, { src: "/images/work/werise/panel-two.jpg", alt: "The second panel in discussion on stage", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The training",
+        text: "Thirty trainees took part in a session on building careers in information and communication technology.",
+        photos: [{ src: "/images/work/werise/training-room-wide.jpg", alt: "The training room seen from the back", w: 1600, h: 1068 }, { src: "/images/work/werise/trainer-speaking.jpg", alt: "A trainer speaks during the session", w: 1600, h: 1067 }],
+      },
+    ],
+    results: [
+      { value: "2", label: "Panel discussions" },
+      { value: "30", label: "Trainees" },
+      { value: "1", label: "Keynote, from the GSMA" },
+    ],
+    galleryHead: { label: "From the event", title: "More from", em: "the day." },
+    gallery: [
+      { src: "/images/work/werise/speaker-at-podium-stage.jpg", alt: "A speaker at the podium beside the WeRISE backdrop", w: 1600, h: 1067 },
+      { src: "/images/work/werise/speaker-at-podium-1.jpg", alt: "A speaker at the podium", w: 1600, h: 1067 },
+      { src: "/images/work/werise/audience-wide.jpg", alt: "Guests seated across the hall", w: 1600, h: 1068 },
+      { src: "/images/work/werise/audience-comment.jpg", alt: "A guest speaks from the floor", w: 1600, h: 1067 },
+      { src: "/images/work/werise/audience-smiling.jpg", alt: "A guest smiles at one of the tables", w: 1600, h: 1067 },
+      { src: "/images/work/werise/shields-close.jpg", alt: "Glass shields for the speakers in their boxes", w: 1600, h: 1067 },
+      { src: "/images/work/werise/shield-presentation.jpg", alt: "A shield is presented on stage", w: 1600, h: 1067 },
+      { src: "/images/work/werise/panel-one-group.jpg", alt: "The first panel together on stage", w: 1600, h: 1067 },
+      { src: "/images/work/werise/panel-two-group.jpg", alt: "The second panel together on stage", w: 1600, h: 1067 },
+      { src: "/images/work/werise/group-on-stage.jpg", alt: "A group photo on stage at the close", w: 1600, h: 1067 },
+    ],
+  },
+  {
     // Facts: our old project page, the film's own credits, and MIUSA's page on the exchange (miusa.org/event/pakistanexchange). Nobody pictured is named or described by role.
     slug: "disability-policy-exchange",
     disciplines: ["A"],
