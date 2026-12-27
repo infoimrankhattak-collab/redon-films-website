@@ -33,7 +33,7 @@ export type Project = {
   quote?: string;
   tags: string[];
   discipline: string;
-  category: "Documentary" | "Event" | "Design";
+  category: "Documentary" | "Event" | "Design" | "Photography";
   image: string;
   imageAlt: string;
   youtubeId?: string;
@@ -510,6 +510,210 @@ export const projects: Project[] = [
     ],
   },
   {
+    // Photos only show what is stated: staff, awards and community visits. No bottling plant pictures were in the folder. The visits date from the clip data. Nobody pictured is named.
+    slug: "haidri-beverages",
+    disciplines: ["A"],
+    category: "Photography",
+    code: "RF / 017",
+    client: "Haidri Beverages",
+    title: "The people behind the Pepsi.",
+    name: "Haidri Beverages",
+    summary: "Portraits of the people behind Pepsi in Islamabad, along with their awards and their work in the community.",
+    body: [
+      "Haidri Beverages bottles PepsiCo drinks under franchise, from Islamabad. They asked us to photograph the people who make the company run.",
+      "We worked with small groups around the office, on the front steps and in the garden, and kept it relaxed so colleagues look the way they do on a good day. We also photographed the company's PepsiCo quality awards.",
+      "The camera then followed their community work with the Khadija Foundation, on visits to schools and local communities.",
+    ],
+    tags: ["Corporate photography", "Portraits", "Awards", "Community"],
+    discipline: "Corporate photography",
+    image: "/images/work/haidri/hero-team-on-steps.jpg",
+    imageAlt: "Four colleagues talk on the front steps of the office",
+    facts: [
+      { label: "Location", value: "Islamabad and community visits" },
+      { label: "Our role", value: "Photography" },
+    ],
+    scopeHead: { label: "The shoot", title: "People", em: "first.", text: "Teams, portraits, awards, industry and community work." },
+    scope: [
+      {
+        title: "The teams",
+        text: "Group pictures outdoors, in natural light.",
+        photos: [{ src: "/images/work/haidri/team-portrait-garden.jpg", alt: "Five colleagues in front of a green wall", w: 1600, h: 900 }, { src: "/images/work/haidri/team-talking-on-steps.jpg", alt: "Four colleagues laugh together on the steps", w: 1600, h: 900 }],
+      },
+      {
+        title: "The workday",
+        text: "Conversations in the lounge, the meeting room and the lobby.",
+        photos: [{ src: "/images/work/haidri/meeting-room-conversation.jpg", alt: "Three colleagues talk in a meeting room", w: 1600, h: 900 }, { src: "/images/work/haidri/colleagues-with-phones.jpg", alt: "Two colleagues look at a phone together", w: 1600, h: 900 }],
+      },
+      {
+        title: "The portraits",
+        text: "Individual portraits around the grounds.",
+        photos: [{ src: "/images/work/haidri/portrait-1.jpg", alt: "Portrait of a man in a checked shirt", w: 1000, h: 1778 }, { src: "/images/work/haidri/portrait-2.jpg", alt: "Portrait of a woman in a black blazer", w: 1000, h: 1778 }, { src: "/images/work/haidri/portrait-3.jpg", alt: "Portrait of a man in a striped shirt with folded arms", w: 1000, h: 1778 }],
+      },
+      {
+        title: "The awards",
+        text: "PepsiCo recognised the plant for quality, and we photographed the trophies.",
+        photos: [{ src: "/images/work/haidri/award-plant-of-the-year.jpg", alt: "The Plant of the Year trophy", w: 1600, h: 900 }, { src: "/images/work/haidri/award-caleb-bradham-gold.jpg", alt: "The Caleb Bradham Gold Award for quality excellence, 2021", w: 1600, h: 900 }],
+      },
+      {
+        title: "SW Sugar Mills",
+        text: "We also photographed SW Sugar Mills, from the lighting of the furnace to the people at work.",
+        photos: [{ src: "/images/work/haidri/sw-torch.jpg", alt: "Two men hold a burning torch at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-feeding-furnace.jpg", alt: "A worker in a hard hat reaches up to the furnace at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-boiler-lighting-wide.jpg", alt: "A torch is carried to the furnace at SW Sugar Mills", w: 1600, h: 900 }, { src: "/images/work/haidri/sw-worker-portrait.jpg", alt: "Portrait of a worker in a yellow hard hat at SW Sugar Mills", w: 1600, h: 900 }],
+      },
+      {
+        title: "The community",
+        text: "Visits with the Khadija Foundation, which works to raise awareness of hepatitis B.",
+        photos: [{ src: "/images/work/haidri/community-school-painting.jpg", alt: "Children paint with visitors in a school yard", w: 1600, h: 900 }, { src: "/images/work/haidri/community-gift-bags-team.jpg", alt: "Three men stand behind a row of Pepsi gift bags", w: 1600, h: 1067 }],
+      },
+    ],
+    galleryHead: { label: "From the shoot", title: "More from", em: "the team." },
+    gallery: [
+      { src: "/images/work/haidri/team-on-lawn.jpg", alt: "Five colleagues on the lawn", w: 1600, h: 900 },
+      { src: "/images/work/haidri/lounge-conversation.jpg", alt: "Three colleagues talk on a sofa", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-smiling.jpg", alt: "Five colleagues smile with their arms around each other", w: 1600, h: 900 },
+      { src: "/images/work/haidri/colleagues-talking.jpg", alt: "Four colleagues talk under a tree", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-garden-conversation.jpg", alt: "Colleagues in conversation in the garden", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-in-lobby.jpg", alt: "Five colleagues in the lobby", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-in-garden.jpg", alt: "Four colleagues in the garden", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-seated-entrance.jpg", alt: "Colleagues seated at the entrance", w: 1600, h: 900 },
+      { src: "/images/work/haidri/community-gathering-wide.jpg", alt: "A community gathering in front of a painted mosque", w: 1600, h: 900 },
+      { src: "/images/work/haidri/community-school-assembly.jpg", alt: "A speaker addresses a school assembly, seen from behind the pupils", w: 1600, h: 900 },
+    ],
+  },
+  {
+    // Dates and city are from the printed standees. Venue and role confirmed by Imran. Films are waiting for YouTube links.
+    slug: "ix-technical-workshop",
+    disciplines: ["F"],
+    category: "Event",
+    code: "RF / 018",
+    client: "Internet Society · PTA · PITB",
+    title: "Keeping the internet close to home.",
+    name: "IX Technical Workshop & RPKI",
+    summary: "Three days in Lahore for the engineers behind Pakistan's internet, with a technical workshop on internet exchanges and a session on routing security.",
+    body: [
+      "An internet exchange is where networks meet and pass traffic to each other directly, so local data can stay local. From 14 to 16 April 2025, network engineers came together at the Punjab Information Technology Board in Lahore to work on how these exchanges are built and run.",
+      "On 16 April the programme moved to an auditorium for a session on Resource Public Key Infrastructure, or RPKI. It lets a network prove which internet addresses it is allowed to announce, which helps stop traffic from being misdirected.",
+      "Both events were held by the Internet Society, the Pakistan Telecommunication Authority and the Punjab Information Technology Board, with APNIC and PKIX. Redon Films managed the events.",
+    ],
+    tags: ["Workshop", "Internet exchange", "Routing security", "Lahore"],
+    discipline: "Event",
+    image: "/images/work/ix-workshop/hero-workshop-wide.jpg",
+    imageAlt: "A trainer speaks to engineers around a long table of laptops",
+    facts: [
+      { label: "Date", value: "14 to 16 April 2025" },
+      { label: "Venue", value: "Punjab Information Technology Board, Lahore" },
+      { label: "Partners", value: "Internet Society, PTA, PITB, APNIC, PKIX" },
+      { label: "Our role", value: "Event management" },
+    ],
+    scopeHead: { label: "The programme", title: "Two events,", em: "one week.", text: "Hands-on work around the table, then a session in the auditorium." },
+    scope: [
+      {
+        title: "The IX workshop",
+        text: "Engineers worked through internet exchanges and peering on their own laptops, with a trainer in the room.",
+        photos: [{ src: "/images/work/ix-workshop/trainer-and-table.jpg", alt: "A trainer stands at the head of a table of participants", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/hands-on-table.jpg", alt: "Participants work on laptops along both sides of the table", w: 1600, h: 1067 }],
+      },
+      {
+        title: "RPKI in Pakistan",
+        text: "Talks on routing security, with questions from the floor.",
+        photos: [{ src: "/images/work/ix-workshop/rpki-auditorium-wide.jpg", alt: "The auditorium during the RPKI session", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/rpki-audience-question.jpg", alt: "A participant asks a question with a microphone", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The branding",
+        text: "Both events had their own standees, with printed bags for the guests.",
+        photos: [{ src: "/images/work/ix-workshop/standee.jpg", alt: "The IX Technical Workshop standee, 14 to 16 April 2025, Lahore", w: 1600, h: 2400 }, { src: "/images/work/ix-workshop/gift-bag.jpg", alt: "A white gift bag with the Internet Society and APNIC logos", w: 1600, h: 2400 }],
+      },
+      {
+        title: "The thanks",
+        text: "Shields were presented at both events.",
+        photos: [{ src: "/images/work/ix-workshop/shield-presentation.jpg", alt: "A shield is presented at the IX workshop", w: 1600, h: 1067 }, { src: "/images/work/ix-workshop/rpki-shield-presentation.jpg", alt: "A shield is presented on the auditorium stage", w: 1600, h: 1067 }],
+      },
+    ],
+    results: [
+      { value: "3", label: "Days" },
+      { value: "2", label: "Events" },
+      { value: "5", label: "Partner organisations" },
+    ],
+    galleryHead: { label: "From Lahore", title: "More from", em: "the week." },
+    gallery: [
+      { src: "/images/work/ix-workshop/group-photo-all.jpg", alt: "Everyone from the IX workshop in one group picture", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-hero-stage-wide.jpg", alt: "The auditorium stage before the RPKI session, with partner logos on screen", w: 1600, h: 900 },
+      { src: "/images/work/ix-workshop/session-wide.jpg", alt: "A slide on internet peering during a session", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/lab-presentation.jpg", alt: "A presentation at the screen", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-auditorium-speaker.jpg", alt: "A speaker faces the auditorium", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/rpki-audience.jpg", alt: "The audience in the auditorium", w: 1600, h: 900 },
+      { src: "/images/work/ix-workshop/participants-listening.jpg", alt: "Participants listen around the table", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/room-wide-day3.jpg", alt: "The workshop room seen from the end of the table", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/gift-bags-row.jpg", alt: "Rows of gift bags ready for guests", w: 1600, h: 1067 },
+      { src: "/images/work/ix-workshop/dinner-badshahi-mosque.jpg", alt: "Dinner in the evening, with the Badshahi Mosque behind", w: 1600, h: 900 },
+    ],
+  },
+  {
+    // Film title and supporter are from the title card. Programme facts are from page.org.pk/bat-for-a-chance. Players look under 18: no names, no school name, no close portraits. Film is waiting for a YouTube link.
+    slug: "bat-for-a-chance",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 019",
+    client: "Pakistan Alliance for Girls Education",
+    title: "Empowering girls through cricket.",
+    name: "Bat for a Chance",
+    summary: "A short film for PAGE about Achieve, a life skills programme that put a cricket bat in the hands of girls in Islamabad.",
+    body: [
+      "Achieve is a life skills programme for adolescent girls, run by PAGE and King's Trust International. Bat for a Chance added cricket to it, with a three-month pilot for 50 girls at two schools in Islamabad.",
+      "Women coaches taught the game, and the sessions around it covered teamwork, resilience, leadership and confidence. The pilot ended with a six-a-side tournament between the schools.",
+      "Our film, \"Achieve: Empowering Girls Through Cricket\", is about the girls and the coaches who took part. We photographed the day as well.",
+    ],
+    tags: ["Short film", "Girls' education", "Cricket", "Photography"],
+    discipline: "Documentary",
+    image: "/images/work/bat-chance/hero-coach-and-team.jpg",
+    imageAlt: "A coach with a bat talks to a line of girls in pink and green tracksuits",
+    link: { label: "Read about the programme on PAGE", href: "https://page.org.pk/bat-for-a-chance/" },
+    facts: [
+      { label: "Programme", value: "Achieve" },
+      { label: "Supported by", value: "Bat for a Chance" },
+      { label: "Our role", value: "Film and photography" },
+    ],
+    scopeHead: { label: "The shoot", title: "A day", em: "on the pitch.", text: "From the welcome to the match." },
+    scope: [
+      {
+        title: "The welcome",
+        text: "The players lined up to greet their coaches.",
+        photos: [{ src: "/images/work/bat-chance/welcome-walk.jpg", alt: "Coaches walk in between two lines of clapping players", w: 1600, h: 900 }, { src: "/images/work/bat-chance/handshakes.jpg", alt: "A coach shakes hands along the line of players", w: 1600, h: 900 }],
+      },
+      {
+        title: "The coaching",
+        text: "Grip, stance and shots, shown first and then tried.",
+        photos: [{ src: "/images/work/bat-chance/coach-shows-shot.jpg", alt: "A coach demonstrates a shot to the group", w: 1600, h: 900 }, { src: "/images/work/bat-chance/coach-shows-grip.jpg", alt: "A coach shows how to hold the bat", w: 1600, h: 900 }],
+      },
+      {
+        title: "The match",
+        text: "Two teams played while the rest of the school watched from the steps.",
+        photos: [{ src: "/images/work/bat-chance/batting-2.jpg", alt: "A player in pink swings at the ball", w: 1600, h: 900 }, { src: "/images/work/bat-chance/bowling-2.jpg", alt: "A bowler in mid delivery with the school watching", w: 1600, h: 900 }],
+      },
+      {
+        title: "The film",
+        text: "The opening title of the finished film.",
+        photos: [{ src: "/images/work/bat-chance/film-title-card.jpg", alt: "The film title card, Achieve, Empowering Girls Through Cricket", w: 1600, h: 900 }],
+      },
+    ],
+    results: [
+      { value: "50", label: "Girls in the pilot" },
+      { value: "2", label: "Schools in Islamabad" },
+      { value: "3", label: "Months" },
+    ],
+    galleryHead: { label: "From the shoot", title: "More from", em: "the pitch." },
+    gallery: [
+      { src: "/images/work/bat-chance/group-photo-all.jpg", alt: "Players and coaches in one group picture", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/match-with-crowd.jpg", alt: "The match with pupils watching from the steps", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/batting-1.jpg", alt: "A player hits the ball", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/bowling-1.jpg", alt: "A bowler in green runs in", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coaching-circle-wide.jpg", alt: "Players gather around the coaches", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coach-from-behind-team.jpg", alt: "The coach seen over the heads of the players", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/team-talk.jpg", alt: "A team talk, seen from behind", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/stumps-detail.jpg", alt: "Three stumps in focus with players behind", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/batter-walking-in.jpg", alt: "A batter walks in to the crease", w: 1600, h: 900 },
+      { src: "/images/work/bat-chance/coach-with-ball.jpg", alt: "A coach demonstrates with the ball", w: 1600, h: 900 },
+    ],
+  },
+  {
     // Facts: the UNOPS story and film. UNOPS credits no photographer or film crew, and Redon's exact role is still to come from Imran. Nobody pictured is named.
     slug: "unops-pakistan-floods",
     disciplines: ["A"],
@@ -644,7 +848,7 @@ export const projects: Project[] = [
     body: [
       "WeRISE brought women from government, industry, start-ups and academia together at the Ramada Hotel in Islamabad on 11 December 2021. The subject was the gap between men and women online, and what it takes to close it.",
       "One panel looked at the role of women in Pakistan's digital transformation, the other at workplaces that support them. The keynote came from the GSMA, whose figures put Pakistan's gender gap in mobile internet use at 43% at the time.",
-      "Alongside the main programme, a training called \"Empowering Young Girls To Lead Successful ICT Careers\" ran for 30 trainees.",
+      "Alongside the main programme, a training called \"Empowering Young Girls To Lead Successful ICT Careers\" ran for 30 trainees. Redon Films managed the event.",
     ],
     quote: "Digital Empowerment of Women in Pakistan.",
     tags: ["Women in technology", "Conference", "Panels", "Training"],
@@ -656,6 +860,7 @@ export const projects: Project[] = [
       { label: "Date", value: "11 December 2021" },
       { label: "Venue", value: "Ramada Hotel, Islamabad" },
       { label: "Partners", value: "Internet Society, Internet Society Pakistan Islamabad Chapter, PTA" },
+      { label: "Our role", value: "Event management" },
     ],
     scopeHead: { label: "The day", title: "One day,", em: "two rooms.", text: "Panels and speeches in the hall, with a training alongside." },
     scope: [
@@ -1023,14 +1228,13 @@ export const credits = [
   ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
   ["Universal Service Fund", "14th August celebration, two-day event & production", "Event"],
   ["Universal Service Fund", "CCC Forum at Serena Hotel, Islamabad", "Event"],
-  ["PAGE", "Sports documentary production", "Films"],
+  ["Pakistan Alliance for Girls Education", "Achieve: Empowering Girls Through Cricket, short film", "Films"],
   ["Internet Society & PTA", "CCC workshop", "Event"],
   ["UNOPS", "Frame design & printing", "Design"],
   ["Pathfinder", "Universal Acceptance Day workshop", "Event"],
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["NPO", "Documentary production", "Films"],
-  ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
-  ["International Rescue Committee", "Production partnership", "Films"],
+  ["Internet Society, PTA, PITB & APNIC", "IX Technical Workshop & RPKI in Pakistan", "Event"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
@@ -1048,11 +1252,8 @@ export const showreel = {
 export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design"; /** false: counted, but not shown as a tile, so the mosaic stays full. */ tile?: boolean };
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
-  { title: "Sports documentary", client: "PAGE", category: "Film" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Documentary production", client: "NPO", category: "Film" },
-  { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
-  { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
 ];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
