@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects, verticals } from "@/content/site";
 import ProjectHero from "@/components/m360/ProjectHero";
+import PhotoBlock from "@/components/m360/PhotoBlock";
 import FilmPlayer from "@/components/m360/FilmPlayer";
 
 export function generateStaticParams() {
@@ -67,18 +68,14 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
           </div>
           <ol className="pp-steps">
             {p.scope.map((st, n) => (
-              <li key={st.title} className={`pp-step${st.photos.length > 1 ? " has-two" : ""}`}>
+              <li key={st.title} className="pp-step">
                 <div className="pp-step-txt" data-reveal>
                   <span className="pp-step-n display">{String(n + 1).padStart(2, "0")}</span>
                   <h3 className="display">{st.title}</h3>
                   <p>{st.text}</p>
                   {st.points && <ul>{st.points.map((t) => <li key={t}>{t}</li>)}</ul>}
                 </div>
-                <div className="pp-step-pics">
-                  {st.photos.map((ph) => (
-                    <figure key={ph.src}><Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(max-width: 900px) 100vw, 40vw" /></figure>
-                  ))}
-                </div>
+                <PhotoBlock photos={st.photos} stack />
               </li>
             ))}
           </ol>
@@ -97,11 +94,7 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
             <span className="label" style={{ color: "var(--red)" }}>{p.galleryHead?.label ?? "From the event"}</span>
             <h2 id="pp-g" className="h2">{p.galleryHead?.title ?? "More from"} <em>{p.galleryHead?.em ?? "the days."}</em></h2>
           </div>
-          <ul>
-            {p.gallery.map((g) => (
-              <li key={g.src}><Image src={g.src} alt={g.alt} width={g.w} height={g.h} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></li>
-            ))}
-          </ul>
+          <PhotoBlock photos={p.gallery} />
         </section>
       )}
 

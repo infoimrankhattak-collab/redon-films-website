@@ -4,8 +4,14 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { verticals, type Project } from "@/content/site";
 
-// Layout rhythm: one cinematic full-width piece, then asymmetric pairs.
+// Layout rhythm: one cinematic full-width piece, then pairs of equal height.
 const shapes = ["wide", "l", "r", "r2", "l2"] as const;
+
+// A project left alone on the last row takes the full width, so the page never ends half empty.
+const shapeOf = (i: number, n: number) => {
+  const shape = shapes[i % shapes.length];
+  return i === n - 1 && (shape === "l" || shape === "r2") ? "wide" : shape;
+};
 
 const short = (k: string) => verticals.find((v) => v.key === k)?.short ?? k;
 
@@ -81,7 +87,7 @@ export default function WorkShowcase({ projects, limit }: { projects: Project[];
         ))}
       </div>
       <div className="ws-grid" key={filter}>
-        {list.map((p, i) => <Card key={p.slug} p={p} i={i} shape={shapes[i % shapes.length]} />)}
+        {list.map((p, i) => <Card key={p.slug} p={p} i={i} shape={shapeOf(i, list.length)} />)}
       </div>
     </div>
   );
