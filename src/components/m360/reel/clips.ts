@@ -10,6 +10,8 @@ const verbs: Record<string, string> = {
   "ccc-training-workshop": "We bring people to the table.",
   "ccc-sargodha-workshop": "We bring skills to villages.",
   "pakistan-peering-roadshow": "We connect the connectors.",
+  "unops-pakistan-floods": "We go where the water is.",
+  "unops-female-police": "We film the firsts.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",
