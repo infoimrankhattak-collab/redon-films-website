@@ -37,6 +37,8 @@ export type Project = {
   image: string;
   imageAlt: string;
   youtubeId?: string;
+  /** An unlisted Vimeo film: the hash is the h= part of its link, and it won't play without it. */
+  vimeo?: { id: string; hash: string; poster?: string };
   /** A film we host ourselves, when it isn't on YouTube. */
   video?: { src: string; poster: string };
   /** Photos from the event itself, shown as a gallery on the project page. */
@@ -436,6 +438,125 @@ export const projects: Project[] = [
     ],
     galleryHead: { label: "From the event", title: "More from", em: "the day." },
     gallery: [{ src: "/images/work/peering-roadshow/group-photo.jpg", alt: "Speakers, guests and organisers together in the hall", w: 2400, h: 896 }, { src: "/images/work/peering-roadshow/hall-wide-03.jpg", alt: "The hall seen from the back during a talk", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/audience-01.jpg", alt: "Guests listening in the front row", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-03.jpg", alt: "A speaker in front of the event backdrop", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-02.jpg", alt: "A speaker presents the way forward", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/hall-wide-02.jpg", alt: "A talk seen from the side of the hall", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-01.jpg", alt: "A speaker on stage with a microphone", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/branded-bottle.jpg", alt: "A branded bottle beside flowers", w: 1200, h: 1800 }, { src: "/images/work/peering-roadshow/panel-side.jpg", alt: "The panel seen from the side of the stage", w: 1800, h: 1200 }],
+  },
+  {
+    // Facts: the UNOPS story and film. UNOPS credits no photographer or film crew, and Redon's exact role is still to come from Imran. Nobody pictured is named.
+    slug: "unops-pakistan-floods",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 012",
+    client: "UNOPS",
+    title: "When the water stayed.",
+    name: "Pakistan Floods",
+    summary: "The families of Sindh after the 2022 floods, living in tents beside the water that took their homes, and the relief that reached them.",
+    body: [
+      "In 2022, floods covered a third of Pakistan. More than 1,700 people lost their lives and 33 million were affected. In Sindh, whole villages moved to the embankments and waited for the water to go down.",
+      "The film and photographs tell that story through the people who lived it: a grandfather who left his house at dawn with the water five feet deep, a mother raising her children in a tent, and children whose schools had closed.",
+      "With World Bank funding of over $7 million, UNOPS set out to procure 3 million mosquito nets and 1 million tents, working in partnership with the Sindh government.",
+    ],
+    tags: ["Documentary film", "Humanitarian story", "Sindh", "UNOPS"],
+    discipline: "Film & photo story",
+    image: "/images/work/unops-floods/canal-tents-wide.jpg",
+    imageAlt: "Tents line the bank of a flooded canal in Sindh",
+    vimeo: { id: "793313255", hash: "1b591d040b", poster: "/images/work/unops-floods/film-flooded-road-aerial.jpg" },
+    link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/a-difficult-lesson-from-the-pakistan-floods" },
+    facts: [
+      { label: "Floods", value: "2022" },
+      { label: "Location", value: "Shahdadkot, Sindh" },
+      { label: "Funded by", value: "World Bank" },
+      { label: "Partner", value: "Government of Sindh" },
+    ],
+    scopeHead: { label: "The story", title: "Life beside", em: "the water.", text: "What the floods left behind, and how families carried on." },
+    scope: [
+      {
+        title: "The water",
+        text: "Months after the rain, fields and roads were still under water. In August 2022, rainfall in Sindh was more than 726% above average.",
+        photos: [{ src: "/images/work/unops-floods/man-green-cardigan-water.jpg", alt: "A man in a green cardigan sits beside floodwater that reaches the horizon", w: 1600, h: 1068 }],
+      },
+      {
+        title: "The camps",
+        text: "Families set up home on the only dry ground left, the raised banks of the canals.",
+        photos: [{ src: "/images/work/unops-floods/tents-on-embankment.jpg", alt: "Tents on a raised canal bank above the water", w: 1600, h: 1068 }, { src: "/images/work/unops-floods/woman-camp-bed.jpg", alt: "A woman works at a rope bed outside the tents", w: 1600, h: 1068 }],
+      },
+      {
+        title: "The children",
+        text: "The floods washed away 27,000 schools. For many children, lessons gave way to daily chores.",
+        photos: [{ src: "/images/work/unops-floods/girls-at-camp.jpg", alt: "Girls stand together at the camp, one holding a baby", w: 1600, h: 1068 }, { src: "/images/work/unops-floods/boy-carrying-water.jpg", alt: "A boy carries a large water container past the canal", w: 1600, h: 1068 }],
+      },
+    ],
+    results: [
+      { value: "33M", label: "People affected by the 2022 floods" },
+      { value: "27,000", label: "Tents delivered when UNOPS published" },
+      { value: "2.2M", label: "Mosquito nets delivered when UNOPS published" },
+    ],
+    galleryHead: { label: "From the field", title: "More from", em: "Sindh." },
+    gallery: [
+      { src: "/images/work/unops-floods/person-in-water.jpg", alt: "A person bends down in shallow floodwater", w: 1600, h: 1068 },
+      { src: "/images/work/unops-floods/woman-washing-pots.jpg", alt: "A woman washes pots outdoors with children beside her", w: 1600, h: 1068 },
+      { src: "/images/work/unops-floods/film-man-at-floodwater.jpg", alt: "A man looks out over the flooded land", w: 1600, h: 900 },
+      { src: "/images/work/unops-floods/children-in-shelter.jpg", alt: "Three children sit inside a reed shelter", w: 1600, h: 1068 },
+      { src: "/images/work/unops-floods/boy-by-floodwater.jpg", alt: "A boy in white stands by a tree at the edge of the floodwater", w: 1600, h: 900 },
+    ],
+  },
+  {
+    // Facts: the UNOPS story (26 April 2022) and film. Redon's exact role is still to come from Imran. Nobody pictured is named.
+    slug: "unops-female-police",
+    disciplines: ["A"],
+    category: "Documentary",
+    code: "RF / 013",
+    client: "UNOPS",
+    title: "Room to serve.",
+    name: "Women in Policing",
+    summary: "The women training to join Pakistan's police, and the new dormitories that make it easier for them to stay.",
+    body: [
+      "When UNOPS published this story in 2022, women made up less than 2% of Pakistan's police. Social norms were the main reason, but poor facilities at training colleges also kept recruits away.",
+      "The film and photographs follow trainees through drill, class and dormitory life at colleges in Sheikhupura and Shahdadpur, almost 1,000 kilometres apart.",
+      "UNOPS set out to build four new women's dormitories at three colleges in Punjab and Sindh. The recruits helped shape the design, which added a family daycare area, study rooms and laundry rooms.",
+    ],
+    tags: ["Documentary film", "Gender equality", "Rule of law", "UNOPS"],
+    discipline: "Film & photo story",
+    image: "/images/work/unops-police/hero-drill.jpg",
+    imageAlt: "Women police trainees in berets during drill on the parade ground",
+    vimeo: { id: "704040968", hash: "749bb778bb", poster: "/images/work/unops-police/film-parade-salute.jpg" },
+    link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/breaking-down-barriers-for-female-police-officers" },
+    facts: [
+      { label: "Published", value: "26 April 2022" },
+      { label: "Location", value: "Sheikhupura, Punjab and Shahdadpur, Sindh" },
+      { label: "Funded by", value: "U.S. Department of State, INL" },
+      { label: "Programme", value: "Infrastructure for the Enhancement of Gender Equality and Rule of Law" },
+    ],
+    scopeHead: { label: "The story", title: "From drill", em: "to dormitory.", text: "A day with the recruits, and the building made for them." },
+    scope: [
+      {
+        title: "The training",
+        text: "Recruits run, march and learn the tools of the job, from the parade ground to the speed camera.",
+        photos: [{ src: "/images/work/unops-police/trainees-running.jpg", alt: "Women trainees run together under the trees", w: 1600, h: 800 }, { src: "/images/work/unops-police/speed-camera-training.jpg", alt: "Trainees learn to use a speed camera on a tripod", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The barrier",
+        text: "Trainees spoke openly about crowded rooms, extreme heat and poor washrooms.",
+        photos: [{ src: "/images/work/unops-police/trainees-berets.jpg", alt: "Trainees put on their berets in a shared dormitory", w: 1600, h: 1067 }],
+      },
+      {
+        title: "The new building",
+        text: "The Sheikhupura college was first in line. The new facility is built for the region's heat and to withstand earthquakes.",
+        photos: [{ src: "/images/work/unops-police/trainees-new-building-visit.jpg", alt: "Trainees are shown around the new building", w: 1600, h: 1067 }, { src: "/images/work/unops-police/new-building-corridor.jpg", alt: "A worker in a hard hat walks through the new building", w: 1600, h: 1067 }],
+      },
+    ],
+    results: [
+      { value: "4", label: "New women's dormitories planned" },
+      { value: "3", label: "Training colleges in Punjab and Sindh" },
+      { value: "$3M", label: "Project budget" },
+    ],
+    galleryHead: { label: "From the colleges", title: "More from", em: "the parade ground." },
+    gallery: [
+      { src: "/images/work/unops-police/header-trainees-focus-front.jpg", alt: "A trainee in a black beret and mask looks ahead during drill", w: 2400, h: 1167 },
+      { src: "/images/work/unops-police/header-marching-1.jpg", alt: "Trainees march in step", w: 1600, h: 900 },
+      { src: "/images/work/unops-police/film-group-line-up.jpg", alt: "A row of trainees in uniform", w: 1200, h: 675 },
+      { src: "/images/work/unops-police/film-trainees-walking-campus.jpg", alt: "Trainees walk across the campus carrying folders", w: 1400, h: 788 },
+      { src: "/images/work/unops-police/film-driving-training.jpg", alt: "A trainee at the wheel during a driving lesson", w: 1400, h: 788 },
+      { src: "/images/work/unops-police/old-dormitory.jpg", alt: "Trainees get ready in a shared dormitory", w: 900, h: 900 },
+    ],
   },
   {
     // Landing facts: Emirates media centre and Dawn, July 2018. Passenger figures differ between outlets, so none are given.
