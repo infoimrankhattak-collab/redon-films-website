@@ -29,7 +29,7 @@ function Txt({ c, n }: { c: Credit; n: number }) {
 }
 
 export default function MosaicBento() {
-  const t = credits.map((c, i) => <Txt key={c.title} c={c} n={i + projects.length + 1} />);
+  const t = credits.filter((c) => c.tile !== false).map((c, i) => <Txt key={c.title} c={c} n={i + projects.length + 1} />);
   return (
     <section className="mb" aria-label="Selected work">
       <Pic p={bySlug("apt-symposium-2026")} cls="mb-2x2" />
@@ -47,12 +47,11 @@ export default function MosaicBento() {
       <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
       {t[3]}
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
-      {t[4]}
+      <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x1" />
       <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
-      {t[5]}
       <Pic p={bySlug("emirates")} cls="mb-2x2" />
       <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x2" />
-      {t[6]}{t[7]}
+      {t[4]}{t[5]}
       <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
     </section>
   );

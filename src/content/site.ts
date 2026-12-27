@@ -381,6 +381,63 @@ export const projects: Project[] = [
     gallery: [{ src: "/images/work/sargodha/hall-wide-02.jpg", alt: "The full room during a session", w: 2400, h: 1600 }, { src: "/images/work/sargodha/group-photo.jpg", alt: "Participants and organisers together on the steps outside", w: 2400, h: 1600 }, { src: "/images/work/sargodha/participants-making-cables.jpg", alt: "Participants working on their cables", w: 1800, h: 1200 }, { src: "/images/work/sargodha/trainer-holding-router.jpg", alt: "A trainer holds up a router", w: 1800, h: 1200 }, { src: "/images/work/sargodha/group-work-laptop-04.jpg", alt: "A trainer helps a group at a laptop", w: 1800, h: 1200 }, { src: "/images/work/sargodha/workshop-notebook.jpg", alt: "A branded workshop notebook and pen", w: 1800, h: 1200 }, { src: "/images/work/sargodha/testing-cable-02.jpg", alt: "Two participants check a finished cable", w: 1800, h: 1200 }, { src: "/images/work/sargodha/shield-presentation.jpg", alt: "A commemorative shield being presented", w: 1800, h: 1200 }],
   },
   {
+    // Title, date, venue and logos as printed on the backdrop ("Pakistan Peering Community Roadshow"). Role from Imran. Purpose of the
+    // roadshows: internetsociety.org/events/peering-roadshows. Nobody pictured is named. TODO: promo film, when Imran sends the link.
+    slug: "pakistan-peering-roadshow",
+    disciplines: ["F", "C", "A"],
+    category: "Event",
+    code: "RF / 011",
+    client: "Internet Society · PTA · Nayatel",
+    title: "Pakistan Peering Roadshow",
+    name: "Pakistan Peering Roadshow",
+    summary: "A day for the people who run Pakistan's networks, at the Ramada Hotel, Islamabad. We handled everything, from the stage to the shields.",
+    body: [
+      "When networks connect to each other directly, the internet gets faster, cheaper and more reliable for everyone. That is called peering, and it depends on people knowing and trusting each other as much as on cables.",
+      "On 20 February 2025, the Pakistan Peering Community Roadshow brought that community into one hall, with the Internet Society, the Pakistan Telecommunication Authority and Nayatel. Redon Films took care of the whole event: the look, the stage, the hall, the running of the day and the coverage.",
+    ],
+    quote: "Better connections start with people in a room.",
+    tags: ["Event management", "Event identity", "Stage & backdrop", "Shields & branding", "Photography", "Promo film"],
+    discipline: "Event management, start to finish",
+    image: "/images/work/peering-roadshow/hall-wide-01.jpg",
+    imageAlt: "A speaker walks among the guests at the Pakistan Peering Roadshow in Islamabad",
+    facts: [
+      { label: "Date", value: "20 February 2025" },
+      { label: "Venue", value: "Ramada Hotel, Islamabad" },
+      { label: "Partners", value: "Internet Society, PTA and Nayatel" },
+      { label: "Our role", value: "Everything, from design to coverage" },
+    ],
+    link: { label: "About the Internet Society's Peering Roadshows", href: "https://www.internetsociety.org/events/peering-roadshows/" },
+    scopeHead: { label: "Start to finish", title: "How the day", em: "came together.", text: "One look and one team, from an empty stage to a full hall." },
+    scope: [
+      {
+        title: "The stage",
+        text: "A glowing curve of the Earth, crossed by lines of connection, set the theme. It filled the backdrop and carried on to the standees.",
+        points: ["Event identity", "Stage and backdrop"],
+        photos: [{ src: "/images/work/peering-roadshow/backdrop-title.jpg", alt: "The event backdrop with its title, date and venue", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/stage-wide.jpg", alt: "The finished stage before guests arrived", w: 1800, h: 1200 }],
+      },
+      {
+        title: "The details",
+        text: "Guests were welcomed at a branded registration desk, and engraved shields were ready for the close.",
+        points: ["Registration desk and standees", "Commemorative shields"],
+        photos: [{ src: "/images/work/peering-roadshow/registration-desk.jpg", alt: "The registration desk with branded standees", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/shields.jpg", alt: "Commemorative shields lined up on a table", w: 1800, h: 1200 }],
+      },
+      {
+        title: "The talks",
+        text: "Speakers used the podium, the floor and the big screen to show where Pakistan's networks stand and where they could go next.",
+        points: ["Podium, screen and sound", "Talks and presentations"],
+        photos: [{ src: "/images/work/peering-roadshow/speaker-podium-01.jpg", alt: "A speaker at the podium beside the event backdrop", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/screen-presentation.jpg", alt: "A speaker points out a chart on the screen", w: 1800, h: 1200 }],
+      },
+      {
+        title: "The conversation",
+        text: "A panel took the stage, and the audience joined in with questions from the floor.",
+        points: ["Panel discussion", "Questions from the audience"],
+        photos: [{ src: "/images/work/peering-roadshow/panel-front.jpg", alt: "Four panellists on stage in front of the backdrop", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/audience-question.jpg", alt: "A guest asks a question from the floor", w: 1800, h: 1200 }],
+      },
+    ],
+    galleryHead: { label: "From the event", title: "More from", em: "the day." },
+    gallery: [{ src: "/images/work/peering-roadshow/group-photo.jpg", alt: "Speakers, guests and organisers together in the hall", w: 2400, h: 896 }, { src: "/images/work/peering-roadshow/hall-wide-03.jpg", alt: "The hall seen from the back during a talk", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/audience-01.jpg", alt: "Guests listening in the front row", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-03.jpg", alt: "A speaker in front of the event backdrop", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-02.jpg", alt: "A speaker presents the way forward", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/hall-wide-02.jpg", alt: "A talk seen from the side of the hall", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/speaker-01.jpg", alt: "A speaker on stage with a microphone", w: 1800, h: 1200 }, { src: "/images/work/peering-roadshow/branded-bottle.jpg", alt: "A branded bottle beside flowers", w: 1200, h: 1800 }, { src: "/images/work/peering-roadshow/panel-side.jpg", alt: "The panel seen from the side of the stage", w: 1800, h: 1200 }],
+  },
+  {
     // Landing facts: Emirates media centre and Dawn, July 2018. Passenger figures differ between outlets, so none are given.
     // TODO: golf tournament name, date and venue, from Imran. Nobody pictured is named.
     slug: "emirates",
@@ -653,14 +710,13 @@ export const showreel = {
 };
 
 // Other recent credits from the current site, shown as text tiles until we have photos.
-export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design" };
+export type Credit = { title: string; client: string; category: "Film" | "Event" | "Design"; /** false: counted, but not shown as a tile, so the mosaic stays full. */ tile?: boolean };
 export const moreCredits: Credit[] = [
   { title: "14th August celebration", client: "Universal Service Fund", category: "Event" },
   { title: "Sports documentary", client: "PAGE", category: "Film" },
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Universal Acceptance Day workshop", client: "Pathfinder", category: "Event" },
-  { title: "Peering Community Roadshow & promo film", client: "Internet Society", category: "Event" },
-  { title: "Documentary production", client: "NPO", category: "Film" },
+  { title: "Documentary production", client: "NPO", category: "Film", tile: false },
   { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
   { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
 ];
