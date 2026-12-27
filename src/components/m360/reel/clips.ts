@@ -9,6 +9,7 @@ const verbs: Record<string, string> = {
   "ccc-policy-dialogue": "We set the table for change.",
   "ccc-training-workshop": "We bring people to the table.",
   "ccc-sargodha-workshop": "We bring skills to villages.",
+  "pakistan-peering-roadshow": "We connect the connectors.",
   emirates: "We catch the landing.",
   "lasoona-brave": "We tell their stories.",
   "connecting-pakistan": "We go where others don't.",
