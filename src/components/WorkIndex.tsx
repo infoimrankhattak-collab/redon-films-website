@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Project } from "@/content/site";
 
-const filters = ["All", "Documentary", "Event", "Design"] as const;
+const filters = ["All", "Documentary", "Event", "Design", "Photography"] as const;
 type Filter = (typeof filters)[number];
 
 export default function WorkIndex({ projects }: { projects: Project[] }) {

@@ -33,7 +33,7 @@ export type Project = {
   quote?: string;
   tags: string[];
   discipline: string;
-  category: "Documentary" | "Event" | "Design";
+  category: "Documentary" | "Event" | "Design" | "Photography";
   image: string;
   imageAlt: string;
   youtubeId?: string;
@@ -507,6 +507,71 @@ export const projects: Project[] = [
       { src: "/images/work/ua-day/shield-presentation.jpg", alt: "A commemorative shield is presented", w: 1200, h: 800 },
       { src: "/images/work/ua-day/women-group-with-standees.jpg", alt: "A group photo between the event standees", w: 1600, h: 1067 },
       { src: "/images/work/ua-day/group-indoors.jpg", alt: "A group photo in front of the stage", w: 1600, h: 1067 },
+    ],
+  },
+  {
+    // Photos only show what is stated: staff, awards and community visits. No bottling plant pictures were in the folder. The visits date from the clip data. Nobody pictured is named.
+    slug: "haidri-beverages",
+    disciplines: ["A"],
+    category: "Photography",
+    code: "RF / 017",
+    client: "Haidri Beverages",
+    title: "The people behind the Pepsi.",
+    name: "Haidri Beverages",
+    summary: "Portraits of the people behind Pepsi in Islamabad, along with their awards and their work in the community.",
+    body: [
+      "Haidri Beverages bottles PepsiCo drinks under franchise, from Islamabad. They asked us to photograph the people who make the company run.",
+      "We worked with small groups around the office, on the front steps and in the garden, and kept it relaxed so colleagues look the way they do on a good day. We also photographed the company's PepsiCo quality awards.",
+      "The camera then followed their community work with the Khadija Foundation, on visits to schools and local communities.",
+    ],
+    tags: ["Corporate photography", "Portraits", "Awards", "Community"],
+    discipline: "Corporate photography",
+    image: "/images/work/haidri/hero-team-on-steps.jpg",
+    imageAlt: "Four colleagues talk on the front steps of the office",
+    facts: [
+      { label: "Location", value: "Islamabad and community visits" },
+      { label: "Our role", value: "Photography" },
+    ],
+    scopeHead: { label: "The shoot", title: "People", em: "first.", text: "Teams, portraits, awards and community work." },
+    scope: [
+      {
+        title: "The teams",
+        text: "Group pictures outdoors, in natural light.",
+        photos: [{ src: "/images/work/haidri/team-portrait-garden.jpg", alt: "Five colleagues in front of a green wall", w: 1600, h: 900 }, { src: "/images/work/haidri/team-talking-on-steps.jpg", alt: "Four colleagues laugh together on the steps", w: 1600, h: 900 }],
+      },
+      {
+        title: "The workday",
+        text: "Conversations in the lounge, the meeting room and the lobby.",
+        photos: [{ src: "/images/work/haidri/meeting-room-conversation.jpg", alt: "Three colleagues talk in a meeting room", w: 1600, h: 900 }, { src: "/images/work/haidri/colleagues-with-phones.jpg", alt: "Two colleagues look at a phone together", w: 1600, h: 900 }],
+      },
+      {
+        title: "The portraits",
+        text: "Individual portraits around the grounds.",
+        photos: [{ src: "/images/work/haidri/portrait-1.jpg", alt: "Portrait of a man in a checked shirt", w: 1000, h: 1778 }, { src: "/images/work/haidri/portrait-2.jpg", alt: "Portrait of a woman in a black blazer", w: 1000, h: 1778 }, { src: "/images/work/haidri/portrait-3.jpg", alt: "Portrait of a man in a striped shirt with folded arms", w: 1000, h: 1778 }],
+      },
+      {
+        title: "The awards",
+        text: "PepsiCo recognised the plant for quality, and we photographed the trophies.",
+        photos: [{ src: "/images/work/haidri/award-plant-of-the-year.jpg", alt: "The Plant of the Year trophy", w: 1600, h: 900 }, { src: "/images/work/haidri/award-caleb-bradham-gold.jpg", alt: "The Caleb Bradham Gold Award for quality excellence, 2021", w: 1600, h: 900 }],
+      },
+      {
+        title: "The community",
+        text: "Visits with the Khadija Foundation, which works to raise awareness of hepatitis B.",
+        photos: [{ src: "/images/work/haidri/community-school-painting.jpg", alt: "Children paint with visitors in a school yard", w: 1600, h: 900 }, { src: "/images/work/haidri/community-gift-bags-team.jpg", alt: "Three men stand behind a row of Pepsi gift bags", w: 1600, h: 1067 }],
+      },
+    ],
+    galleryHead: { label: "From the shoot", title: "More from", em: "the team." },
+    gallery: [
+      { src: "/images/work/haidri/team-on-lawn.jpg", alt: "Five colleagues on the lawn", w: 1600, h: 900 },
+      { src: "/images/work/haidri/lounge-conversation.jpg", alt: "Three colleagues talk on a sofa", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-smiling.jpg", alt: "Five colleagues smile with their arms around each other", w: 1600, h: 900 },
+      { src: "/images/work/haidri/colleagues-talking.jpg", alt: "Four colleagues talk under a tree", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-garden-conversation.jpg", alt: "Colleagues in conversation in the garden", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-in-lobby.jpg", alt: "Five colleagues in the lobby", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-in-garden.jpg", alt: "Four colleagues in the garden", w: 1600, h: 900 },
+      { src: "/images/work/haidri/team-seated-entrance.jpg", alt: "Colleagues seated at the entrance", w: 1600, h: 900 },
+      { src: "/images/work/haidri/community-gathering-wide.jpg", alt: "A community gathering in front of a painted mosque", w: 1600, h: 900 },
+      { src: "/images/work/haidri/community-school-assembly.jpg", alt: "A speaker addresses a school assembly, seen from behind the pupils", w: 1600, h: 900 },
     ],
   },
   {
@@ -1030,7 +1095,6 @@ export const credits = [
   ["Internet Society", "Pakistan Peering Community Roadshow & promo film", "Event"],
   ["NPO", "Documentary production", "Films"],
   ["Internet Society, PTA, PITB & APNIC", "IX technical training", "Event"],
-  ["International Rescue Committee", "Production partnership", "Films"],
   ["USF × Asia-Pacific Telecommunity", "Three-day event at Serena Hotel", "Event"],
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
@@ -1052,7 +1116,6 @@ export const moreCredits: Credit[] = [
   { title: "Frame design & printing", client: "UNOPS", category: "Design" },
   { title: "Documentary production", client: "NPO", category: "Film" },
   { title: "IX technical training", client: "Internet Society, PTA, PITB & APNIC", category: "Event" },
-  { title: "Production partnership", client: "International Rescue Committee", category: "Film" },
 ];
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
