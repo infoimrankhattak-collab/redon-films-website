@@ -23,7 +23,7 @@ export default function ProjectHero({ image, alt, client, title, code }: { image
       <div className="ph-img"><Image src={image} alt={alt} fill priority sizes="100vw" style={{ objectFit: "cover" }} /></div>
       <span className="ph-shade" aria-hidden="true" />
       <div className="ph-text">
-        <span className="label">{code} · {client}</span>
+        <span className="label"><b>{code}</b>{client}</span>
         <h1 className="ph-title display">{title}</h1>
       </div>
       <span className="ph-scroll label" aria-hidden="true">Scroll</span>
