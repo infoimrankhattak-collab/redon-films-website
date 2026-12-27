@@ -22,7 +22,7 @@ const rows: Shot[][] = [
   [
     ["unops-female-police", "unops-police/film-driving-training"], ["universal-acceptance-day-2025", "ua-day/audience-from-stage"], ["disability-policy-exchange", "disability-exchange/office-group"], ["haidri-beverages", "haidri/sw-feeding-furnace"],
     ["ccc-policy-dialogue", "ccc/panel-wide"], ["emirates", "emirates/water-salute-wide"], ["ccc-training-workshop", "ccc-pta/hall-wide-01"], ["pakistan-policy-film", "ppf/digital-dera-wheel"],
-    ["ix-technical-workshop", "ix-workshop/trainer-and-table"], ["connecting-pakistan", "connecting-pakistan/centre-solar-aerial"], ["werise", "werise/media-wall-and-tables"], ["bat-for-a-chance", "bat-chance/coach-from-behind-team"],
+    ["ix-technical-workshop", "ix-workshop/trainer-and-table"], ["connecting-pakistan", "connecting-pakistan/centre-solar-aerial"], ["werise", "werise/media-wall-and-tables"], ["usf-independence-day", "usf-azadi/map-guest"],
   ],
 ];
 
