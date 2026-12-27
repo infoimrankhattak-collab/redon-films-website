@@ -39,7 +39,7 @@ export default function MosaicBento() {
       <Pic p={bySlug("pakistan-policy-film")} cls="mb-2x2" />
       <Pic p={bySlug("connecting-pakistan")} cls="mb-2x2" />
       {t[0]}
-      <Link href="/#v-training" className="mb-t mb-pic mb-2x1" aria-label="Training and workshops">
+      <Link href="/#v-training" className="mb-t mb-pic mb-2x2" aria-label="Training and workshops">
         <Image src="/images/studio.jpg" alt="A Redon Films workshop session" fill sizes="(max-width: 900px) 100vw, 34vw" style={{ objectFit: "cover" }} />
         <span className="mb-cap"><span className="label">Training</span><span className="mb-name display">Workshops</span></span>
       </Link>
@@ -50,7 +50,6 @@ export default function MosaicBento() {
       <Pic p={bySlug("haidri-beverages")} cls="mb-2x2" />
       <Pic p={bySlug("universal-acceptance-day-2025")} cls="mb-2x2" />
       <div className="mb-t mb-word mb-2x1"><span className="mb-big display">{projects.length + credits.length}</span><span className="label">Recent credits in film, events and print</span></div>
-      {t[1]}
       <Pic p={bySlug("pta-annual-report")} cls="mb-2x2" />
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x2" />
