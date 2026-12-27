@@ -41,6 +41,9 @@ export type Project = {
   gallery?: { src: string; alt: string; w: number; h: number }[];
   /** Step by step, what Redon built for the project. */
   scope?: { title: string; text: string; points?: string[]; photos: { src: string; alt: string; w: number; h: number }[] }[];
+  /** Optional headings for the scope and gallery sections (defaults suit an event). */
+  scopeHead?: { label: string; title: string; em: string; text: string };
+  galleryHead?: { label: string; title: string; em: string };
   /** Headline numbers for the project. */
   results?: { value: string; label: string }[];
   facts?: { label: string; value: string }[];
@@ -138,8 +141,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    // TODO: HD stills from the raw footage go in /images/work/internet-accessible-pakistan/.
-    // Until then the cover is the film's own YouTube thumbnail.
+    // Stills are frames from the raw footage (Digital Dera b-roll and drone shots). Nobody is named in captions.
     slug: "pakistan-policy-film",
     disciplines: ["A", "B"],
     category: "Documentary",
@@ -155,9 +157,26 @@ export const projects: Project[] = [
     quote: "Connectivity, from the policy room to the field.",
     tags: ["Documentary film", "Interviews", "Field production", "Aerial filming", "Digital inclusion"],
     discipline: "Documentary",
-    image: "https://i.ytimg.com/vi/PB2HRMam-7A/maxresdefault.jpg",
-    imageAlt: "A frame from Making the Internet More Accessible in Pakistan",
+    image: "/images/work/ppf/digital-dera-group-01.jpg",
+    imageAlt: "A village elder and children giving a thumbs up at Digital Dera",
     youtubeId: "PB2HRMam-7A",
+    scopeHead: { label: "On location", title: "From the village", em: "to the policy room.", text: "Two sides of one story, filmed by one crew." },
+    scope: [
+      {
+        title: "Digital Dera",
+        text: "In the village we filmed the people a community network is for: farmers at work, elders at the dera and children who will grow up online. Slow-motion b-roll at 100 fps on the Sony FX3 gave the everyday moments room to breathe.",
+        points: ["Interviews with farmers and the founder of Digital Dera", "B-roll on Sony FX3 and A7 III in 4K S-Log3"],
+        photos: [{ src: "/images/work/ppf/digital-dera-conversation.jpg", alt: "Villagers in conversation at the dera", w: 1800, h: 1012 }, { src: "/images/work/ppf/digital-dera-elder.jpg", alt: "A village elder smiling during a conversation", w: 1800, h: 1012 }],
+      },
+      {
+        title: "The policy voices",
+        text: "We sat down with the people shaping the licensing framework, including the CEO of the Universal Service Fund and the Director General of PTA, and filmed aerials over Islamabad to set the scene.",
+        points: ["Interviews with the CEO of USF and the Director General of PTA", "Drone aerials over Islamabad"],
+        photos: [{ src: "/images/work/ppf/islamabad-faisal-mosque-wide.jpg", alt: "Aerial of Faisal Mosque and the Margalla Hills, Islamabad", w: 1800, h: 1012 }],
+      },
+    ],
+    galleryHead: { label: "From the footage", title: "More from", em: "the shoot." },
+    gallery: [{ src: "/images/work/ppf/digital-dera-group-02.jpg", alt: "Children and a village elder cheering for the camera", w: 1800, h: 1012 }, { src: "/images/work/ppf/digital-dera-wheel.jpg", alt: "A fodder cutter at work in the village", w: 1800, h: 1012 }, { src: "/images/work/ppf/digital-dera-calf.jpg", alt: "A calf resting in the village", w: 1800, h: 1012 }, { src: "/images/work/ppf/islamabad-faisal-mosque-close.jpg", alt: "Faisal Mosque from the air", w: 1800, h: 1012 }],
     facts: [
       { label: "Filmed in", value: "Jhuggiwala, Pakpattan, Islamabad and Rawalpindi" },
       { label: "Cameras", value: "Sony FX3 and Sony A7 III, 4K S-Log3" },

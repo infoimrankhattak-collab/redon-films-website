@@ -61,9 +61,9 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
       {p.scope && (
         <section className="pp-scope" aria-labelledby="pp-s">
           <div className="pp-scope-head">
-            <span className="label" style={{ color: "var(--red)" }}>From scratch</span>
-            <h2 id="pp-s" className="h2">What we <em>built.</em></h2>
-            <p>{p.scope.length} parts, one team, from the first sketch to the final report.</p>
+            <span className="label" style={{ color: "var(--red)" }}>{p.scopeHead?.label ?? "From scratch"}</span>
+            <h2 id="pp-s" className="h2">{p.scopeHead?.title ?? "What we"} <em>{p.scopeHead?.em ?? "built."}</em></h2>
+            <p>{p.scopeHead?.text ?? `${p.scope.length} parts, one team, from the first sketch to the final report.`}</p>
           </div>
           <ol className="pp-steps">
             {p.scope.map((st, n) => (
@@ -94,8 +94,8 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
       {p.gallery && (
         <section className="pp-gallery" aria-labelledby="pp-g">
           <div className="pp-gallery-head">
-            <span className="label" style={{ color: "var(--red)" }}>From the event</span>
-            <h2 id="pp-g" className="h2">More from <em>the days.</em></h2>
+            <span className="label" style={{ color: "var(--red)" }}>{p.galleryHead?.label ?? "From the event"}</span>
+            <h2 id="pp-g" className="h2">{p.galleryHead?.title ?? "More from"} <em>{p.galleryHead?.em ?? "the days."}</em></h2>
           </div>
           <ul>
             {p.gallery.map((g) => (
