@@ -44,7 +44,7 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
       </section>
 
       {(p.youtubeId || p.vimeo || p.video) && (
-        <section className="pp-film"><FilmPlayer id={p.youtubeId} vimeo={p.vimeo} src={p.video?.src} poster={p.video?.poster ?? p.vimeo?.poster ?? p.image} title={`${p.name} film`} /></section>
+        <section className="pp-film"><FilmPlayer id={p.youtubeId} vimeo={p.vimeo} src={p.video?.src} poster={p.video?.poster ?? p.poster ?? p.image} title={`${p.name} film`} /></section>
       )}
 
       <section className="pp-story">

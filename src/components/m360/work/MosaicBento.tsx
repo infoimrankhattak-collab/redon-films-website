@@ -50,8 +50,9 @@ export default function MosaicBento() {
       <Pic p={bySlug("lasoona-brave")} cls="mb-2x2" />
       <Pic p={bySlug("pakistan-peering-roadshow")} cls="mb-2x1" />
       <Pic p={bySlug("ccc-policy-dialogue")} cls="mb-2x1" />
-      <Pic p={bySlug("unops-female-police")} cls="mb-2x1" />
+      <Pic p={bySlug("unops-female-police")} cls="mb-2x2" />
       <Pic p={bySlug("emirates")} cls="mb-2x2" />
+      <Pic p={bySlug("disability-policy-exchange")} cls="mb-2x2" />
       <Pic p={bySlug("ccc-sargodha-workshop")} cls="mb-2x2" />
       {t[4]}{t[5]}
       <Link href="/work" className="mb-t mb-word mb-all mb-2x1"><span className="display">All work →</span></Link>
