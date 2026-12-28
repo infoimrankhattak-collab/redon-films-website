@@ -114,4 +114,4 @@ http.createServer((req, res) => {
     if (!res.headersSent) res.writeHead(500);
     res.end();
   });
-}).listen(PORT, () => console.log(`Redon Films website running on port ${PORT}`));
+}).listen(PORT, "0.0.0.0", () => console.log(`Redon Films website running on port ${PORT}`));
