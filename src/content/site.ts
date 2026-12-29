@@ -1244,17 +1244,18 @@ export const services = [
 export type Person = { name: string; role: string; photo?: string; bio: string; focus: string[]; /** Longer hover profile, 3–4 lines. Role-based until we have real details. */ profile?: string };
 
 export const team: Person[] = [
+  // Order set by Imran, 29 Dec 2026.
   { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"], profile: "Leads Redon Films as an integrated Media 360 company. He believes in stories that make people feel and move them to act." },
   { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"], profile: "Runs the studio day to day, keeping productions, budgets, clients and deadlines moving together across every discipline." },
   { name: "Rimsha Shabbir", role: "Director - Admin", photo: "/images/team/rimsha-shabbir-3.webp", bio: "Runs the administration that keeps the studio, its people and its projects in order.", focus: ["Administration", "Operations"], profile: "Runs the administration behind the studio, keeping people, paperwork and schedules in order so every project has what it needs to move." },
-  { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrahman-mahmood-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
   { name: "Jawad Hussain Shah", role: "Director Projects", photo: "/images/team/jawad-h-shah-suit.webp", bio: "Leads our projects from the first plan to final delivery.", focus: ["Projects", "Delivery"], profile: "Leads our projects from the first plan to final delivery, keeping the brief, the team and the timeline together at every step." },
-  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim-suit.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
   { name: "Faisal Rehman Khan", role: "Head of Media", photo: "/images/team/faisal-r-khan-suit.webp", bio: "Leads our media work, bringing stories from location to screen.", focus: ["Media", "Production"], profile: "Leads our media work, from planning the shoot and guiding the crew on the day to shaping the film in the edit." },
-  // TODO: placeholder title, waiting for Imran to confirm it
-  { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
-  // TODO: roles for the two below
+  { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrahman-mahmood-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
+  { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim-suit.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
+  // TODO: roles for Areeba and Mahrukh
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
+  // TODO: placeholder title for Fiza, waiting for Imran to confirm it
+  { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
