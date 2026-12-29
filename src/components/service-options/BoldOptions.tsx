@@ -31,9 +31,9 @@ function Building() {
       <header><Kicker /><h2>Seven rooms. <em>One&nbsp;roof.</em></h2></header>
       <div className="bo-house-grid">
         <div ref={box} className="bo-model">
-          <Image src="/images/service-options/house.webp" alt="A model of the studio with seven rooms, one for each discipline" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" />
+          <Image src="/images/service-options/studio-model.webp" alt="A model of the studio with seven rooms, one for each discipline" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" />
           {rooms.map(([slug, [l, t, r, b]], i) => (
-            <Image key={slug} className={`bo-lit${i === on ? " is-on" : ""}`} src="/images/service-options/house-red.webp" alt="" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" style={{ clipPath: `inset(${t}% ${100 - r}% ${100 - b}% ${l}%)` }} />
+            <Image key={slug} className={`bo-lit${i === on ? " is-on" : ""}`} src="/images/service-options/studio-model-red.webp" alt="" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" style={{ clipPath: `inset(${t}% ${100 - r}% ${100 - b}% ${l}%)` }} />
           ))}
           {rooms.map(([slug, [l, t, r, b]], i) => (
             <button key={slug} type="button" aria-label={bySlug(slug).name} aria-pressed={i === on} style={{ left: `${l}%`, top: `${t}%`, width: `${r - l}%`, height: `${b - t}%` }} {...pick(() => { setHeld(true); setOn(i); })} />
@@ -110,7 +110,7 @@ function Panels() {
       <header><Kicker /><h2>Ideas, <em>made real.</em></h2></header>
       <ul>
         {verticals.map((v, i) => {
-          const p = photos[v.slug] ?? { src: "/images/service-options/room-digital.webp", alt: "", pos: "50% 50%" };
+          const p = photos[v.slug] ?? { src: "/images/service-options/digital-room.webp", alt: "", pos: "50% 50%" };
           return (
             <li key={v.key} className={i === on ? "is-on" : ""}>
               <button type="button" aria-expanded={i === on} aria-label={v.name} {...pick(() => setOn(i))} />
