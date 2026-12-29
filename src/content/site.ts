@@ -1303,13 +1303,11 @@ export const credits = [
   ["Internet Society", "Two-day CCC workshop, Sargodha", "Event"],
 ] as const;
 
-// SHOWREEL: put the YouTube ID of Redon's showreel here.
-// TEMPORARY: until Imran sends it, this plays Connecting Pakistan.
+// SHOWREEL 2026, on the Redon Films YouTube channel. The poster is a photo from Connecting Pakistan.
 export const showreel = {
-  youtubeId: "pLVISbOugOI",
+  youtubeId: "9K3ZePqtDLw",
   poster: "/images/work/connecting-pakistan/outdoor-session.jpg",
   posterAlt: "A woman speaks to a circle of women outdoors, from Connecting Pakistan",
-  isPlaceholder: true,
 };
 
 export type MenuItem = { n: string; label: string; sub: string; href: string; image: string; pos?: string };
