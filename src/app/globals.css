@@ -2425,46 +2425,37 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 }
 .pp-step:nth-child(even) { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } @media (max-width: 900px) { .pp-step:nth-child(even) { grid-template-columns: 1fr; } }
 
-/* ===== RF / 02 · What we do: seven rooms (rm-) ===== */
-.rm { position: relative; padding: 112px var(--pad) 96px; background: linear-gradient(#fff, #f3f3ee); color: #141414; overflow: hidden; }
-.rm h2, .rm h3, .rm p { margin: 0; }
-.rm header { text-align: center; margin-bottom: 8px; }
-.rm-kicker { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #c40812; }
-.rm-kicker i { width: 24px; height: 1px; background: currentColor; }
-.rm h2 { font-size: clamp(44px, 6.4vw, 104px); font-weight: 500; line-height: 1; letter-spacing: -.035em; }
-.rm h2 em { font-family: var(--font-serif); font-weight: 400; letter-spacing: -.01em; }
-.rm-anchor { display: block; height: 0; }
-.rm-grid { display: grid; grid-template-columns: minmax(0, 2.35fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 56px); align-items: center; }
-.rm-model { position: relative; margin-left: -3%; }
-.rm-model img { width: 100%; height: auto; display: block; }
-.rm-model .rm-lit { position: absolute; inset: 0; opacity: 0; transition: opacity .5s; }
-.rm-model .rm-lit.is-on { opacity: 1; }
-.rm-model button { position: absolute; padding: 0; border: 0; background: none; cursor: pointer; }
-.rm-model button:focus-visible { outline: 3px solid #141414; outline-offset: -3px; }
-.rm-room { min-height: 440px; display: flex; flex-direction: column; justify-content: center; animation: rmIn .5s cubic-bezier(.2,.7,.1,1) both; }
-@keyframes rmIn { from { opacity: 0; transform: translateY(10px); } }
-.rm-no { font-family: var(--font-serif); font-size: 84px; line-height: .9; color: #e50914; }
-.rm-no i { margin-left: 6px; font-size: 26px; font-style: normal; color: #6b6b6b; }
-.rm h3 { margin-top: 20px; font-size: clamp(26px, 2.5vw, 40px); font-weight: 500; letter-spacing: -.03em; line-height: 1.05; }
-.rm .rm-line { margin-top: 6px; font-family: var(--font-serif); font-style: italic; font-size: 24px; color: #4d4d4d; }
-.rm .rm-list { margin-top: 20px; font-size: 16px; line-height: 1.65; color: #4d4d4d; }
-.rm .rm-note { margin-top: 12px; padding-left: 14px; border-left: 2px solid #e50914; font-size: 15px; line-height: 1.5; }
-.rm-links { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 26px; }
-.rm-links a { padding-bottom: 4px; border-bottom: 2px solid #cfcfc8; transition: border-color .3s, color .3s; }
-.rm-links a:first-child { font-weight: 600; border-color: #e50914; }
-.rm-links a:hover { color: #c40812; border-color: #c40812; }
-.rm-hint { text-align: center; font-size: 14px; color: #6b6b6b; }
-.rm-hint span:nth-child(2) { display: none; }
-@media (hover: none) { .rm-hint span:first-child { display: none; } .rm-hint span:nth-child(2) { display: inline; } }
+/* ===== RF / 02 · What we do: words made of pictures (wd-) ===== */
+.wd { position: relative; padding: 88px var(--pad) 40px; background: #fff; color: #141414; overflow: clip; }
+.wd p { margin: 0; }
+.wd-kicker { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 40px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #c40812; }
+.wd-kicker i { width: 24px; height: 1px; background: currentColor; }
+.wd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.wd-anchor { display: block; height: 0; }
+.wd-line { display: flex; justify-content: space-between; font-size: 18vw; }
+.wd-w { all: unset; cursor: pointer; flex: none; font-family: var(--font-barlow); font-weight: 800; font-size: 1em; line-height: .76; padding: .035em .03em .035em 0; text-transform: uppercase; letter-spacing: -.025em; white-space: nowrap;
+  background: var(--fill); background-color: #333; -webkit-background-clip: text; background-clip: text; color: transparent; transition: opacity .4s, filter .4s; filter: contrast(1.08) brightness(.9); }
+.has-on .wd-w:not(.is-on) { opacity: .16; filter: grayscale(1); }
+.wd-w:focus-visible { outline: 3px solid #141414; }
+/* Stays at the bottom of the window, so the services show even when their word is at the top. */
+.wd-foot { position: sticky; bottom: 0; z-index: 2; margin: 32px calc(-1 * var(--pad)) 0; padding: 18px calc(var(--pad) + 170px) 22px var(--pad); background: #fff; border-top: 1px solid #dcdcd5; }
+.wd-foot > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) auto; gap: 32px; align-items: center; min-height: 52px; animation: wdIn .4s both; }
+@keyframes wdIn { from { opacity: 0; transform: translateY(8px); } }
+.wd-foot strong { font-size: 24px; font-weight: 500; letter-spacing: -.02em; line-height: 1.15; }
+.wd-foot p { color: #4d4d4d; font-size: 15.5px; line-height: 1.55; }
+.wd-foot a { padding-bottom: 4px; border-bottom: 2px solid #e50914; font-weight: 600; white-space: nowrap; }
+.wd-foot a:hover { color: #c40812; }
 @media (max-width: 900px) {
-  .rm { padding-block: 80px 64px; }
-  .rm-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
-  .rm-model { margin: 0 calc(-1 * var(--pad)); }
-  .rm-room { min-height: 350px; justify-content: flex-start; }
-  .rm-no { font-size: 56px; } .rm h3 { margin-top: 10px; }
-  .rm-hint { position: relative; order: 2; }
+  .wd { padding-block: 64px 24px; }
+  .wd-kicker { margin-bottom: 28px; }
+  .wd-line { display: block; font-size: inherit; }
+  .wd-w { display: block; width: fit-content; font-size: 24vw; }
+  .wd-foot { margin-top: 24px; padding: 14px var(--pad) 18px; }
+  .wd-foot > div { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .wd-foot strong { font-size: 20px; } .wd-foot p { font-size: 14px; line-height: 1.5; }
+  .wd-foot a { justify-self: start; margin-top: 4px; font-size: 15px; }
 }
-@media (prefers-reduced-motion: reduce) { .rm-room { animation: none; } .rm-model .rm-lit { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .wd-foot > div { animation: none; } .wd-w { transition: none; } }
 
 /* Project photos: always a complete rectangle (see PhotoBlock.tsx) */
 .pblock { display: flex; flex-direction: column; gap: 12px; }

@@ -1,42 +1,53 @@
 "use client";
-import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, type PointerEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { verticals } from "@/content/site";
 import { DISCIPLINE } from "@/lib/sections";
 
-// Our own 3D model, rendered twice: all rooms white, and all rooms red. Both pictures line up exactly.
-// left, top, right, bottom of each room's opening, in % of the picture.
-const rooms: [string, [number, number, number, number]][] = [
-  ["film", [7.4, 41.84, 55.62, 65.82]], ["communications", [56.71, 41.84, 92.6, 65.82]], ["design", [7.4, 16.47, 35.07, 40.44]],
-  ["print", [7.4, 67.21, 55.62, 91.19]], ["digital", [36.16, 16.47, 63.84, 40.44]], ["events", [56.71, 67.21, 92.6, 91.19]], ["training", [64.93, 16.47, 92.6, 40.44]],
-];
-const SIZES = "(max-width: 900px) 104vw, 66vw";
+const bySlug = (slug: string) => verticals.find((v) => v.slug === slug)!;
+const lines = [["film", "print"], ["communications"], ["design", "events"], ["digital", "training"]];
+// Our own project photograph inside each word. Digital has none yet, so it is plain red.
+const fill: Record<string, string> = {
+  film: "url(/images/services/film.webp) 50% 60% / cover",
+  print: "url(/images/services/print.webp) 50% 55% / cover",
+  communications: "url(/images/services/communications.webp) 50% 52% / cover",
+  design: "url(/images/services/design.webp) 50% 50% / cover",
+  events: "url(/images/services/events.webp) 50% 45% / cover",
+  digital: "linear-gradient(#e50914, #e50914)",
+  training: "url(/images/services/training.webp) 50% 55% / cover",
+};
 
-// RF / 02 · What we do. Redon as a model building with a room for each discipline.
-// The chosen room turns red and its services show beside it (below it on phones).
+// RF / 02 · What we do. Seven giant words cut out of our project photos.
+// Choosing a word fades the others and shows its services in the strip at the bottom.
 export default function Capabilities() {
-  const [on, setOn] = useState(0);
-  const [held, setHeld] = useState(false);
-  const model = useRef<HTMLDivElement>(null);
-  const choose = (i: number) => { setHeld(true); setOn(i); };
+  const words = useRef<HTMLDivElement>(null);
+  const [on, setOn] = useState<string | null>(null);
 
-  // Walks from room to room by itself until the visitor chooses one.
+  // Scale each line until it fills the width. On phones every word is its own line.
   useEffect(() => {
-    if (held || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let seen = false;
-    const io = new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: 0.4 });
-    io.observe(model.current!);
-    const t = setInterval(() => { if (seen) setOn((i) => (i + 1) % rooms.length); }, 3200);
-    return () => { clearInterval(t); io.disconnect(); };
-  }, [held]);
-
-  // A link to one discipline, such as "In-house print" in the menu, opens its room.
-  useEffect(() => {
-    const show = (slug: string) => {
-      const i = rooms.findIndex(([s]) => s === slug);
-      if (i >= 0) choose(i);
+    const el = words.current!;
+    const fit = () => {
+      const phone = matchMedia("(max-width: 900px)").matches, w = el.clientWidth;
+      const all = [...el.querySelectorAll<HTMLElement>(".wd-line, .wd-w")];
+      all.forEach((n) => { n.style.fontSize = ""; });
+      all.filter((n) => n.classList.contains(phone ? "wd-w" : "wd-line")).forEach((n) => {
+        n.style.fontSize = "100px";
+        const parts = phone ? [n] : ([...n.children] as HTMLElement[]);
+        const sum = parts.reduce((a, k) => a + k.getBoundingClientRect().width, 0) + (parts.length - 1) * 22;
+        n.style.fontSize = `${(100 * w) / sum}px`;
+      });
     };
+    fit();
+    document.fonts.ready.then(fit);
+    let last = el.clientWidth;
+    const ro = new ResizeObserver(() => { if (el.clientWidth !== last) { last = el.clientWidth; fit(); } });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  // A link to one discipline, such as "In-house print" in the menu, chooses its word.
+  useEffect(() => {
+    const show = (slug: string) => { if (fill[slug]) setOn(slug); };
     const open = (e: Event) => show((e as CustomEvent<string>).detail);
     window.addEventListener(DISCIPLINE, open);
     // A page opened straight at /#v-print can send the event before this is listening.
@@ -44,40 +55,34 @@ export default function Capabilities() {
     return () => { clearTimeout(t); window.removeEventListener(DISCIPLINE, open); };
   }, []);
 
-  const v = verticals.find((x) => x.slug === rooms[on][0])!;
+  const v = on ? bySlug(on) : null;
   return (
-    <section id="capabilities" className="rm" aria-labelledby="rm-h">
-      <header>
-        <span className="rm-kicker">RF / 02 <i aria-hidden="true" /> What we do</span>
-        <h2 id="rm-h" data-reveal>Seven rooms. <em>One&nbsp;roof.</em></h2>
-      </header>
-      {rooms.map(([slug]) => <span key={slug} id={`v-${slug}`} className="rm-anchor" />)}
-      <div className="rm-grid">
-        <div ref={model} className="rm-model">
-          <Image src="/images/studio/rooms.webp" alt="A model of the studio with seven rooms, one for each discipline" width={2000} height={1580} sizes={SIZES} />
-          {rooms.map(([slug, [l, t, r, b]], i) => (
-            <Image key={slug} className={`rm-lit${i === on ? " is-on" : ""}`} src="/images/studio/rooms-red.webp" alt="" width={2000} height={1580} sizes={SIZES} style={{ clipPath: `inset(${t}% ${100 - r}% ${100 - b}% ${l}%)` }} />
-          ))}
-          {rooms.map(([slug, [l, t, r, b]], i) => (
-            <button
-              key={slug} type="button" aria-label={verticals.find((x) => x.slug === slug)!.name} aria-pressed={i === on}
-              style={{ left: `${l}%`, top: `${t}%`, width: `${r - l}%`, height: `${b - t}%` }}
-              onClick={() => choose(i)}
-              // Only when the mouse itself moves, not when the page scrolls underneath it.
-              onPointerMove={(e: PointerEvent) => { if (i !== on && e.pointerType === "mouse" && (e.movementX || e.movementY)) choose(i); }}
-            />
-          ))}
-        </div>
-        <div className="rm-room" key={v.slug}>
-          <span className="rm-no">0{on + 1}<i>/07</i></span>
-          <h3>{v.name}</h3>
-          <p className="rm-line">{v.line}</p>
-          <p className="rm-list">{v.services.join(", ")}</p>
-          {v.slug === "print" && <p className="rm-note">Printed in-house on our own Heidelberg 4-colour offset press.</p>}
-          <div className="rm-links"><Link href="/contact">Discuss your project <span aria-hidden="true">→</span></Link><Link href="/work">See the work</Link></div>
+    <section id="capabilities" className="wd" aria-labelledby="wd-h" onPointerLeave={(e) => { if (e.pointerType === "mouse") setOn(null); }}>
+      <span className="wd-kicker">RF / 02 <i aria-hidden="true" /> What we do</span>
+      <h2 id="wd-h" className="wd-sr">What we do</h2>
+      {verticals.map((x) => <span key={x.slug} id={`v-${x.slug}`} className="wd-anchor" />)}
+      <div ref={words} className={on ? "has-on" : undefined}>
+        {lines.map((l) => (
+          <div key={l[0]} className="wd-line">
+            {l.map((s) => (
+              <button
+                key={s} type="button" className={`wd-w${on === s ? " is-on" : ""}`} aria-pressed={on === s}
+                style={{ "--fill": fill[s] } as CSSProperties}
+                onClick={() => setOn(s)}
+                // Only when the mouse itself moves, not when the page scrolls underneath it.
+                onPointerMove={(e: PointerEvent) => { if (on !== s && e.pointerType === "mouse" && (e.movementX || e.movementY)) setOn(s); }}
+              >{bySlug(s).short}</button>
+            ))}
+          </div>
+        ))}
+      </div>
+      <div className="wd-foot" aria-live="polite">
+        <div key={on ?? "all"}>
+          <strong>{v ? v.name : "Seven disciplines, one team."}</strong>
+          <p>{v ? v.services.join(", ") : "Choose a word to see its services."}</p>
+          <Link href="/contact">Discuss your project <span aria-hidden="true">→</span></Link>
         </div>
       </div>
-      <p className="rm-hint"><span>Point at a room</span><span>Tap a room</span> to see what we do there.</p>
     </section>
   );
 }
