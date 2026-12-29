@@ -42,14 +42,7 @@
 @keyframes nx-in { from { opacity: 0; transform: translateY(16px); } }
 
 /* 18 stacking cards */
-.nx.sk { --sk-top: 24px; background: #ecebe6; }
-.sk-card { position: sticky; height: min(660px, calc(100svh - 120px)); min-height: 500px; margin-bottom: 28px; border-radius: 18px; overflow: hidden; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.08fr); box-shadow: 0 -10px 30px rgba(20,20,20,.12); }
-.sk-ink { background: #141414; color: #fff; } .sk-red { background: #d00812; color: #fff; } .sk-white { background: #fff; }
-.sk-text { padding: clamp(28px, 3vw, 52px); display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
-.sk-n { font-family: var(--font-barlow); font-weight: 800; font-size: clamp(80px, 9vw, 150px); line-height: .74; } .sk-ink .sk-n, .sk-white .sk-n { color: #e50914; }
-.sk-text h3 { font-size: clamp(32px, 3.5vw, 58px); font-weight: 500; line-height: 1; letter-spacing: -.035em; text-wrap: balance; } .sk-line { font-family: var(--font-serif); font-style: italic; font-size: 24px; margin-top: 10px !important; }
-.sk-text ul { columns: 2; column-gap: 28px; font-size: 15px; line-height: 1.4; } .sk-text li { padding: 4px 0; break-inside: avoid; }
-.sk-pic { position: relative; }
+.nx.sk { background: #ecebe6; }
 
 /* 19 posters */
 .ps { overflow: clip; }
@@ -69,7 +62,6 @@
   .nx { padding-block: 64px 72px; } .nx-head { flex-direction: column; align-items: flex-start; margin-bottom: 30px; }
   .bs::before { background: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.2) 30%, rgba(0,0,0,.9) 72%); } .bs-text { padding-bottom: 30px; } .bs-line { font-size: 23px; }
   .bs-tabs { display: flex; gap: 18px; overflow-x: auto; scrollbar-width: none; padding-right: 90px; } .bs-tabs button { flex: none; min-width: 72px; }
-  .sk { --sk-top: 12px; } .sk-card { display: flex; flex-direction: column-reverse; height: 600px; min-height: 0; } .sk-pic { flex: 1; } .sk-n { display: none; } .sk-text { padding: 22px; gap: 14px; } .sk-text ul { font-size: 13.5px; column-gap: 16px; } .sk-line { font-size: 21px; }
   .ps-n { font-size: 270px; margin-right: -14px; } .ps-poster { width: 176px; height: 250px; } .ps-poster strong { font-size: 24px; left: 14px; } .ps-info { grid-template-columns: minmax(0,1fr); gap: 12px; min-height: 210px; } .ps-info a { justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) { .nx *, .nx { animation: none !important; transition: none !important; } }

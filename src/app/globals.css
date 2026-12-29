@@ -2425,37 +2425,29 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 }
 .pp-step:nth-child(even) { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } @media (max-width: 900px) { .pp-step:nth-child(even) { grid-template-columns: 1fr; } }
 
-/* ===== RF / 02 · What we do: words made of pictures (wd-) ===== */
-.wd { position: relative; padding: 88px var(--pad) 40px; background: #fff; color: #141414; overflow: clip; }
-.wd p { margin: 0; }
-.wd-kicker { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 40px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #c40812; }
-.wd-kicker i { width: 24px; height: 1px; background: currentColor; }
-.wd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.wd-anchor { display: block; height: 0; }
-.wd-line { display: flex; justify-content: space-between; font-size: 18vw; }
-.wd-w { all: unset; cursor: pointer; flex: none; font-family: var(--font-barlow); font-weight: 800; font-size: 1em; line-height: .76; padding: .035em .03em .035em 0; text-transform: uppercase; letter-spacing: -.025em; white-space: nowrap;
-  background: var(--fill); background-color: #333; -webkit-background-clip: text; background-clip: text; color: transparent; transition: opacity .4s, filter .4s; filter: contrast(1.08) brightness(.9); }
-.has-on .wd-w:not(.is-on) { opacity: .16; filter: grayscale(1); }
-.wd-w:focus-visible { outline: 3px solid #141414; }
-/* Stays at the bottom of the window, so the services show even when their word is at the top. */
-.wd-foot { position: sticky; bottom: 0; z-index: 2; margin: 32px calc(-1 * var(--pad)) 0; padding: 18px calc(var(--pad) + 170px) 22px var(--pad); background: #fff; border-top: 1px solid #dcdcd5; }
-.wd-foot > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) auto; gap: 32px; align-items: center; min-height: 52px; animation: wdIn .4s both; }
-@keyframes wdIn { from { opacity: 0; transform: translateY(8px); } }
-.wd-foot strong { font-size: 24px; font-weight: 500; letter-spacing: -.02em; line-height: 1.15; }
-.wd-foot p { color: #4d4d4d; font-size: 15.5px; line-height: 1.55; }
-.wd-foot a { padding-bottom: 4px; border-bottom: 2px solid #e50914; font-weight: 600; white-space: nowrap; }
-.wd-foot a:hover { color: #c40812; }
+/* ===== RF / 02 · What we do: stacking cards (sk-) ===== */
+.sk { --sk-top: 24px; position: relative; padding: 96px var(--pad) 76px; background: #ecebe6; color: #141414; }
+.sk h2, .sk h3, .sk p, .sk ul { margin: 0; padding: 0; } .sk ul { list-style: none; }
+.sk-head { margin-bottom: 44px; }
+.sk-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #c40812; }
+.sk-kicker i { width: 24px; height: 1px; background: currentColor; }
+.sk h2 { font-size: clamp(42px, 5.6vw, 92px); font-weight: 500; line-height: 1; letter-spacing: -.035em; }
+.sk h2 em { font-family: var(--font-serif); font-weight: 400; letter-spacing: -.01em; }
+.sk-anchor { display: block; height: 0; }
+.sk-card { position: sticky; height: min(660px, calc(100svh - 120px)); min-height: 500px; margin-bottom: 28px; border-radius: 18px; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); box-shadow: 0 -10px 30px rgba(20,20,20,.12); }
+.sk-ink { background: #141414; color: #fff; } .sk-red { background: #d00812; color: #fff; } .sk-white { background: #fff; }
+.sk-text { padding: clamp(28px, 3vw, 52px); display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+.sk-n { font-family: var(--font-barlow); font-weight: 800; font-size: clamp(80px, 9vw, 150px); line-height: .74; } .sk-ink .sk-n, .sk-white .sk-n { color: #e50914; }
+.sk h3 { font-size: clamp(32px, 3.5vw, 58px); font-weight: 500; line-height: 1; letter-spacing: -.035em; text-wrap: balance; }
+.sk-text p { margin-top: 10px; font-family: var(--font-serif); font-style: italic; font-size: 24px; }
+.sk-text ul { columns: 2; column-gap: 28px; font-size: 15px; line-height: 1.4; } .sk-text li { padding: 4px 0; break-inside: avoid; }
+.sk-pic { position: relative; }
 @media (max-width: 900px) {
-  .wd { padding-block: 64px 24px; }
-  .wd-kicker { margin-bottom: 28px; }
-  .wd-line { display: block; font-size: inherit; }
-  .wd-w { display: block; width: fit-content; font-size: 24vw; }
-  .wd-foot { margin-top: 24px; padding: 14px var(--pad) 18px; }
-  .wd-foot > div { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-  .wd-foot strong { font-size: 20px; } .wd-foot p { font-size: 14px; line-height: 1.5; }
-  .wd-foot a { justify-self: start; margin-top: 4px; font-size: 15px; }
+  .sk { --sk-top: 12px; padding-block: 64px 44px; } .sk-head { margin-bottom: 30px; }
+  .sk-card { display: flex; flex-direction: column-reverse; height: min(600px, calc(100svh - 96px)); min-height: 480px; }
+  .sk-pic { flex: 1; min-height: 0; } .sk-n { display: none; }
+  .sk-text { padding: 22px; gap: 14px; } .sk-text p { font-size: 21px; } .sk-text ul { font-size: 13.5px; column-gap: 16px; }
 }
-@media (prefers-reduced-motion: reduce) { .wd-foot > div { animation: none; } .wd-w { transition: none; } }
 
 /* Project photos: always a complete rectangle (see PhotoBlock.tsx) */
 .pblock { display: flex; flex-direction: column; gap: 12px; }

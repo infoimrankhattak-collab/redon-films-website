@@ -10,7 +10,7 @@ const photos: Record<string, { src: string; alt: string; note: string; pos?: str
   communications: { src: "/images/work/connecting-pakistan/podcast-recording.jpg", alt: "A young woman at a microphone", note: "Connecting Pakistan", pos: "42% 50%" },
   design: { src: "/images/work/pta/pages.jpg", alt: "Pages of the PTA Annual Report 2026", note: "PTA Annual Report 2026", pos: "60% 50%" },
   print: { src: "/images/work/pta/stack.jpg", alt: "Printed copies of the PTA Annual Report 2026", note: "PTA Annual Report 2026", pos: "18% 50%" },
-  digital: { src: "/images/service-options/our-website.webp", alt: "The Redon Films website on a screen", note: "Redon Films website", pos: "92% 50%" },
+  digital: { src: "/images/services/digital.webp", alt: "The Redon Films website on a screen", note: "Redon Films website", pos: "92% 50%" },
   events: { src: "/images/work/apt/arch-corridor.jpg", alt: "The lit arch corridor at the APT Symposium 2026", note: "APT Symposium 2026" },
   training: { src: "/images/work/sargodha/cable-making-demo-02.jpg", alt: "A trainer shows participants how to prepare a network cable", note: "Sargodha Workshop", pos: "70% 50%" },
 };
@@ -84,7 +84,7 @@ function Stack() {
         <article key={v.slug} className={`sk-card sk-${["ink", "red", "white"][i % 3]}`} style={{ top: `calc(var(--sk-top) + ${i * 12}px)` }}>
           <div className="sk-text">
             <span className="sk-n">{i + 1}</span>
-            <div><h3>{v.name}</h3><p className="sk-line">{v.line}</p></div>
+            <div><h3>{v.name}</h3><p>{v.line}</p></div>
             <ul>{v.services.map((s) => <li key={s}>{s}</li>)}</ul>
           </div>
           <div className="sk-pic"><Pic slug={v.slug} sizes="(max-width: 900px) 100vw, 50vw" /></div>
