@@ -1,13 +1,12 @@
-import type { CSSProperties } from "react";
-import Image from "next/image";
 import Link from "next/link";
-import { clientLogos, clients, team } from "@/content/site";
+import { team } from "@/content/site";
 import Hero360 from "@/components/m360/Hero360";
 import Manifesto from "@/components/m360/Manifesto";
 import Capabilities from "@/components/m360/Capabilities";
 import KineticMarquee from "@/components/m360/KineticMarquee";
 import MosaicBento from "@/components/m360/work/MosaicBento";
 import FrameRows from "@/components/m360/reel/FrameRows";
+import ClientWall from "@/components/m360/ClientWall";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamMosaic from "@/components/m360/team/TeamMosaic";
 
@@ -56,23 +55,7 @@ export default function Home() {
 
 
       {/* CLIENTS */}
-      <section aria-labelledby="clients-h" className="logos">
-        <h2 id="clients-h" className="label logos-h">RF / 04 · Trusted by government, UN agencies, development partners &amp; corporates</h2>
-        <div className="logos-marquee">
-          <ul className="logos-track">
-            {[0, 1, 2, 3, 4, 5].flatMap((set) => clientLogos.map((l) => (
-              <li key={`${set}-${l.name}`} className={`logo${l.dark ? " is-dark" : ""}`} style={{ "--lh": `${l.height}px` } as CSSProperties} aria-hidden={set > 0 || undefined}>
-                <Image src={l.src} alt={set > 0 ? "" : l.name} width={l.w} height={l.h} sizes="280px" />
-              </li>
-            )))}
-          </ul>
-        </div>
-        <p className="logos-more">
-          {clients.filter((c) => !["USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "Emirates", "Universal Service Fund"].includes(c)).map((c, i, arr) => (
-            <span key={c}>{c}{i < arr.length - 1 && <span style={{ color: "var(--red)" }}> / </span>}</span>
-          ))}
-        </p>
-      </section>
+      <ClientWall />
 
       {/* TEAM */}
       <section id="team" style={{ borderTop: "1px solid var(--line)" }}>
