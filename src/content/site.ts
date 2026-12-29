@@ -1258,26 +1258,35 @@ export const team: Person[] = [
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
 ];
 
-// Official logo files, never cut out of pictures. Sources: project files, images/clients/official/NOTES.md.
-// `height` is the height on desktop in px, set per logo so they all look the same size. `dark`: made for dark backgrounds.
-export type ClientLogo = { name: string; src: string; w: number; h: number; height: number; dark?: boolean };
+// Imran's list of 22 clients and partners, 29 Dec 2026. White versions of their own logo files.
+// `s` corrects the size, so every logo looks equally big.
+export type ClientLogo = { name: string; src: string; w: number; h: number; s: number };
 export const clientLogos: ClientLogo[] = [
-  { name: "Emirates", src: "/images/clients/official/emirates.svg", w: 131, h: 90, height: 84 },
-  { name: "Government of Pakistan", src: "/images/clients/official/government-of-pakistan-emblem.svg", w: 595, h: 683, height: 92 },
-  { name: "Internet Society", src: "/images/clients/official/internet-society.svg", w: 850, h: 283, height: 64 },
-  { name: "USAID", src: "/images/clients/official/usaid.svg", w: 240, h: 72, height: 68 },
-  { name: "Pakistan Telecommunication Authority", src: "/images/clients/official/pta.png", w: 373, h: 253, height: 72 },
-  { name: "UNOPS", src: "/images/clients/official/unops.svg", w: 503, h: 74, height: 36 },
-  { name: "Universal Service Fund", src: "/images/clients/official/usf.png", w: 700, h: 659, height: 72, dark: true },
-  { name: "Global Digital Inclusion Partnership", src: "/images/clients/official/gdip.png", w: 1000, h: 186, height: 46 },
-  { name: "U.S. Department of State", src: "/images/clients/official/us-department-of-state-seal.svg", w: 600, h: 600, height: 92 },
-  { name: "DEMO", src: "/images/clients/official/demo.png", w: 687, h: 242, height: 58, dark: true },
+  { name: "Government of Pakistan", src: "/images/clients/white/government-of-pakistan.png", w: 261, h: 300, s: 1.3 },
+  { name: "Emirates", src: "/images/clients/white/emirates.png", w: 434, h: 300, s: 1.18 },
+  { name: "UNOPS", src: "/images/clients/white/unops.png", w: 900, h: 132, s: .9 },
+  { name: "Pakistan Telecommunication Authority", src: "/images/clients/white/pta.png", w: 373, h: 253, s: 1.05 },
+  { name: "USAID", src: "/images/clients/white/usaid.png", w: 900, h: 269, s: 1.05 },
+  { name: "British High Commission, Islamabad", src: "/images/clients/white/british-high-commission.png", w: 512, h: 420, s: 1.4 },
+  { name: "Telenor", src: "/images/clients/white/telenor.png", w: 325, h: 300, s: .95 },
+  { name: "Internet Society", src: "/images/clients/white/internet-society.png", w: 900, h: 300, s: 1 },
+  { name: "Ministry of IT & Telecom", src: "/images/clients/white/ministry-of-it-telecom.png", w: 660, h: 267, s: 1.12 },
+  { name: "U.S. Embassy", src: "/images/clients/white/us-department-of-state.png", w: 420, h: 420, s: 1.25 },
+  { name: "UNFPA", src: "/images/clients/white/unfpa.png", w: 645, h: 300, s: 1.12 },
+  { name: "Virgin Atlantic", src: "/images/clients/white/virgin-atlantic.png", w: 900, h: 216, s: 1 },
+  { name: "Universal Service Fund", src: "/images/clients/white/universal-service-fund.png", w: 446, h: 420, s: 1.3 },
+  { name: "International Rescue Committee", src: "/images/clients/white/international-rescue-committee.png", w: 900, h: 225, s: 1.0 },
+  { name: "Pakistan Digital Authority", src: "/images/clients/white/pakistan-digital-authority.png", w: 799, h: 300, s: 1.0 },
+  { name: "Global Digital Inclusion Partnership", src: "/images/clients/white/global-digital-inclusion-partnership.png", w: 900, h: 166, s: 1.05 },
+  { name: "Pepsi", src: "/images/clients/white/pepsi.png", w: 300, h: 300, s: .98 },
+  { name: "PAGE Foundation", src: "/images/clients/white/page-foundation.png", w: 716, h: 300, s: 1.02 },
+  { name: "National Productivity Organization", src: "/images/clients/white/npo-pakistan.png", w: 549, h: 300, s: 0.95 },
+  { name: "LASOONA", src: "/images/clients/white/lasoona.png", w: 702, h: 300, s: 1.12 },
+  { name: "Sindh People's Housing for Flood Affectees", src: "/images/clients/white/sphf.png", w: 550, h: 300, s: 1.15 },
+  { name: "Social Development Direct", src: "/images/clients/white/social-development-direct.png", w: 900, h: 260, s: 1.02 },
 ];
 
-export const clients = [
-  "USAID", "UNOPS", "Internet Society", "PTA", "U.S. Embassy", "British High Commission",
-  "Emirates", "Ministry of IT", "Universal Service Fund", "HEC", "Pepsi", "Mobilink Microfinance Bank",
-];
+export const clients = [...clientLogos.map((l) => l.name), "HEC", "Mobilink Microfinance Bank"];
 
 export const credits = [
   ["Lasoona", "Documentary production in Swat & Nowshera", "Films"],
