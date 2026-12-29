@@ -34207,30 +34207,40 @@ var site = {
 var team = [
   { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"], profile: "Leads Redon Films as an integrated Media 360 company. He believes in stories that make people feel and move them to act." },
   { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"], profile: "Runs the studio day to day, keeping productions, budgets, clients and deadlines moving together across every discipline." },
-  { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir-3.webp", bio: "Shapes and manages programmes with development partners, from first brief to final report.", focus: ["Programmes", "Partnerships"], profile: "Shapes and manages programmes with development partners, turning their goals into a clear plan from first brief to final report." },
+  { name: "Rimsha Shabbir", role: "Director - Admin", photo: "/images/team/rimsha-shabbir-3.webp", bio: "Runs the administration that keeps the studio, its people and its projects in order.", focus: ["Administration", "Operations"], profile: "Runs the administration behind the studio, keeping people, paperwork and schedules in order so every project has what it needs to move." },
   { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrahman-mahmood-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
-  { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah-suit.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"], profile: "Directs and produces films in the field, from the first shot list to the final cut, with people telling their own stories." },
+  { name: "Jawad Hussain Shah", role: "Director Projects", photo: "/images/team/jawad-h-shah-suit.webp", bio: "Leads our projects from the first plan to final delivery.", focus: ["Projects", "Delivery"], profile: "Leads our projects from the first plan to final delivery, keeping the brief, the team and the timeline together at every step." },
   { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim-suit.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
-  { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan-suit.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"], profile: "Directs and produces, planning the shoot, leading the crew on the day and shaping the film in the edit." },
-  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", bio: "Works alongside our directors to plan, shoot and produce films from brief to delivery.", focus: ["Directing", "Producing"], profile: "Works alongside our directors to plan, shoot and produce films, keeping each production organised from brief to delivery." },
+  { name: "Faisal Rehman Khan", role: "Head of Media", photo: "/images/team/faisal-r-khan-suit.webp", bio: "Leads our media work, bringing stories from location to screen.", focus: ["Media", "Production"], profile: "Leads our media work, from planning the shoot and guiding the crew on the day to shaping the film in the edit." },
+  // TODO: placeholder title, waiting for Imran to confirm it
+  { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   // TODO: roles for the two below
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] }
-];
-var clients = [
-  "USAID",
-  "UNOPS",
-  "Internet Society",
-  "PTA",
-  "U.S. Embassy",
-  "British High Commission",
-  "Emirates",
-  "Ministry of IT",
-  "Universal Service Fund",
-  "HEC",
-  "Pepsi",
-  "Mobilink Microfinance Bank"
-], credits = [
+], clientLogos = [
+  { name: "Government of Pakistan", src: "/images/clients/white/government-of-pakistan.png", w: 261, h: 300, s: 1.3 },
+  { name: "Emirates", src: "/images/clients/white/emirates.png", w: 434, h: 300, s: 1.18 },
+  { name: "UNOPS", src: "/images/clients/white/unops.png", w: 900, h: 132, s: 0.9 },
+  { name: "Pakistan Telecommunication Authority", src: "/images/clients/white/pta.png", w: 373, h: 253, s: 1.05 },
+  { name: "USAID", src: "/images/clients/white/usaid.png", w: 900, h: 269, s: 1.05 },
+  { name: "British High Commission, Islamabad", src: "/images/clients/white/british-high-commission.png", w: 512, h: 420, s: 1.4 },
+  { name: "Telenor", src: "/images/clients/white/telenor.png", w: 325, h: 300, s: 0.95 },
+  { name: "Internet Society", src: "/images/clients/white/internet-society.png", w: 900, h: 300, s: 1 },
+  { name: "Ministry of IT & Telecom", src: "/images/clients/white/ministry-of-it-telecom.png", w: 660, h: 267, s: 1.12 },
+  { name: "U.S. Embassy", src: "/images/clients/white/us-department-of-state.png", w: 420, h: 420, s: 1.25 },
+  { name: "UNFPA", src: "/images/clients/white/unfpa.png", w: 645, h: 300, s: 1.12 },
+  { name: "Virgin Atlantic", src: "/images/clients/white/virgin-atlantic.png", w: 900, h: 216, s: 1 },
+  { name: "Universal Service Fund", src: "/images/clients/white/universal-service-fund.png", w: 446, h: 420, s: 1.3 },
+  { name: "International Rescue Committee", src: "/images/clients/white/international-rescue-committee.png", w: 900, h: 225, s: 1 },
+  { name: "Pakistan Digital Authority", src: "/images/clients/white/pakistan-digital-authority.png", w: 799, h: 300, s: 1 },
+  { name: "Global Digital Inclusion Partnership", src: "/images/clients/white/global-digital-inclusion-partnership.png", w: 900, h: 166, s: 1.05 },
+  { name: "Pepsi", src: "/images/clients/white/pepsi.png", w: 300, h: 300, s: 0.98 },
+  { name: "PAGE Foundation", src: "/images/clients/white/page-foundation.png", w: 716, h: 300, s: 1.02 },
+  { name: "National Productivity Organization", src: "/images/clients/white/npo-pakistan.png", w: 549, h: 300, s: 0.95 },
+  { name: "LASOONA", src: "/images/clients/white/lasoona.png", w: 702, h: 300, s: 1.12 },
+  { name: "Sindh People's Housing for Flood Affectees", src: "/images/clients/white/sphf.png", w: 550, h: 300, s: 1.15 },
+  { name: "Social Development Direct", src: "/images/clients/white/social-development-direct.png", w: 900, h: 260, s: 1.02 }
+], clients = [...clientLogos.map((l) => l.name), "HEC", "Mobilink Microfinance Bank"], credits = [
   ["Lasoona", "Documentary production in Swat & Nowshera", "Films"],
   ["Pakistan Telecommunication Authority", "Annual Report design, printing & launch film", "Design"],
   ["Internet Society", "Connectivity documentary, Lasbela, Balochistan", "Films"],
