@@ -4,9 +4,6 @@ import type Lenis from "lenis";
 let lenis: Lenis | null = null;
 export const setLenis = (l: Lenis | null) => { lenis = l; };
 
-/** Fired before scrolling to #v-print, #v-film and so on, so the disciplines section can open that one. */
-export const DISCIPLINE = "rf:discipline";
-
 const GAP = 20;
 
 function scroll(el: HTMLElement, jump: boolean) {
@@ -24,8 +21,6 @@ export function goToSection(hash: string, jump: boolean): () => void {
   const inputs = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
   const go = (j: boolean) => { const el = document.getElementById(id); if (el && Math.abs(el.getBoundingClientRect().top - GAP) > 3) scroll(el, j); };
   timers.push(window.setTimeout(() => {
-    // After the wait, so a page that has only just arrived is already listening.
-    if (id.startsWith("v-")) window.dispatchEvent(new CustomEvent(DISCIPLINE, { detail: id.slice(2) }));
     window.requestAnimationFrame(() => go(jump));
     // Pictures and pinned sections above can still change the height, so correct the landing, unless the visitor has taken over.
     inputs.forEach((n) => window.addEventListener(n, stop, { passive: true }));
