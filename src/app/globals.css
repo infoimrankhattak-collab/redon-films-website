@@ -2564,3 +2564,9 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .pblock img { object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.1,1); }
 .pblock figure:hover img { transform: scale(1.03); }
 @media (max-width: 700px) { .pblock:not(.is-stack) .pblock-row { flex-direction: column; } .pblock:not(.is-stack) figure { flex: none !important; width: 100%; } }
+
+/* Project pages with more than one film: side by side, stacked on phones */
+.pp-film--many { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pp-film--many .fp-btn { width: clamp(64px, 6vw, 96px); }
+.pp-film--many .fp-label { top: calc(50% + clamp(44px, 4.5vw, 66px)); white-space: nowrap; }
+@media (max-width: 700px) { .pp-film--many { grid-template-columns: minmax(0, 1fr); } }
