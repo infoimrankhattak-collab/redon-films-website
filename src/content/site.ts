@@ -676,7 +676,7 @@ export const projects: Project[] = [
     image: "/images/work/bat-chance/hero-coach-and-team.jpg",
     imageAlt: "A coach with a bat talks to a line of girls in pink and green tracksuits",
     youtubeId: "u43gHEzVxsY",
-    poster: "/images/work/bat-chance/film-title-card.jpg",
+    poster: "/images/work/bat-chance/match-with-crowd.jpg",
     link: { label: "Read about the programme on PAGE", href: "https://page.org.pk/bat-for-a-chance/" },
     facts: [
       { label: "Programme", value: "Achieve" },
