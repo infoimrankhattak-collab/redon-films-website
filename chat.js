@@ -33030,7 +33030,7 @@ var site = {
   socials: [
     { name: "Instagram", href: "https://instagram.com/redonfilms" },
     { name: "LinkedIn", href: "https://pk.linkedin.com/company/redonfilms" },
-    { name: "YouTube", href: "https://www.youtube.com/channel/UCtudjJSwazw22Yg7LztXZXg" },
+    { name: "YouTube", href: "https://www.youtube.com/redonfilms" },
     { name: "Facebook", href: "https://facebook.com/redonfilms" },
     { name: "X", href: "https://x.com/redonfilms" }
   ]
@@ -33054,6 +33054,8 @@ var site = {
     discipline: "Event management, from scratch",
     image: "/images/work/apt/branding-corner.jpg",
     imageAlt: "#APT2026 branding corner with logo wall at the Serena Hotel, Islamabad",
+    youtubeId: "caX-pOHgYVA",
+    poster: "/images/work/apt/backdrop.jpg",
     gallery: [
       { src: "/images/work/apt/backdrop.jpg", alt: "Media wall with APT, Ministry of IT & Telecom and USF logos", w: 1888, h: 1150 },
       { src: "/images/work/apt/session-speaker.jpg", alt: "A speaker presenting during one of the sessions", w: 935, h: 624 },
@@ -33140,7 +33142,7 @@ var site = {
     discipline: "Documentary",
     image: "/images/work/ppf/digital-dera-group-01.jpg",
     imageAlt: "A village elder and children giving a thumbs up at Digital Dera",
-    youtubeId: "PB2HRMam-7A",
+    youtubeId: "9S0Wi2GasO0",
     scopeHead: { label: "On location", title: "From the village", em: "to the policy room.", text: "Two sides of one story, filmed by one crew." },
     scope: [
       {
@@ -33189,6 +33191,8 @@ var site = {
     discipline: "Event management, design to execution",
     image: "/images/work/ccc/hall-full.jpg",
     imageAlt: "A full hall at the Community-Centered Connectivity Policy Dialogue, Serena Hotel, Islamabad",
+    youtubeId: "gbciphLl34M",
+    poster: "/images/work/ccc/promo-poster.jpg",
     facts: [
       { label: "Date", value: "15 December 2025" },
       { label: "Venue", value: "Serena Hotel, Islamabad" },
@@ -33297,7 +33301,6 @@ var site = {
   },
   {
     // Facts from Imran and from the printed banner. Venue and attendance are not confirmed, so neither is stated. Nobody pictured is named.
-    // TODO: promo film, when Imran sends the link.
     slug: "ccc-sargodha-workshop",
     disciplines: ["F", "C", "A"],
     category: "Event",
@@ -33315,6 +33318,8 @@ var site = {
     discipline: "Workshop & event",
     image: "/images/work/sargodha/cable-making-demo-02.jpg",
     imageAlt: "A trainer shows participants how to prepare a network cable at the Sargodha workshop",
+    youtubeId: "5J60e3CANW0",
+    poster: "/images/work/sargodha/hall-wide-02.jpg",
     facts: [
       { label: "Dates", value: "15 \u2013 16 October 2026" },
       { label: "Location", value: "Sargodha, Punjab" },
@@ -33433,6 +33438,8 @@ var site = {
     discipline: "Event management & coverage",
     image: "/images/work/ua-day/hero-group-nic-islamabad.jpg",
     imageAlt: "Everyone from the event together outside the National Incubation Center in Islamabad",
+    youtubeId: "w5WJqn8lrqo",
+    poster: "/images/work/ua-day/audience-wide.jpg",
     facts: [
       { label: "Date", value: "26 March 2025" },
       { label: "Venue", value: "National Incubation Center, Islamabad" },
@@ -33570,6 +33577,10 @@ var site = {
     discipline: "Event",
     image: "/images/work/ix-workshop/hero-workshop-wide.jpg",
     imageAlt: "A trainer speaks to engineers around a long table of laptops",
+    youtubeId: "gQbUZz6FAXQ",
+    poster: "/images/work/ix-workshop/session-wide.jpg",
+    filmTitle: "IX Technical Workshop",
+    moreFilms: [{ title: "RPKI in Pakistan", youtubeId: "r5wmD8Pzcek", poster: "/images/work/ix-workshop/rpki-hero-stage-wide.jpg" }],
     facts: [
       { label: "Date", value: "14 to 16 April 2025" },
       { label: "Venue", value: "Punjab Information Technology Board, Lahore" },
@@ -33637,6 +33648,8 @@ var site = {
     discipline: "Documentary",
     image: "/images/work/bat-chance/hero-coach-and-team.jpg",
     imageAlt: "A coach with a bat talks to a line of girls in pink and green tracksuits",
+    youtubeId: "u43gHEzVxsY",
+    poster: "/images/work/bat-chance/match-with-crowd.jpg",
     link: { label: "Read about the programme on PAGE", href: "https://page.org.pk/bat-for-a-chance/" },
     facts: [
       { label: "Programme", value: "Achieve" },
@@ -33706,7 +33719,7 @@ var site = {
     discipline: "Event",
     image: "/images/work/usf-azadi/hero-team-cake.jpg",
     imageAlt: "A group with Pakistan flags stands behind an Independence Day cake",
-    youtubeId: "TWP6VCMhqPw",
+    youtubeId: "YF4my13xHKY",
     poster: "/images/work/usf-azadi/stage-and-guests.jpg",
     facts: [
       { label: "Date", value: "August 2026" },
@@ -33746,7 +33759,7 @@ var site = {
     discipline: "Film & photo story",
     image: "/images/work/unops-floods/canal-tents-wide.jpg",
     imageAlt: "Tents line the bank of a flooded canal in Sindh",
-    vimeo: { id: "793313255", hash: "1b591d040b" },
+    youtubeId: "lFp7lpJm6os",
     poster: "/images/work/unops-floods/film-flooded-road-aerial.jpg",
     link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/a-difficult-lesson-from-the-pakistan-floods" },
     facts: [
@@ -33806,7 +33819,7 @@ var site = {
     discipline: "Film & photo story",
     image: "/images/work/unops-police/hero-drill.jpg",
     imageAlt: "Women police trainees in berets during drill on the parade ground",
-    vimeo: { id: "704040968", hash: "749bb778bb" },
+    youtubeId: "mZw8tTSUVD4",
     poster: "/images/work/unops-police/film-parade-salute.jpg",
     link: { label: "Read the story on unops.org", href: "https://www.unops.org/news-and-stories/stories/breaking-down-barriers-for-female-police-officers" },
     facts: [
@@ -33869,6 +33882,8 @@ var site = {
     discipline: "Event",
     image: "/images/work/werise/hero-panel-stage-wide.jpg",
     imageAlt: "Five women on a panel under the WeRISE backdrop",
+    youtubeId: "Dm0WnFOSLLM",
+    poster: "/images/work/werise/audience-wide.jpg",
     link: { label: "Read the report on ProPakistani", href: "https://propakistani.pk/2021/12/17/isoc-organizes-werise-to-emphasize-the-big-gender-gap-in-mobile-internet-usage/" },
     facts: [
       { label: "Date", value: "11 December 2021" },
@@ -33938,7 +33953,7 @@ var site = {
     discipline: "Documentary film & photography",
     image: "/images/work/disability-exchange/hero-oregon-coast-group.jpg",
     imageAlt: "The exchange group together on the Oregon coast",
-    youtubeId: "_1i_7d9a9ws",
+    // TODO: the 21-minute film. Imran wants only videos from youtube.com/redonfilms and it is not there yet (old copy: _1i_7d9a9ws).
     poster: "/images/work/disability-exchange/golden-gate-group.jpg",
     link: { label: "About the exchange on miusa.org", href: "https://www.miusa.org/event/pakistanexchange/" },
     facts: [
@@ -34011,7 +34026,7 @@ var site = {
     discipline: "Photography & film coverage",
     image: "/images/work/emirates/a380-flags.jpg",
     imageAlt: "Two pilots wave the flags of Pakistan and the UAE from the cockpit windows of an A380",
-    youtubeId: "oJtt5SnJfDg",
+    youtubeId: "FcRTogr3Vxc",
     facts: [
       { label: "Date", value: "8 July 2018" },
       { label: "Flight", value: "EK2524, Dubai to Islamabad" },
@@ -34070,7 +34085,7 @@ var site = {
     discipline: "Documentary",
     image: "/images/work/lasoona-clean.jpg",
     imageAlt: "A trainee at work in the Lasoona Brave Project",
-    youtubeId: "plvHzvbDIGc"
+    youtubeId: "7mdrPi4nxg0"
   },
   {
     // Facts from the Internet Society's own story on the project, linked on the page. Text is ours.
@@ -34092,7 +34107,7 @@ var site = {
     discipline: "Documentary",
     image: "/images/work/connecting-pakistan/session-portrait.jpg",
     imageAlt: "A young woman in orange speaks to a group outdoors, from the Connecting Pakistan film",
-    youtubeId: "F0aSyRMBrLE",
+    youtubeId: "pLVISbOugOI",
     facts: [
       { label: "Location", value: "Lasbela, Balochistan" },
       { label: "Featured", value: "WANG Lab of Innovation (WALI)" },
@@ -34130,7 +34145,7 @@ var site = {
   },
   {
     // Facts from the printed report. Page 4 credits "Creative Design, Layout, and Printing: Redon Films".
-    // The film, published on PTA's channel, is ours too (Imran, 27 Dec 2026). Mockups are rendered from the real cover and pages.
+    // The film is ours too (Imran, 27 Dec 2026). Mockups are rendered from the real cover and pages.
     slug: "pta-annual-report",
     disciplines: ["C", "D", "A"],
     category: "Design",
@@ -34148,7 +34163,7 @@ var site = {
     discipline: "Design, print & film",
     image: "/images/work/pta/hero.jpg",
     imageAlt: "Three copies of the PTA Annual Report 2026 standing side by side",
-    youtubeId: "zahye1po7ks",
+    youtubeId: "yyHvFyobJ7Q",
     facts: [
       { label: "Edition", value: "30 Years Commemorative Edition" },
       { label: "Covers", value: "Financial year 2025-26" },
@@ -34193,7 +34208,7 @@ var team = [
   { name: "Imran K. Khattak", role: "Chief Executive Officer", photo: "/images/team/imran-k-khattak.webp", bio: "Leads Redon Films and its vision: stories that make people feel, and move them to act.", focus: ["Leadership", "Strategy", "Storytelling"], profile: "Leads Redon Films as an integrated Media 360 company. He believes in stories that make people feel and move them to act." },
   { name: "Omer Jafri", role: "Executive Director", photo: "/images/team/omer-jafri.webp", bio: "Runs the studio day to day, keeping every production, client and deadline on track.", focus: ["Operations", "Client partnerships"], profile: "Runs the studio day to day, keeping productions, budgets, clients and deadlines moving together across every discipline." },
   { name: "Rimsha Shabbir", role: "Director Programs", photo: "/images/team/rimsha-shabbir.webp", bio: "Shapes and manages programmes with development partners, from first brief to final report.", focus: ["Programmes", "Partnerships"], profile: "Shapes and manages programmes with development partners, turning their goals into a clear plan from first brief to final report." },
-  { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrehman-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
+  { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrahman-mahmood-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
   { name: "Jawad H. Shah", role: "Director & Producer", photo: "/images/team/jawad-h-shah-suit.webp", bio: "Directs and produces films in the field, from the first shot list to the final cut.", focus: ["Directing", "Producing"], profile: "Directs and produces films in the field, from the first shot list to the final cut, with people telling their own stories." },
   { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim-suit.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
   { name: "Faisal R. Khan", role: "Director & Producer", photo: "/images/team/faisal-r-khan-suit.webp", bio: "Directs and produces, bringing stories from location to screen.", focus: ["Directing", "Producing"], profile: "Directs and produces, planning the shoot, leading the crew on the day and shaping the film in the edit." },
