@@ -73,7 +73,7 @@ const options = [
 export default function LogoOptions() {
   return (
     <div className="lo-page">
-      <header className="lo-intro"><h1>Client logos: four dark samples</h1><p>All 22 names are here. Where a name is written in plain letters, we still need that logo file.</p></header>
+      <header className="lo-intro"><h1>Client logos: four dark samples</h1><p>All 22 of your clients, with their own logos in white. Tell me the number you like.</p></header>
       {options.map(({ name, text, C }, i) => (
         <div key={name} id={`option-${i + 1}`}><div className="lo-tag"><b>{i + 1}</b><div><strong>{name}</strong><p>{text}</p></div></div><C /></div>
       ))}
