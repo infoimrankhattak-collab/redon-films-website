@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 import type { Person } from "@/content/site";
 import { Portrait } from "./shared";
@@ -25,12 +24,6 @@ export default function TeamMosaic({ team, cutout = false }: { team: Person[]; c
           </div>
         </li>
       ))}
-      {/* Fills the last cell so the block ends square on computers (5 across) and phones (2 across). */}
-      {team.length % 2 === 1 && (
-        <li className="tm-tile tm-join">
-          <Link href="/contact"><span className="display">Work<br />with us</span><span className="tm-arrow" aria-hidden="true">→</span></Link>
-        </li>
-      )}
     </ul>
   );
 }
