@@ -31,9 +31,9 @@ function Building() {
       <header><Kicker /><h2>Seven rooms. <em>One&nbsp;roof.</em></h2></header>
       <div className="bo-house-grid">
         <div ref={box} className="bo-model">
-          <Image src="/images/service-options/studio-model.webp" alt="A model of the studio with seven rooms, one for each discipline" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" />
+          <Image src="/images/studio/rooms.webp" alt="A model of the studio with seven rooms, one for each discipline" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" />
           {rooms.map(([slug, [l, t, r, b]], i) => (
-            <Image key={slug} className={`bo-lit${i === on ? " is-on" : ""}`} src="/images/service-options/studio-model-red.webp" alt="" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" style={{ clipPath: `inset(${t}% ${100 - r}% ${100 - b}% ${l}%)` }} />
+            <Image key={slug} className={`bo-lit${i === on ? " is-on" : ""}`} src="/images/studio/rooms-red.webp" alt="" width={2000} height={1580} sizes="(max-width: 900px) 100vw, 66vw" style={{ clipPath: `inset(${t}% ${100 - r}% ${100 - b}% ${l}%)` }} />
           ))}
           {rooms.map(([slug, [l, t, r, b]], i) => (
             <button key={slug} type="button" aria-label={bySlug(slug).name} aria-pressed={i === on} style={{ left: `${l}%`, top: `${t}%`, width: `${r - l}%`, height: `${b - t}%` }} {...pick(() => { setHeld(true); setOn(i); })} />
