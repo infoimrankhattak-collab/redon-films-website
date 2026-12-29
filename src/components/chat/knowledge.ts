@@ -125,7 +125,11 @@ export function localAnswer(question: string): LocalAnswer {
     };
   }
 
-  if (has(q, ["work", "portfolio", "project", "case", "example", "showreel", "reel", "documentar"])) {
+  if (has(q, ["showreel", "reel"])) {
+    return { text: "Our 2026 showreel is on the home page. Press Play in the stream of photos to watch it with sound.", links: [{ label: "Watch the showreel", href: "/#showreel" }] };
+  }
+
+  if (has(q, ["work", "portfolio", "project", "case", "example", "documentar"])) {
     return {
       text: `Recent work includes ${projects.map((p) => `${p.name} for ${p.client}`).join("; ")}.`,
       links: [{ label: "See all work", href: "/work" }],
