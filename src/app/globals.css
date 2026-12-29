@@ -2564,3 +2564,11 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .pblock img { object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.1,1); }
 .pblock figure:hover img { transform: scale(1.03); }
 @media (max-width: 700px) { .pblock:not(.is-stack) .pblock-row { flex-direction: column; } .pblock:not(.is-stack) figure { flex: none !important; width: 100%; } }
+
+/* Team: last tile, a link to the contact page */
+.tm-join { background: var(--red); }
+.tm-join::after { display: none; }
+.tm-join a { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 16px; color: #fff; }
+.tm-join .display { font-size: clamp(28px, 3.2vw, 52px); line-height: .95; }
+.tm-arrow { font-size: 32px; line-height: 1; transition: transform .35s; }
+.tm-join a:hover .tm-arrow, .tm-join a:focus-visible .tm-arrow { transform: translateX(10px); }
