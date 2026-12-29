@@ -16,7 +16,7 @@ export default function PageTransition() {
     const main = document.querySelector("main");
     main?.classList.remove("pt-page");
     // The contact overlay brings its own entrance. Fading <main> would trap it under the header while it runs.
-    if (!main || path === "/contact") return;
+    if (!main || path.replace(/\/$/, "") === "/contact") return;
     void main.offsetWidth; main.classList.add("pt-page");
     const done = () => main.classList.remove("pt-page");
     main.addEventListener("animationend", done, { once: true });

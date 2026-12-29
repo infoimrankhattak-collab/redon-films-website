@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { menu, verticals } from "@/content/site";
 import SocialIcons from "./SocialIcons";
+import { disciplineHref } from "@/lib/disciplines";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -73,7 +74,7 @@ export default function Header() {
           </div>
           <div className="label" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 12, marginTop: "clamp(12px, 2.6vh, 28px)", paddingTop: 16, borderTop: "1px solid rgba(10,10,10,.35)", letterSpacing: "0.14em" }}>
             <nav aria-label="Disciplines" style={{ display: "flex", flexWrap: "wrap", gap: "8px 20px" }}>
-              {verticals.map((v) => <Link key={v.key} href={`/#v-${v.slug}`} onClick={close} className="menu-disc">{v.short}</Link>)}
+              {verticals.map((v) => <Link key={v.key} href={disciplineHref(v.key)} onClick={close} className="menu-disc">{v.short}</Link>)}
             </nav><span>Redon Films © 2026</span>
           </div>
         </div>

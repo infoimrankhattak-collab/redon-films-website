@@ -1,6 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Fragment } from "react";
 import { verticals } from "@/content/site";
+import { disciplineHref } from "@/lib/disciplines";
 
 // One picture from our own work for each discipline. Digital shows this website.
 const photos: Record<string, { src: string; alt: string; pos?: string }> = {
@@ -31,7 +33,7 @@ export default function Capabilities() {
             <article className={`sk-card sk-${colours[i % 3]}`} style={{ top: `calc(var(--sk-top) + ${i * 12}px)` }}>
               <div className="sk-text">
                 <span className="sk-n" aria-hidden="true">{i + 1}</span>
-                <div><h3>{v.name}</h3><p>{v.line}</p></div>
+                <div><h3><Link href={disciplineHref(v.key)}>{v.name}</Link></h3><p>{v.line}</p></div>
                 <ul>{v.services.map((s) => <li key={s}>{s}</li>)}</ul>
               </div>
               <div className="sk-pic"><Image src={p.src} alt={p.alt} fill sizes="(max-width: 900px) 100vw, 50vw" style={{ objectFit: "cover", objectPosition: p.pos }} /></div>

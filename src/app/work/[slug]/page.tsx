@@ -6,6 +6,12 @@ import { projects, verticals } from "@/content/site";
 import ProjectHero from "@/components/m360/ProjectHero";
 import PhotoBlock from "@/components/m360/PhotoBlock";
 import FilmPlayer from "@/components/m360/FilmPlayer";
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
+import JsonLd from "@/components/seo/JsonLd";
+import { projectSeo } from "@/content/seo";
+import { serviceBySlug } from "@/content/services";
+import { disciplineHref } from "@/lib/disciplines";
+import { breadcrumbs, pageMeta, projectMeta, projectVideos, webPage } from "@/lib/seo";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
@@ -15,11 +21,7 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   const { slug } = await params;
   const p = projects.find((x) => x.slug === slug);
   if (!p) return {};
-  return {
-    title: p.name,
-    description: p.summary,
-    openGraph: { title: `${p.name} · Redon Films`, description: p.summary, images: [{ url: p.image }] },
-  };
+  return pageMeta(projectMeta(p));
 }
 
 export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
@@ -29,11 +31,15 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
   const p = projects[index];
   const next = projects[(index + 1) % projects.length];
   const used = verticals.filter((v) => p.disciplines.includes(v.key));
+  const related = (projectSeo[p.slug]?.services ?? []).flatMap((s) => serviceBySlug(s) ?? []);
+  const trail = [{ name: "Work", path: "/work/" }, { name: p.name, path: `/work/${p.slug}/` }];
 
   return (
     <article className="pp">
+      <JsonLd data={[webPage(projectMeta(p)), breadcrumbs(trail), ...projectVideos(p)]} />
       <ProjectHero image={p.image} alt={p.imageAlt} client={p.client} title={p.name} code={p.code} />
 
+      <div className="se-crumbbar"><Breadcrumbs trail={trail} /></div>
       <section className="pp-intro">
         <p className="pp-lead" data-reveal>{p.summary}</p>
         <dl className="pp-meta">
@@ -109,12 +115,17 @@ export default async function WorkPage({ params }: PageProps<"/work/[slug]">) {
             const on = p.disciplines.includes(v.key);
             return (
               <li key={v.key} className={on ? "is-on" : undefined}>
-                <Link href={`/#v-${v.slug}`}><b className="display">{v.key}</b><span>{v.name}</span></Link>
+                <Link href={disciplineHref(v.key)}><b className="display">{v.key}</b><span>{v.name}</span></Link>
               </li>
             );
           })}
         </ul>
         <p>{used.length} of 7 disciplines, delivered by one team.</p>
+        {related.length > 0 && (
+          <p className="se-more">Need something similar? See {related.map((s, i) => (
+            <span key={s.slug}>{i > 0 && (i === related.length - 1 ? " and " : ", ")}<Link href={`/services/${s.slug}`} className="se-a">{s.name}</Link></span>
+          ))}.</p>
+        )}
       </section>
 
       <Link href={`/work/${next.slug}`} className="pp-next" data-cursor="view">

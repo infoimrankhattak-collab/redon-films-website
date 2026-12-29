@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { site, verticals } from "@/content/site";
 import SocialIcons from "../SocialIcons";
+import { disciplineHref } from "@/lib/disciplines";
 
 // Option 3: through the viewfinder. The footer sits inside camera framing: corner marks,
 // a blinking REC, and a running timecode that is the real time in Islamabad.
@@ -29,16 +30,23 @@ export default function FooterViewfinder() {
             <Image src="/images/redon-logo.png" alt="Redon Films" width={146} height={56} style={{ height: 52, width: "auto" }} />
             <span>{site.positioning}</span>
           </div>
+          <nav className="fv-col" aria-label="Site">
+            <span className="label fv-h">Explore</span>
+            <Link href="/about">About Redon Films</Link>
+            <Link href="/work">Our work</Link>
+            <Link href="/services">All services</Link>
+            <Link href="/insights">Insights</Link>
+            <Link href="/contact">Contact us</Link>
+          </nav>
           <nav className="fv-col" aria-label="Disciplines">
             <span className="label fv-h">What we do</span>
-            {verticals.map((v) => <Link key={v.key} href={`/#v-${v.slug}`}><b>{v.key}</b> {v.name}</Link>)}
+            {verticals.map((v) => <Link key={v.key} href={disciplineHref(v.key)}><b>{v.key}</b> {v.name}</Link>)}
           </nav>
           <div className="fv-col">
             <span className="label fv-h">Studio</span>
             <span>{site.address}</span>
             <a href={`mailto:${site.email}`}>{site.email}</a>
             <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
-            <Link href="/contact">Contact us</Link>
             <SocialIcons size={18} button={42} gap={8} />
           </div>
         </div>
