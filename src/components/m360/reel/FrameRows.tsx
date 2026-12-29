@@ -3,11 +3,13 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { wall } from "./wall";
 import { ReelModal, PlayIcon } from "./shared";
+import { useOnLeave } from "@/lib/useOnLeave";
 
 // Option 15: four rows of photos from our projects streaming past in opposite directions, like the moving marquee,
 // faster when you scroll faster. A big red Play sits in the middle of the stream.
 export default function FrameRows({ id }: { id?: string }) {
   const [open, setOpen] = useState(false);
+  useOnLeave(() => setOpen(false));
   const rows = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let last = window.scrollY, v = 0, raf = 0, x = 0;
