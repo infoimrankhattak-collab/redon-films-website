@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRef, useState } from "react";
+import { simple } from "./SimpleOptions";
 import { Kicker, pad, photos, Pic, pick, verticals } from "./shared";
 
 // 1. Seven framed pictures on a white wall, each with a small museum label.
@@ -155,10 +156,10 @@ const options = [
 export default function ServiceOptions() {
   return (
     <div className="so-page">
-      <header className="so-intro"><h1>Services section: six light options</h1><p>Each one is working, so try it with your mouse or finger. Then tell me the number you like.</p></header>
-      {options.map(({ name, text, C }, i) => (
-        <div key={name} id={`option-${i + 1}`} className="so-opt">
-          <div className="so-tag"><b>{i + 1}</b><div><strong>{name}</strong><p>{text}</p></div></div>
+      <header className="so-intro"><h1>Services section: simpler light options</h1><p>Six new ones, numbered 7 to 12. The first six are still further down the page. Tell me the number you like.</p></header>
+      {[...simple.map((o, i) => ({ ...o, n: i + 7 })), ...options.map((o, i) => ({ ...o, n: i + 1 }))].map(({ name, text, C, n }) => (
+        <div key={name} id={`option-${n}`} className="so-opt">
+          <div className="so-tag"><b>{n}</b><div><strong>{name}</strong><p>{text}</p></div></div>
           <C />
         </div>
       ))}
