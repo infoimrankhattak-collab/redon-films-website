@@ -15,7 +15,7 @@ const PORT = Number(process.env.PORT || (arg > 0 && process.argv[arg + 1])) || 3
 const TYPES = {
   ".html": "text/html; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".jpg": "image/jpeg",
-  ".png": "image/png", ".webp": "image/webp", ".avif": "image/avif", ".ico": "image/x-icon", ".mp4": "video/mp4", ".woff2": "font/woff2",
+  ".png": "image/png", ".webp": "image/webp", ".ico": "image/x-icon", ".mp4": "video/mp4", ".woff2": "font/woff2",
   ".xml": "application/xml; charset=utf-8",
 };
 const TEXT = new Set([".html", ".txt", ".css", ".js", ".json", ".svg", ".xml"]);
@@ -23,7 +23,7 @@ const REDIRECTS = { "/work/lasbela-connectivity": [308, "/work/connecting-pakist
 
 const stat = (f) => fs.promises.stat(f).catch(() => null);
 
-async function sendFile(req, res, file, st, status = 200, extra = {}) {
+async function sendFile(req, res, file, st, status = 200) {
   const ext = path.extname(file).toLowerCase();
   const etag = `W/"${st.size.toString(16)}-${Math.trunc(st.mtimeMs).toString(16)}"`;
   const headers = {
@@ -31,10 +31,9 @@ async function sendFile(req, res, file, st, status = 200, extra = {}) {
     "X-Content-Type-Options": "nosniff",
     "Cache-Control": file.includes(`${path.sep}_next${path.sep}static${path.sep}`)
       ? "public, max-age=31536000, immutable"
-      : file.startsWith(path.join(ROOT, "_img") + path.sep) ? "public, max-age=2592000"
+      : file.startsWith(path.join(ROOT, "_pics") + path.sep) ? "public, max-age=2592000"
       : TEXT.has(ext) && ext !== ".svg" ? "no-cache" : "public, max-age=86400",
     ETag: etag,
-    ...extra,
   };
   if (status === 200 && req.headers["if-none-match"] === etag) return res.writeHead(304, headers).end();
 
@@ -92,6 +91,7 @@ async function handle(req, res) {
   const [rawPath, query] = req.url.split("?", 2);
   let p;
   try { p = decodeURIComponent(rawPath); } catch { return res.writeHead(400).end(); }
+  if (p.startsWith("/_img/")) p = "/_pics" + p.slice(5); // the name used before 30 December 2026
   const bare = p.replace(/\/+$/, "") || "/";
   if (bare === "/api/chat") return chat(req, res);
   if (req.method !== "GET" && req.method !== "HEAD") return res.writeHead(405, { Allow: "GET, HEAD" }).end();
@@ -100,17 +100,6 @@ async function handle(req, res) {
   const file = path.join(ROOT, p);
   const safe = (file === ROOT || file.startsWith(ROOT + path.sep)) && !p.includes("\0");
   let st = safe && (await stat(file));
-
-  // The two large sizes of each picture are stored once, as a 1600px AVIF, to keep the upload small.
-  // Browsers without AVIF get the 750px WebP. "private" stops a shared cache mixing the two up.
-  const large = !st && safe && /^(\/_img\/.+)-(?:1200|1920)\.webp$/.exec(p);
-  if (large) {
-    const avif = /image\/avif/.test(req.headers.accept || "");
-    const alt = path.join(ROOT, large[1] + (avif ? "-1600.avif" : "-750.webp"));
-    st = await stat(alt);
-    if (st) return sendFile(req, res, alt, st, 200, { Vary: "Accept", "Cache-Control": "private, max-age=2592000" });
-  }
-
   if (st && st.isFile()) return sendFile(req, res, file, st);
   if (st && st.isDirectory()) {
     const index = path.join(file, "index.html");
