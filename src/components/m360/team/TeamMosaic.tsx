@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import type { Person } from "@/content/site";
 import { Portrait } from "./shared";
@@ -24,6 +25,14 @@ export default function TeamMosaic({ team, cutout = false }: { team: Person[]; c
           </div>
         </li>
       ))}
+      {cutout && (
+        <li className="tm-end">
+          <Link href="/contact">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" strokeWidth="1.6" /><circle cx="20" cy="20" r="4" fill="currentColor" /></svg>
+            <div><strong className="display">And your story</strong><br /><span>Work with us →</span></div>
+          </Link>
+        </li>
+      )}
     </ul>
   );
 }

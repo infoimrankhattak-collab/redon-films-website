@@ -329,7 +329,7 @@ export const services: Service[] = [
       { name: "Run and report", text: "Our team runs the day and covers it. You receive the pictures, the film and the report." },
     ],
     brief: ["Purpose and type of event", "Date, city and preferred venue", "Expected guests, and any dignitaries or international delegates", "Services you need, or everything", "Budget range"],
-    image: "/images/work/apt/hall-lounges.jpg",
+    image: "/images/work/apt/hall-lounges-large.jpg",
     imageAlt: "Conference set-up in Islamabad: lounges for dignitaries facing the stage in Shamadan Hall, Serena Hotel",
     projects: ["apt-symposium-2026", "ccc-policy-dialogue", "pakistan-peering-roadshow", "universal-acceptance-day-2025", "ix-technical-workshop", "werise"],
     related: ["photography-videography", "branding-graphic-design", "training-capacity-building"],
