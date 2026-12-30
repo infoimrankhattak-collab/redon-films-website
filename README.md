@@ -17,6 +17,11 @@ npm run build && npm start
 | All text, projects, team, credits, clients | `src/content/site.ts` |
 | Homepage | `src/app/page.tsx` |
 | Case-study pages (`/work/<slug>`) | `src/app/work/[slug]/page.tsx` |
+| Services, their pages and FAQs | `src/content/services.ts` |
+| Insights articles | `src/content/insights.ts` |
+| Search titles and descriptions of projects, film dates, homepage FAQs | `src/content/seo.ts` |
+| Page metadata and structured data (JSON-LD) | `src/lib/seo.ts` |
+| `sitemap.xml`, `robots.txt`, `llms.txt` | `src/lib/crawl.ts` |
 | Nav and full-screen menu | `src/components/Header.tsx` |
 | Custom cursor | `src/components/Cursor.tsx` |
 | TV switch-on intro | `src/components/TvIntro.tsx` + `.tv` in `globals.css` |
@@ -24,7 +29,13 @@ npm run build && npm start
 | Colours, fonts, animations | `src/app/globals.css` |
 | Images and video | `public/images`, `public/video` |
 
-To add a project, add an entry to `projects` in `src/content/site.ts` and drop its still in `public/images/work/`.
+To add a project, add an entry to `projects` in `src/content/site.ts` and drop its still in `public/images/work/`. Then give it a search title, a description and its services in `projectSeo` (`src/content/seo.ts`). If it has a film, add the YouTube upload date and length to `films` there. The page, its structured data and the sitemap follow by themselves.
+
+Only add leaders, clients, awards or reviews to these files when they are confirmed: they are published to search engines as facts.
+
+## Two builds
+
+`npm run build` is the normal Next.js build (Vercel). `npm run build:static` writes the plain-file site for GoDaddy to `out/`, with all pictures as WebP in four sizes. Files named `route.server.ts` and `route.static.ts` belong to one build each.
 
 ## Still to do
 
