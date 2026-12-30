@@ -43,14 +43,14 @@ export default function CeoNote() {
           <div ref={dot} className="cn-dot">
             <svg ref={ring} className="cn-ring" viewBox="0 0 200 200" aria-hidden="true">
               <defs><path id="cn-c" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0" /></defs>
-              <text><textPath href="#cn-c" textLength="574" lengthAdjust="spacing">Imran K. Khattak · Chief Executive Officer · Redon Films · </textPath></text>
+              <text><textPath href="#cn-c" textLength="574" lengthAdjust="spacing">Imran Karim Khattak · Chief Executive Officer · Redon Films · </textPath></text>
             </svg>
             <div className="cn-photo">
-              <Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak, Chief Executive Officer" fill sizes="(max-width: 900px) 80vw, 34vw" style={{ objectFit: "cover" }} />
+              <Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak, Chief Executive Officer" fill sizes="(max-width: 900px) 80vw, 34vw" style={{ objectFit: "cover" }} />
             </div>
           </div>
           <div className="cn-id">
-            <span className="display">Imran K. Khattak</span>
+            <span className="display">Imran Karim Khattak</span>
             <span>Chief Executive Officer</span>
           </div>
         </div>
@@ -65,7 +65,7 @@ export default function CeoNote() {
             {paras.map((p, i) => <p key={i} data-reveal data-delay={i * 0.08}>{p}</p>)}
           </div>
           <div className="cn-sign">
-            <span className="serif">Imran K. Khattak</span>
+            <span className="serif">Imran Karim Khattak</span>
             <span className="label">CEO, Redon Films</span>
           </div>
         </div>

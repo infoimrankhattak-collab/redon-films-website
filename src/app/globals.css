@@ -2015,7 +2015,7 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .tm-tile.is-open .tm-cap, .tm-tile:focus-within .tm-cap { transform: none; }
 .tm-cap { gap: 4px; padding: 16px; background: linear-gradient(to top, rgba(0,0,0,.92) 0, rgba(0,0,0,.75) 60%, transparent); padding-top: 60px; }
 .tm-cap .tm-role { font-size: 12px; color: #fff; opacity: .8; }
-.tm-bio { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: rgba(255,255,255,.9); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tm-bio { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: rgba(255,255,255,.9); display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 700px) { .tm-bio { font-size: 11.5px; -webkit-line-clamp: 6; } .tm-cap { padding: 10px; padding-top: 40px; } .tm-cap strong { font-size: 16px; } }
 @media (max-width: 700px), (pointer: coarse) {
   .tm-bio { display: none; }
@@ -2501,5 +2501,5 @@ html.cur-hide .cur, html.cur-hide .ring { opacity: 0; }
 .tm-end svg { width: 38px; height: 38px; }
 .tm-end strong { font-size: clamp(22px, 2vw, 32px); font-weight: 800; line-height: .98; text-transform: uppercase; }
 .tm-end span { font-size: 13px; margin-top: 10px; }
-@media (max-width: 1100px) { .tm--cut { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 1279px) { .tm--cut { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .tm--cut { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

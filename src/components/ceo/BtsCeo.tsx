@@ -14,14 +14,14 @@ export default function BtsCeo() {
     <section className="c4">
       <div className="c4-grid">
         <figure className="c4-photo">
-          <Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak" fill sizes="(max-width: 900px) 100vw, 45vw" style={{ objectFit: "cover" }} />
+          <Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak" fill sizes="(max-width: 900px) 100vw, 45vw" style={{ objectFit: "cover" }} />
           <figcaption className="label">Imran on set · placeholder photo</figcaption>
         </figure>
         <div className="c4-copy">
           <span className="label" style={{ color: "var(--red)" }}>A word from the CEO</span>
           <blockquote className="c4-quote">&ldquo;We don&rsquo;t make content. We make people <em>feel</em> something, and then do something.&rdquo;</blockquote>
           <p className="c4-body">Twenty years, hundreds of shoots, one measure: does it stay with you after the screen goes dark?</p>
-          <span className="c4-by"><b>Imran K. Khattak</b> · Chief Executive Officer</span>
+          <span className="c4-by"><b>Imran Karim Khattak</b> · Chief Executive Officer</span>
         </div>
       </div>
       <ul className="c4-strip">

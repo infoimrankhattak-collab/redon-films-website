@@ -55,13 +55,13 @@ export default function CeoMessage() {
       <div className="ceo-grid">
         <div className="ceo-photo-col">
           <figure className="ceo-photo" data-in>
-            <Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak, Chief Executive Officer" fill sizes="(max-width: 900px) 100vw, 40vw" style={{ objectFit: "cover" }} />
+            <Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak, Chief Executive Officer" fill sizes="(max-width: 900px) 100vw, 40vw" style={{ objectFit: "cover" }} />
             <div ref={tint} className="ceo-tint" aria-hidden="true" />
             <span className="ceo-corner tl" aria-hidden="true" /><span className="ceo-corner tr" aria-hidden="true" />
             <span className="ceo-corner bl" aria-hidden="true" /><span className="ceo-corner br" aria-hidden="true" />
             <span className="ceo-rec label" aria-hidden="true"><span className="rec" /> Rec</span>
             <figcaption className="ceo-third">
-              <span className="ceo-third-name display">Imran K. Khattak</span>
+              <span className="ceo-third-name display">Imran Karim Khattak</span>
               <span className="ceo-third-role">Chief Executive Officer · Redon Films</span>
             </figcaption>
             <span className="ceo-progress" aria-hidden="true"><span ref={bar} /></span>
@@ -80,7 +80,7 @@ export default function CeoMessage() {
           </div>
           <div className="ceo-sign">
             <div>
-              <span className="ceo-sign-name">Imran K. Khattak</span>
+              <span className="ceo-sign-name">Imran Karim Khattak</span>
               <span className="ceo-sign-role">Chief Executive Officer</span>
             </div>
           </div>

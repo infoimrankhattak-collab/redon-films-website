@@ -27,11 +27,11 @@ export default function LetterCeo() {
       <div ref={ref} className={`c2-paper ${hand.className}${on ? " is-on" : ""}`}>
         <figure className="c2-polaroid">
           <span className="c2-tape" aria-hidden="true" />
-          <div className="c2-pic"><Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak" fill sizes="220px" style={{ objectFit: "cover" }} /></div>
+          <div className="c2-pic"><Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak" fill sizes="220px" style={{ objectFit: "cover" }} /></div>
           <figcaption>Imran, Islamabad</figcaption>
         </figure>
         {paras.map((p, n) => <p key={n} style={{ transitionDelay: `${0.3 + n * 0.9}s` }}>{p}</p>)}
-        <p className="c2-sign" style={{ transitionDelay: `${0.3 + paras.length * 0.9}s` }}>Imran K. Khattak</p>
+        <p className="c2-sign" style={{ transitionDelay: `${0.3 + paras.length * 0.9}s` }}>Imran Karim Khattak</p>
         <svg className="c2-line" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true" style={{ animationDelay: `${0.9 + paras.length * 0.9}s` }}>
           <path d="M4 14 C 80 4, 160 18, 296 8" />
         </svg>
