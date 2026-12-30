@@ -134,7 +134,7 @@ export const films: Record<string, { uploaded: string; length: string }> = {
 };
 
 /** Leaders named in the structured data: only people whose title is confirmed (see the TODOs beside `team` in site.ts). */
-export const leaders = ["Imran K. Khattak", "Omer Jafri", "Rimsha Shabbir", "Jawad Hussain Shah", "Rayyan Bin Asim", "Faisal Rehman Khan"];
+export const leaders = ["Imran Karim Khattak", "Omer Jafri", "Rimsha Shabbir", "Jawad Hussain Shah", "Rayyan Bin Asim", "Faisal Rehman Khan"];
 
 export type Faq = { q: string; a: string };
 

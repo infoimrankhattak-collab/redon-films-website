@@ -40,7 +40,7 @@ const places = [
 const faqs: Faq[] = [
   { q: "What is Redon Films?", a: "Redon Films is a media production house and integrated creative agency in Islamabad, Pakistan. It is registered as Redon Films (Private) Limited and works in film, photography, design, printing, digital, communications, events and training." },
   { q: "Where is Redon Films located?", a: `The studio is at ${site.address}, Pakistan. You can call or WhatsApp ${site.phone}, or email ${site.email}. We work across Pakistan and travel abroad for projects.` },
-  { q: "Who leads Redon Films?", a: "Imran K. Khattak is the Chief Executive Officer and Omer Jafri is the Executive Director. The rest of the leadership team is listed [on this page](/about/#leadership)." },
+  { q: "Who leads Redon Films?", a: "Imran Karim Khattak is the Chief Executive Officer and Omer Jafri is the Executive Director. The rest of the leadership team is listed [on this page](/about/#leadership)." },
   { q: "Who has Redon Films worked with?", a: "Clients and partners include the Pakistan Telecommunication Authority, Universal Service Fund, Ministry of IT & Telecom, Internet Society, UNOPS, the U.S. Embassy, Emirates and Haidri Beverages. You can see the projects in [our work](/work/)." },
 ];
 

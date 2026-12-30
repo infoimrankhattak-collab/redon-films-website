@@ -40,7 +40,7 @@ Only add leaders, clients, awards or reviews to these files when they are confir
 ## Still to do
 
 - Replace `public/video/hero-loop.mp4` (a temporary light-leak loop) with a 15–20 second cut of the showreel, and point "Play the reel" at the reel.
-- Roles for Areeba Shabbir, Mahrukh Munir and Mehmood Rehman, and a photo of Saad Bin Saeed.
+- A photo of Saad Bin Saeed.
 - The CEO message is a draft; replace it with the CEO's own words.
 - Original vector logo (SVG) and transparent client logos.
 - Connect a CMS (e.g. Sanity) so the team can edit content without code.

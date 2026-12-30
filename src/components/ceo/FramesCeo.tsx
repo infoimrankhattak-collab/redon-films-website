@@ -31,10 +31,10 @@ export default function FramesCeo() {
       <div className="c3-stick">
         <div ref={track} className="c3-track">
           <div className="c3-intro">
-            <div className="c3-face"><Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak" fill sizes="200px" style={{ objectFit: "cover" }} /></div>
+            <div className="c3-face"><Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak" fill sizes="200px" style={{ objectFit: "cover" }} /></div>
             <span className="label" style={{ color: "var(--red)" }}>A word from the CEO</span>
             <h3 className="display c3-why">Why Redon<br />exists.</h3>
-            <span className="c3-by">Imran K. Khattak · Chief Executive Officer</span>
+            <span className="c3-by">Imran Karim Khattak · Chief Executive Officer</span>
           </div>
           {frames.map((f) => (
             <article key={f.n} className="c3-card">
