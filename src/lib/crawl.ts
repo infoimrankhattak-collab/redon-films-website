@@ -2,7 +2,7 @@
 // different settings: *.server.ts for Vercel, *.static.ts for the static build (see pageExtensions in next.config.ts).
 // Next's own sitemap.ts and robots.ts can't be used: the static export only accepts them with a setting that Vercel's build refuses.
 import { articles } from "@/content/insights";
-import { homeFaqs } from "@/content/seo";
+import { companyFaqs } from "@/content/seo";
 import { services } from "@/content/services";
 import { projects, site } from "@/content/site";
 import { SITE_DESCRIPTION, abs, plain } from "@/lib/seo";
@@ -42,7 +42,7 @@ export function llmsTxt() {
     "## Services", ...services.map((s) => `- [${s.name}](${abs(`/services/${s.slug}/`)}): ${s.description}`), "",
     "## Work", ...projects.map((p) => `- [${p.name}](${abs(`/work/${p.slug}/`)}), for ${p.client}: ${p.summary}`), "",
     "## Insights", ...articles.map((a) => `- [${a.title}](${abs(`/insights/${a.slug}/`)}): ${a.description}`), "",
-    "## Common questions", ...homeFaqs.flatMap((f) => [`### ${f.q}`, plain(f.a), ""]),
+    "## Common questions", ...companyFaqs.flatMap((f) => [`### ${f.q}`, plain(f.a), ""]),
     "## Company", `- [About](${abs("/about/")})`, `- [Contact](${abs("/contact/")})`, "",
   ].join("\n");
   return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });

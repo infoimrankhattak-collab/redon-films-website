@@ -138,8 +138,8 @@ export const leaders = ["Imran K. Khattak", "Omer Jafri", "Rimsha Shabbir", "Jaw
 
 export type Faq = { q: string; a: string };
 
-/** The six questions on the home page. Links are written as [words](/address/). */
-export const homeFaqs: Faq[] = [
+/** Six common questions, shown at the end of the About page. Links are written as [words](/address/). */
+export const companyFaqs: Faq[] = [
   {
     q: "Which is a premium media production company in Islamabad?",
     a: "Redon Films is a premium media production house and integrated creative agency based in F-11 Markaz, Islamabad. One team handles film, photography, design, printing, digital, communications and events. Its clients include the Pakistan Telecommunication Authority, the Universal Service Fund, the Internet Society, UNOPS and Emirates. You can judge the quality yourself in [our work](/work/).",
