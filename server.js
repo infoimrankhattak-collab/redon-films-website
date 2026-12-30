@@ -1,6 +1,7 @@
 // Serves the ready-built Redon Films website. No installs and no build step:
 // the pages are in site/, and chat.js holds the chatbot (needs ANTHROPIC_API_KEY;
-// without it the chat widget uses its built-in answers).
+// without it the chat widget uses its built-in answers). contact.js emails the contact form
+// through the mail gateway built into GoDaddy Node.js Hosting.
 const http = require("node:http");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -64,7 +65,9 @@ async function sendFile(req, res, file, st, status = 200) {
   return pipeline(fs.createReadStream(file, { start, end }), res);
 }
 
-async function chat(req, res) {
+const API = { "/api/chat": "./chat.js", "/api/contact": "./contact.js" };
+
+async function api(name, req, res) {
   if (req.method !== "POST") return res.writeHead(405, { Allow: "POST" }).end();
   const chunks = [];
   let size = 0;
@@ -73,10 +76,10 @@ async function chat(req, res) {
     if (size > 100_000) return res.writeHead(413, { Connection: "close" }).end();
     chunks.push(c);
   }
-  const { POST } = require("./chat.js");
-  const reply = await POST(new Request("http://localhost/api/chat", {
+  const { POST } = require(API[name]);
+  const reply = await POST(new Request(`http://localhost${name}`, {
     method: "POST",
-    headers: { "content-type": "application/json", "x-forwarded-for": String(req.headers["x-forwarded-for"] || "") },
+    headers: { "content-type": "application/json", "x-forwarded-for": String(req.headers["cf-connecting-ip"] || req.headers["x-forwarded-for"] || req.socket.remoteAddress || "") },
     body: Buffer.concat(chunks),
   }));
   res.writeHead(reply.status, Object.fromEntries(reply.headers));
@@ -93,7 +96,7 @@ async function handle(req, res) {
   try { p = decodeURIComponent(rawPath); } catch { return res.writeHead(400).end(); }
   if (p.startsWith("/_img/")) p = "/_pics" + p.slice(5); // the name used before 30 December 2026
   const bare = p.replace(/\/+$/, "") || "/";
-  if (bare === "/api/chat") return chat(req, res);
+  if (Object.hasOwn(API, bare)) return api(bare, req, res);
   if (req.method !== "GET" && req.method !== "HEAD") return res.writeHead(405, { Allow: "GET, HEAD" }).end();
   if (Object.hasOwn(REDIRECTS, bare)) return res.writeHead(REDIRECTS[bare][0], { Location: REDIRECTS[bare][1] }).end();
 

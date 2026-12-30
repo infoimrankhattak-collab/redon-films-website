@@ -33062,20 +33062,20 @@ var site = {
       { src: "/images/work/apt/backdrop.jpg", alt: "Media wall with APT, Ministry of IT & Telecom and USF logos", w: 1888, h: 1150 },
       { src: "/images/work/apt/session-speaker.jpg", alt: "A speaker presenting during one of the sessions", w: 935, h: 624 },
       { src: "/images/work/apt/souvenir-presentation.jpg", alt: "A souvenir presented to a speaker on stage", w: 935, h: 624 },
-      { src: "/images/work/apt/welcome-dinner.jpg", alt: "Delegates at the welcome dinner", w: 896, h: 760 }
+      { src: "/images/work/apt/welcome-dinner-table.jpg", alt: "Delegates at the welcome dinner", w: 920, h: 778 }
     ],
     scope: [
       {
         title: "The look",
         text: "We created the symposium identity: Islamabad's landmarks set against an illuminated digital grid, joining national identity with connectivity. It ran as a static design across print and as two screen animations on stage.",
         points: ["Key artwork and #APT2026 hashtag", "Static design and two screen animations", "One identity on every surface"],
-        photos: [{ src: "/images/work/apt/main-stage.jpg", alt: "The key artwork on the main stage screens", w: 998, h: 510 }]
+        photos: [{ src: "/images/work/apt/main-stage-wide.jpg", alt: "The key artwork on the main stage screens", w: 1462, h: 747 }]
       },
       {
         title: "The hall",
         text: "We laid out Shamadan Hall at the Serena Hotel: sofa lounges for dignitaries facing the stage, delegates behind them at draped tables with country flags and name plates, and a stage with lounge chairs, a podium and LED screens.",
         points: ["Dignitary lounges and delegate seating", "Country flags and name plates", "Stage, podium and LED screens"],
-        photos: [{ src: "/images/work/apt/hall-lounges.jpg", alt: "Dignitary sofa lounges set out in Shamadan Hall", w: 617, h: 415 }, { src: "/images/work/apt/hall-tables.jpg", alt: "Draped delegate tables under purple uplighting", w: 610, h: 415 }]
+        photos: [{ src: "/images/work/apt/hall-lounges-large.jpg", alt: "Dignitary sofa lounges set out in Shamadan Hall", w: 1206, h: 802 }, { src: "/images/work/apt/hall-tables-large.jpg", alt: "Draped delegate tables under purple uplighting", w: 1192, h: 802 }]
       },
       {
         title: "Arrival",
@@ -33093,7 +33093,7 @@ var site = {
         title: "Three days on stage",
         text: "We ran the programme: the opening ceremony with the Minister of IT & Telecom, then eleven sessions with 45 speakers from across the region, through to the closing session and the group photograph. Speakers and delegates were thanked with hand-painted Multani blue pottery plates, traditional rugs and acrylic shields.",
         points: ["Opening ceremony and 11 sessions", "45 speakers", "Multani blue pottery, rugs and shields as souvenirs"],
-        photos: [{ src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 }, { src: "/images/work/apt/pottery-plate.jpg", alt: "A hand-painted Multani blue pottery plate presented on stage", w: 667, h: 445 }]
+        photos: [{ src: "/images/work/apt/opening-group.jpg", alt: "Dignitaries on stage at the opening ceremony", w: 1008, h: 760 }, { src: "/images/work/apt/plate-presentation.jpg", alt: "A hand-painted plate in its presentation box, given on stage at the opening ceremony", w: 842, h: 507 }]
       },
       {
         title: "The evenings",
@@ -34219,7 +34219,8 @@ var team = [
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   // TODO: placeholder title for Fiza, waiting for Imran to confirm it
   { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
-  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] }
+  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
+  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", photo: "/images/team/muhammad-hamid-iqbal.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." }
 ], clientLogos = [
   { name: "Government of Pakistan", src: "/images/clients/white/government-of-pakistan.png", w: 261, h: 300, s: 1.3 },
   { name: "Emirates", src: "/images/clients/white/emirates.png", w: 434, h: 300, s: 1.18 },
