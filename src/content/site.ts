@@ -1254,11 +1254,11 @@ export const team: Person[] = [
   { name: "Faisal Rehman Khan", role: "Head of Media", photo: "/images/team/faisal-r-khan-suit.webp", bio: "Leads our media work, bringing stories from location to screen.", focus: ["Media", "Production"], profile: "Leads our media work, from planning the shoot and guiding the crew on the day to shaping the film in the edit." },
   { name: "Abdurrahman Mahmood Butt", role: "Associate Director & Producer", photo: "/images/team/abdurrahman-mahmood-butt.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
   { name: "Rayyan Bin Asim", role: "Director & Producer", photo: "/images/team/rayyan-bin-asim-suit.webp", bio: "Directs and produces documentaries and brand films with an eye for real people and places.", focus: ["Directing", "Producing"], profile: "Directs and produces documentaries and brand films, taking a story from research and shoot to the edit and grade." },
-  // TODO: roles for Areeba and Mahrukh
+  // TODO: role for Areeba
   { name: "Areeba Shabbir", role: "Team member", photo: "/images/team/areeba-shabbir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   // TODO: placeholder title for Fiza, waiting for Imran to confirm it
   { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
-  { name: "Mahrukh Munir", role: "Team member", photo: "/images/team/mahrukh-munir.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
+  { name: "Mahrukh Munir", role: "Visual Artist", photo: "/images/team/mahrukh-munir.webp", bio: "Visual artist on the Redon Films team.", focus: ["Visual art"] },
   { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", photo: "/images/team/muhammad-hamid-iqbal.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
 ];
 
