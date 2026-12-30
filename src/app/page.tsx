@@ -10,9 +10,7 @@ import FrameRows from "@/components/m360/reel/FrameRows";
 import ClientWall from "@/components/m360/ClientWall";
 import ClosingCta from "@/components/m360/ClosingCta";
 import TeamMosaic from "@/components/m360/team/TeamMosaic";
-import Faqs from "@/components/seo/Faqs";
 import JsonLd from "@/components/seo/JsonLd";
-import { homeFaqs } from "@/content/seo";
 import { HOME_TITLE, SITE_DESCRIPTION, pageMeta, showreelVideo, webPage } from "@/lib/seo";
 
 const seo = { path: "/", title: HOME_TITLE, description: SITE_DESCRIPTION };
@@ -74,9 +72,6 @@ export default function Home() {
         </div>
         <TeamMosaic team={team} cutout />
       </section>
-
-      {/* QUESTIONS: texts in src/content/seo.ts */}
-      <Faqs faqs={homeFaqs} title="Questions" em="people ask us." />
 
       {/* CONTACT */}
       <ClosingCta />

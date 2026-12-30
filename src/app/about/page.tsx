@@ -7,7 +7,7 @@ import Faqs from "@/components/seo/Faqs";
 import JsonLd from "@/components/seo/JsonLd";
 import PageHead from "@/components/seo/PageHead";
 import Rich from "@/components/seo/Rich";
-import type { Faq } from "@/content/seo";
+import { companyFaqs, type Faq } from "@/content/seo";
 import { clients, site, steps } from "@/content/site";
 import { breadcrumbs, leadership, pageMeta, people, projectsBySlug, slugOf, webPage } from "@/lib/seo";
 
@@ -105,7 +105,7 @@ export default function AboutPage() {
         <p className="se-clients"><strong>Clients and partners:</strong> {clients.join(", ")}.</p>
       </section>
 
-      <Faqs faqs={faqs} title="Redon Films," em="in brief." />
+      <Faqs faqs={[...faqs, ...companyFaqs]} title="Redon Films," em="in brief." />
       <ClosingCta />
     </>
   );
