@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/27dv5qojapbhs.css","style"]
-:HL["/_next/static/chunks/1rmm1jbo8vv5g.css","style"]
+:HL["/_next/static/chunks/0z70g31_vlfrk.css","style"]
 :HL["/_next/static/chunks/3acoj3e6_9dv-.css","style"]
 :HL["/_next/static/media/066ba92c8fc1c222-s.p.3lj349bs9hfu1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/1c4e9d4328a7e0f9-s.p.0xf8lnqelv8sb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -12,4 +12,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"unops-pakistan-floods","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":64,"c":"$Q2"}]]
-0:{"b":"W3kPnIf-Th_TNXL-8-_VX","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"GXhWF--IpO1wt9LfJIQGJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
