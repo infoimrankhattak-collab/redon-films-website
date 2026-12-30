@@ -16,8 +16,9 @@ const TYPES = {
   ".html": "text/html; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".jpg": "image/jpeg",
   ".png": "image/png", ".webp": "image/webp", ".ico": "image/x-icon", ".mp4": "video/mp4", ".woff2": "font/woff2",
+  ".xml": "application/xml; charset=utf-8",
 };
-const TEXT = new Set([".html", ".txt", ".css", ".js", ".json", ".svg"]);
+const TEXT = new Set([".html", ".txt", ".css", ".js", ".json", ".svg", ".xml"]);
 const REDIRECTS = { "/work/lasbela-connectivity": [308, "/work/connecting-pakistan/"], "/work/jhuggiwala": [307, "/work/"] };
 
 const stat = (f) => fs.promises.stat(f).catch(() => null);
@@ -30,6 +31,7 @@ async function sendFile(req, res, file, st, status = 200) {
     "X-Content-Type-Options": "nosniff",
     "Cache-Control": file.includes(`${path.sep}_next${path.sep}static${path.sep}`)
       ? "public, max-age=31536000, immutable"
+      : file.startsWith(path.join(ROOT, "_img") + path.sep) ? "public, max-age=2592000"
       : TEXT.has(ext) && ext !== ".svg" ? "no-cache" : "public, max-age=86400",
     ETag: etag,
   };
@@ -82,6 +84,10 @@ async function chat(req, res) {
 }
 
 async function handle(req, res) {
+  // One address for search engines: without www.
+  if (/^www\.redonfilms\.com(:\d+)?$/i.test(req.headers.host || "") && (req.method === "GET" || req.method === "HEAD")) {
+    return res.writeHead(301, { Location: `https://redonfilms.com${req.url.startsWith("/") ? req.url : "/"}` }).end();
+  }
   const [rawPath, query] = req.url.split("?", 2);
   let p;
   try { p = decodeURIComponent(rawPath); } catch { return res.writeHead(400).end(); }
