@@ -4,11 +4,13 @@
 export const site = {
   name: "Redon Films",
   legalName: "Redon Films (Private) Limited",
-  url: "https://www.redonfilms.com",
+  url: "https://redonfilms.com",
   email: "info@redonfilms.com",
   phone: "+92 333 2057534",
   whatsapp: "https://wa.me/923332057534",
   address: "Second Floor, F-11 Markaz, Islamabad",
+  /** The Google Business Profile, as linked from the previous website. */
+  googleListing: "https://share.google/5LIjk2VitSuqMdxxr",
   tagline: "Media 360. Ideas to Impact.",
   positioning: "An integrated Media 360, creative, communications & production company.",
   description:
