@@ -1259,7 +1259,7 @@ export const team: Person[] = [
   // TODO: placeholder title for Fiza, waiting for Imran to confirm it
   { name: "Fiza Zahid", role: "Associate Director & Producer", photo: "/images/team/fiza-zahid.webp", bio: "Part of the Redon Films team.", focus: ["Redon Films"] },
   { name: "Mahrukh Munir", role: "Visual Artist", photo: "/images/team/mahrukh-munir.webp", bio: "Visual artist on the Redon Films team.", focus: ["Visual art"] },
-  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", photo: "/images/team/muhammad-hamid-iqbal.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
+  { name: "Muhammad Hamid Iqbal", role: "Associate Director & Producer", photo: "/images/team/muhammad-hamid-iqbal-suit.webp", bio: "Supports our directors and producers from the first plan to the finished film.", focus: ["Directing", "Producing"], profile: "Supports our directors and producers on films, from the first plan and the shoot to the finished cut." },
 ];
 
 // Imran's list of 22 clients and partners, 29 Dec 2026. White versions of their own logo files.
