@@ -24,9 +24,9 @@ export default function VideoCeo() {
       <div className="c1-frame">
         <Image src="/images/team/imran-k-khattak.webp" alt="" fill sizes="100vw" className="c1-bg" aria-hidden="true" />
         <video ref={v} src="/video/hero-loop.mp4" muted loop playsInline autoPlay aria-hidden="true" className="c1-leak" />
-        <div className="c1-subject"><Image src="/images/team/imran-k-khattak.webp" alt="Imran K. Khattak" fill sizes="40vw" style={{ objectFit: "cover" }} /></div>
+        <div className="c1-subject"><Image src="/images/team/imran-k-khattak.webp" alt="Imran Karim Khattak" fill sizes="40vw" style={{ objectFit: "cover" }} /></div>
         <span className="c1-placeholder label">Placeholder · your 30 to 45 second clip goes here</span>
-        <div className="c1-third"><span className="display">Imran K. Khattak</span><span>Chief Executive Officer</span></div>
+        <div className="c1-third"><span className="display">Imran Karim Khattak</span><span>Chief Executive Officer</span></div>
         <p key={i} className="c1-sub">{subs[i]}</p>
         <button type="button" className="c1-sound" onClick={() => setSound((s) => !s)} aria-pressed={sound}>
           <span aria-hidden="true">{sound ? "■" : "▶"}</span> {sound ? "Sound on (clip needed)" : "Tap for sound"}
