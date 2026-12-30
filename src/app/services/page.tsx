@@ -12,7 +12,7 @@ const seo = {
   path: "/services/",
   title: "Media Production & Creative Services in Islamabad",
   description: "Film, photography, branding, printing, websites, digital marketing, PR, events and training. See every service Redon Films offers from its Islamabad studio.",
-  image: "/images/work/apt/main-stage.jpg",
+  image: "/images/work/apt/main-stage-wide.jpg",
 };
 export const metadata: Metadata = pageMeta(seo);
 const trail = [{ name: "Services", path: seo.path }];

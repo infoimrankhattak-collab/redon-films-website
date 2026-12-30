@@ -5,7 +5,7 @@ import { projects } from "@/content/site";
 type Shot = [slug: string, file: string];
 const rows: Shot[][] = [
   [
-    ["apt-symposium-2026", "apt/main-stage"], ["bat-for-a-chance", "bat-chance/batting-2"], ["unops-female-police", "unops-police/hero-drill"], ["pakistan-policy-film", "ppf/islamabad-faisal-mosque-wide"],
+    ["apt-symposium-2026", "apt/main-stage-wide"], ["bat-for-a-chance", "bat-chance/batting-2"], ["unops-female-police", "unops-police/hero-drill"], ["pakistan-policy-film", "ppf/islamabad-faisal-mosque-wide"],
     ["haidri-beverages", "haidri/sw-torch"], ["connecting-pakistan", "connecting-pakistan/village-aerial"], ["werise", "werise/speaker-at-podium-stage"], ["emirates", "emirates/touchdown"],
     ["ccc-sargodha-workshop", "sargodha/group-work-laptop-01"], ["disability-policy-exchange", "disability-exchange/adaptive-cycling-path"], ["pta-annual-report", "pta/stack"], ["ix-technical-workshop", "ix-workshop/rpki-auditorium-wide"],
   ],
