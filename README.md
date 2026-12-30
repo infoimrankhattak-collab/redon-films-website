@@ -19,7 +19,7 @@ npm run build && npm start
 | Case-study pages (`/work/<slug>`) | `src/app/work/[slug]/page.tsx` |
 | Services, their pages and FAQs | `src/content/services.ts` |
 | Insights articles | `src/content/insights.ts` |
-| Search titles and descriptions of projects, film dates, homepage FAQs | `src/content/seo.ts` |
+| Search titles and descriptions of projects, film dates, common questions (About page) | `src/content/seo.ts` |
 | Page metadata and structured data (JSON-LD) | `src/lib/seo.ts` |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | `src/lib/crawl.ts` |
 | Nav and full-screen menu | `src/components/Header.tsx` |
